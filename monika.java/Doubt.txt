@@ -1,0 +1,395 @@
+                html
+                input typr password maxlength = " 8"
+                <label for "usr" >Name : </label <input type = "textbox" Name = "usr"
+
+                <from>
+                <fieldset>
+                <legends>Information : </legends>
+
+                <label for = "fname"> first name : </label
+                <input type
+//rotate array( )
+
+import java.util.Arrays;
+
+public class Main1 {
+
+    public static void reverse(int[] nums, int start,int end) {
+        while(start<end){
+            int temp = nums[start];
+            nums[start]= nums[end];
+            nums[end] =temp;
+            start++;
+            end--;
+        }
+        return nums;
+
+    }
+    public static void rotate(int[] nums,int k){
+        int n = nums.length;
+        k = k%n;
+
+        reverse(nums,0,n-1);
+        reverse(nums,0,k-1);
+    }
+        
+
+    public static void main(String[] args){
+        int[] nums = {1,2,3,4,5};
+        int[] result = reverse(nums, 0, 0);
+        System.out.println("rotated array:"+Arrays.toString(result));
+    
+    
+    }
+}
+
+//fibonacci series using for loop
+public class Main1 {
+
+    public static void isfibonnci(int n){
+    int first = 0,second = 1;
+
+    int next = first+second;
+            first = second;
+            second = next;
+
+            System.out.println();
+    }
+    
+    public static void main(String[] args){
+        int n = 6;
+        isfibonnci(n);
+    }
+}
+//tribonaaci series using for loop
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 10;
+
+        int first = 0,second = 1, third = 1;
+        for(int i = 9; i<=n; i++){
+            System.out.print("" );
+            int next = first+second+third;
+            first = second;
+            second = third;
+            third = next;
+        }
+    }
+}
+//numbertheory
+//41.
+public class Main1 {
+
+    public static void Primefactors(int n) {
+        int i = 2;
+        int store =  0;
+
+        boolean isPrime = true;
+        while (i <= n / 2) {
+            if (n % i == 0) {
+                isPrime = false;
+                break;
+        
+            }
+            i++;
+        }
+
+        if (isPrime) {
+            System.out.println(i+ " ");
+        }
+
+    }
+
+    public static void main(String[] args) {
+        int n = 12;
+        Primefactors(n);
+
+    }
+}                            
+
+//27. done but doubt
+public class Main1 {
+
+    public static void main(String[] args) {
+        int a = 4;
+        int b = 6;
+        int c = 8;
+        int GCD = 1;
+        int multiply = a * b;
+        int LCM;
+
+        for (int i = 1; i <= a / 2 && i <= b / 2; i++) {
+            if (a % i == 0 && b % i == 0) {
+                GCD = i;
+            }
+        }
+        LCM = (multiply) / GCD;
+        int multi = LCM * c;
+        int gcd = 1;
+        int lcm;
+        for (int j = 1; j <= LCM / 2 && j <= c; j++) {
+            if (LCM % j == 0 && c % j == 0) {
+                gcd = j;
+            }
+        }
+        lcm = (multi) / gcd;
+        System.out.println(lcm);
+    }
+}
+
+//52. doubt
+public class Main1 {
+
+    public static int LucasNumber(int n){
+        if(n==0){
+            return 0;
+        }
+        if(n==1){
+            return 1;
+        }
+        return LucasNumber(n-1)+LucasNumber(n-2);
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        System.out.println("Lucas Numbers is: ");
+        for (int i = 0; i <=n; i++) {
+            System.out.print(LucasNumber(i)+" ");
+        }
+    }
+}
+//57. done but doubt
+public class Main1 {
+
+    public static int digitalroot(int n) {
+        int sum = 0;
+    
+        for (int i = n; i!=0; i/=10) {
+            int digit = i%10;
+            sum+=digit;
+        }
+        int add = 0;
+        for(int j = sum; j!=0; j/=10){
+            int m = j%10;
+            add+=m;
+
+        }   
+        return add;
+    }
+
+    public static void main(String[] args) {
+        int n = 123;
+        int result = digitalroot(n);
+        System.out.println(result);
+
+    }
+}
+
+//fibonacci series 1 to 5 using Recursion
+
+public class Main {
+
+    public static int fibonacci(int n){
+        if (n==0) {
+            return 0;
+            
+        }
+        if (n==1) {
+            return 1;
+            
+        }
+        return fibonacci(n-1)+fibonacci(n-2);
+
+    }
+
+    public static void main(String[] args) {
+        int n=5;
+        System.out.println("Fibonacci Sequence is: ");
+        for (int i = 0; i <=n; i++) {
+            System.out.print(fibonacci(i)+" ");
+            
+        }
+        
+        
+    }
+}
+
+//Vowel Consonant Count using  return typr in integer
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static int vowelConsonantCount(String sentence ) {
+            int vowelCount = 0;
+            int consonantCount = 0;
+            for(int i = 0; i <sentence.length(); i++){
+                char c = sentence.charAt(i);
+                if(c>='a'&& c<='z'){
+                    if(c=='a'|| c=='e'|| c=='i'||c=='o'||c=='u'){
+                        vowelCount++;
+                        return Count;
+                    }else{
+                        consonantCount++;
+                        return Count;
+                    } 
+                        
+
+                }
+                
+
+            }
+        
+    }
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+            System.out.println("Enter a sentence:");
+            String sentence = scanner.nextLine();
+
+            sentence = sentence.toLowerCase();
+            vowelConsonantCount(sentence);
+
+        System.out.println(sentence.length() + "is the length of the sentence");
+        System.out.println(vowelConsonantCount);
+        System.out.println(vowelConsonantCount);
+        
+    }
+
+}
+
+//automorphic number using for loop 
+public class Main1 {
+
+    public static void main(String[] args) {
+        for (int num = 1; num <= 1000; num++) {
+            int square = num * num;
+            int temp = num;
+            int digits = 0;
+            while (temp != 0) {
+                digits++;
+                temp /= 10;
+
+            }
+            int modulus = (int) Math.pow(10, digits);
+            int lastdigits = square % modulus;
+
+            if (lastdigits == num) {
+                System.out.println("it is a automorphic number");
+
+            } else {
+                System.out.println("is not a automorphic number");
+            }
+        }
+    }
+}
+
+//public access modifier
+public class PublicExample {
+    public String message;
+
+    public PublicExample() {
+        message = "This ia a message";
+    }
+
+    public void display() {
+        System.out.println("Message is : " + message);
+    }
+}
+
+public class InnerPublicExample {
+
+    public static void main(String[] args) {
+        PublicExample obj = new PublicExample();
+        obj.message="Hey world";
+        obj.display();
+    
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madhya Pradesh Tourism</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      background-color: #4CAF50;
+      color: white;
+      padding: 20px;
+    }
+    .cities {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 20px;
+    }
+    .city {
+      margin: 15px;
+      text-align: center;
+    }
+    .city img {
+      width: 150px;
+      height: 150px;
+      border-radius: 8px;
+    }
+    .contact {
+      background-color: #f2f2f2;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Madhya Pradesh Tourism</h1>
+
+  <h5>Explore 5 Beautiful Cities</h5>
+
+  <div class="cities">
+    <div class="city">
+      <img src="https://via.placeholder.com/150" alt="Bhopal">
+      <h6>Bhopal</h6>
+    </div>
+    <div class="city">
+      <img src="https://via.placeholder.com/150" alt="Indore">
+      <h6>Indore</h6>
+    </div>
+    <div class="city">
+      <img src="https://via.placeholder.com/150" alt="Jabalpur">
+      <h6>Jabalpur</h6>
+    </div>
+    <div class="city">
+      <img src="https://via.placeholder.com/150" alt="Gwalior">
+      <h6>Gwalior</h6>
+    </div>
+    <div class="city">
+      <img src="https://via.placeholder.com/150" alt="Ujjain">
+      <h6>Ujjain</h6>
+    </div>
+  </div>
+
+  <div class="contact">
+    <h4>Contact Us</h4>
+    <p>Email: <a href="mailto:info@mptourism.com">info@mptourism.com</a></p>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,2147 @@
+//hexa code or rgb in code
+//hr horizontal ke liye
+
+//first day code
+
+<html>
+<head>
+    
+    <title>First page</title>
+</head>
+<body bgcolor ="grey">      //over all hai 20/11/25 // 1399
+
+    <center><h1>Hello india</h1></center>
+
+
+    <hr color = "red" size = " 100" width=" 300" align="left"
+   <b>Honesty is the best policy</b><br>
+   <i> Monika Suryawanshi from Mandideep</i><br>
+   <u>Coding Thinker</u>
+
+   <hr>
+   
+   <marquee scrollamount = "30" bgcolor="yellow">hello i am Monika</marquee>
+   <marquee behavior= "alternate" direction="left"  scrollment = "30">hello i am Monika</marquee>
+
+    
+  
+
+</body>
+</html>
+
+//simple 1.
+<html>
+
+<head>
+    <title>First page</title>
+
+</head>
+
+<body>
+    <hr>
+    Honesty is the best policy
+</body>
+
+</html>
+
+//2. line change karne ke liye <br> use first  line ke baad
+<html>
+
+<head>
+    <title>First page</title>
+
+</head>
+
+<body>
+    <hr>
+    Honesty is the best policy<br>
+    Hello i am
+</body>
+
+</html>
+
+//3.line ko bolt(dark) karne ke liye <br> use only one side 
+<html>
+
+<head>
+    <title>First page</title>
+
+</head>
+
+<body>
+    <hr>
+    <b>Honesty is the best policy</b><br>
+    Hello i am
+</body>
+
+</html>
+
+//4.line ka font change karne ke liye <i> use 
+
+<html>
+
+<head>
+    <title>First page</title>
+
+</head>
+
+<body>
+    <hr>
+    <b>Honesty is the best policy</b><br>
+    <i>Hello i am</i>
+</body>
+
+</html>
+
+//5.sentence ke underline karne ke liye <i> use 
+<html>
+
+<head>
+    <title>First page</title>
+
+</head>
+
+<body>
+    <hr>
+    <b>Honesty is the best policy</b><br>
+    <i>Hello i am</i><br>
+    <u>Disply Screen</u>
+</body>
+
+</html>
+
+
+//1. // 2nd day code 
+<html>
+<head>
+    
+    <title>First page</title>
+</head>
+<body bgcolor ="grey">
+
+    <center><h1>Hello india</h1></center>
+
+
+    <hr
+    <b>Honesty is the best policy</b><br>
+    <i> Monika Suryawanshi from Mandideep</i><br>
+    <u>Coding Thinker</u>
+
+    <ol type = "a" start = "5"
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>Java script</li>
+    <li>Python</li>
+    </ol>
+</body>
+</html>
+
+//2.<html>
+<head>
+    
+    <title>second page</title>
+</head>
+<body bgcolor ="light blue">
+
+    <center><h1>Hello world</h1></center>
+
+
+    <hr
+    <b>i am a Student</b><br>
+    <i> Display screen</i><br>
+    <u>New Thing</u>
+
+    <dl>
+        <dt>Communtion</dt>
+        <dd> commnuication is best thing </dd>
+    
+    </dl>
+
+   
+   
+   
+</body>
+</html>
+
+
+//3.<!-- different page linking -->
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+
+<body>
+    <dl>
+        <dt>Java Language</dt>
+        <dd> Java is a high level programming language and it is mostly used for apps development and all </dd>
+        1- click here to open file:<a href="screen.html"> screen </a>
+        2- click here to open file:<a href="Display.html"> Display </a>
+   
+    </dl>
+    </dl>
+</body>
+
+</html>
+
+
+//4.same page ki linking
+<html>
+
+<head>
+
+    <title>first page</title>
+</head>
+<body>
+ <a href ="#Monika"> click here </a><br><br>
+
+     The Account class encapsulates the account balance and provides methods to update it.Encapsulation refers to the
+    bundling of data and methods that operate on the data within a single unit, often a class, while restricting access
+    to certain components.interface for customers to interact with. Abstraction focuses on hiding the complex
+    implementation details and exposing only the essential functionalities to the user.In our ATM case study. We create
+    a use case diagram to model the interactions between a system’s clients (in this case study, bank customers) and the
+    system. The goal is to show the kinds of interactions users have with a system without providing the details— these
+    are provided in other diagrams (which we present throughout the case study). Use case diagrams are often accompanied
+    by informal text that describes the use cases in more detail—like the text that appears in the requirements
+    document. Use case diagrams are produced during the analysis stage of the software life cycle. In larger systems,
+    use case diagrams are simple but indispensable tools that help system designers remain focused on satisfying the
+    users needs. The use case diagram for our ATM system. The stick figure represents an , which defines the roles that
+    an external entity—such as a person or another system—plays when interacting with the system. For our automated
+    teller machine, the is a User who can view an account balance, withdraw cash and deposit funds from the ATM. The
+    User is not an actual person, but instead comprises the roles that a real person—when playing the part of a User—can
+    play while interacting with the ATM. Note that a use case diagram can include multiple users. For example, the use
+    case diagram for a real bank’s ATM system might also include an user named Administrator who refills the cash
+    dispenser each day. We identify the in our system by examining the requirements document, which states, “ATM users
+    should be able to view their account balance, withdraw cash and deposit funds.” in each of the three use cases is
+    the User who interacts with the ATM. An external entity—a real person—plays the part of the User to perform
+    financial transactions. one user whose name, User, The models each use case as an oval connected to an users withIn
+    our ATM case study. We create a use case diagram to model the interactions between a system’s clients (in this case
+    study, bank customers) and the system. The goal is to show the kinds of interactions users have with a system
+    without providing the details— these are provided in other diagrams (which we present throughout the case study).
+    Use case diagrams are often accompanied by informal text that describes the use cases in more detail—like the text
+    that appears in the requirements document. Use case diagrams are produced during the analysis stage of the software
+    life cycle. In larger systems, use case diagrams are simple but indispensable tools that help system designers
+    remain focused on satisfying the users’ needs. The use case diagram for our ATM system. The stick figure represents
+    an , which defines the roles that an external entity—such as a person or another system—plays when interacting with
+    the system. For our automated teller machine, the is a User who can view an account balance, withdraw cash and
+    deposit funds from the ATM. The User is not an actual person, but instead comprises the roles that a real
+    person—when playing the part of a User—can play while interacting with the ATM. Note that a use case diagram can
+    include multiple users. For example, the use case diagram for a real bank’s ATM system might also include an user
+    named Administrator who refills the cash dispenser each day. We identify the in our system by examining the
+    requirements document, which states, “ATM users should be able to view their account balance, withdraw cash and
+    deposit funds.” in each of the three use cases is the User who interacts with the ATM. An external entity—a real
+    person—plays the part of the User to perform financial transactions. one user whose name, User, The models each use
+    case as an oval connected to an users with a solid line. 
+    
+    <h2>End of document</h2>
+    <a name="Monika"></a>
+
+
+
+</body>
+
+</html>
+
+
+//5.iframe pdf dalna website pe
+<html>
+
+<head>
+
+    <title>first page</title>
+</head>
+<body>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28385.69477385874!2d77.49091360746333!3d23.098431571714922!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c46466bc255f5%3A0x82067f63d12553af!2sMandideep%2C%20Bhopal%2C%20Madhya%20Pradesh%20462046!5e0!3m2!1sen!2sin!4v1763809672200!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+</body>
+
+</html>
+
+// task code  home work 5 diffrerent page link 
+<!-- different page linking -->
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+
+<body>
+
+    <b><center><h1>Movies Genres</h1></center></b>
+    
+        <br>1:<a href="Horror.html"> Horror </a><br>
+
+        <br>2:<a href="Comedy.html"> Comedy </a><br>
+
+   
+</body>
+
+</html>
+
+
+
+//9/12/25
+//1.<---sup and sub tag--->
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+
+    A<sup>2</sup>+B<sup>2</sup>+2AB <br><br>
+    
+    H<sub>2</sub>So<sub>4</sub>   
+</body>
+
+</html>
+
+//2. (simple table format) table format row wise work karta hai html me border and cellspacing and height and width <th> means table header and <td> means table data
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <table border = 1  bordercolor = "black" height = 100 width = 200 cellspacing = 10 bgcolor="grey">
+
+        <tr>
+            <th>Name</th>
+            <th>class</th>
+            <th>marks</th>
+        </tr>
+
+        <tr>
+            <td>Monika</td>
+            <td>12th</td>
+            <td>430</td>
+        </tr>
+        <td>neha</td>
+        <td>12th</td>
+        <td>435</td>
+
+        </tr>
+    </table>
+</body>
+
+</html>
+//3. align to the center in data and background image set
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <table border = 1  bordercolor = "black" height = 100 width = 200  background="wall.jpeg">
+
+        <tr>
+            <th>Name</th>
+            <th>class</th>
+            <th>marks</th>
+        </tr>
+
+        <tr align = center>
+            <td>Monika</td>
+            <td>12th</td>
+            <td>430</td>
+        </tr>
+
+        <tr align = center>
+            <td>neha</td>
+            <td>12th</td>
+            <td>435</td>
+
+        </tr>
+    </table>
+
+
+</body>
+
+</html>
+
+//4. color in different row
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <table border = 1  bordercolor = "black" height = 200 width = 400  bgcolor = purple>
+
+        <tr>
+            <th>Name</th>
+            <th>class</th>
+            <th>marks</th>
+        </tr>
+
+        <tr align = center  bgcolor = blue>
+            <td>Monika</td>
+            <td>12th</td>
+            <td>430</td>
+        </tr>
+
+        <tr align = center bgcolor = yellow>
+            <td>neha</td>
+            <td>12th</td>
+            <td>435</td>
+
+        </tr>
+    </table>
+</body>
+
+</html>
+
+//5.
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <table border = 1 height = 200 width = 400>
+
+        <tr>
+            <th rowspan = 2>Name</th>
+            <th colspan = 4>Subject</th>
+            <th rowspan = 2>Total</th>
+        </tr>
+
+        <tr align = center>
+            <th>Hindi</th>
+            <th>English</th>
+            <th>Science</th>
+            <th>Maths</th>
+        </tr>
+
+        <tr align = center>
+            <td>Monika</td>
+            <td>45</td>
+            <td>45</td>
+            <td>45</td>
+            <td>45</td>
+            <td>459</td>
+
+        </tr>
+
+         <tr align = center>
+            <td>Monika</td>
+            <td>45</td>
+            <td>45</td>
+            <td>45</td>
+            <td>45</td>
+            <td>459</td>
+
+        </tr>
+
+        <tr align = center>
+            <td>Monika</td>
+            <td>45</td>
+            <td>45</td>
+            <td>45</td>
+            <td>45</td>
+            <td>459</td>
+
+        </tr>
+    </table>
+
+</body>
+
+</html>
+
+//6.
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <table border = 3 height = 200 width = 400>
+
+        <tr>
+            <th colspan = 2>&lt;header&gt;</th>
+            
+        </tr>
+
+        <tr>
+            <th colspan = 2>&lt;nav&gt;</th>
+            
+        </tr>
+
+        <tr>
+            <th>&lt;Section&gt;</td>
+            <th rowspan = 2>&lt;Aside&gt;</td>
+        </tr>
+
+        <tr>
+            <th>&lt;Article&gt;</th>
+        </tr>
+
+                    
+
+        
+        <tr>
+            <th colspan = 2>&lt;footer&gt;</th>
+            
+        </tr>
+
+        
+    </table>
+
+
+
+</body>
+
+</html>
+
+//7. 
+// audio and video dalna hai 
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <audio controls>
+        <source src="WhatsApp Audio 2025-11-20 at 14.43.45_6a9c7af2.waptt.opus">
+        Your browser does not support the audio tag.
+    </audio>
+
+    <video width = " 345" height = " 234" controls>
+        <source src="WhatsApp Video 2025-12-09 at 17.06.48_33967da9.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+
+</body>
+
+</html>
+
+//8.code for homework
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <table border height = 300 width = 500 cellspacing = 3  bgcolor = " pink" >
+
+        <tr align = center  colspan = 6 bgcolor = "white">
+            <th>A</th>
+            <th>B</th>
+            <th>C</th>
+            <th>D</th>
+            <th>C</th>
+            <th>D</th>
+            
+        </tr>
+        
+        <tr align = center colspan = 2 bgcolor = "white">
+            <td colspan = 2>111</td>
+            <td colspan = 2>222</td>
+            <td colspan = 2>333</td>
+              
+        </tr>
+
+        <tr align = center bgcolor = "white">
+            <td>000</td>
+            <td colspan = 4 rowspan  = 2>999</td>
+            <td>000</td>
+        </tr>
+
+        <tr align = center bgcolor = "white">
+            <td>X</td>
+            <td>Y</td>
+        </tr>
+
+        <tr align = center bgcolor = "white">
+            <td>A</td>
+            <td>B</td>
+            <td>C</td>
+            <td>D</td>
+            <td>C</td>
+            <td>D</td>
+        </tr>
+
+    </table>
+</body>
+
+</html>
+
+//11/12/25
+//9. how to crete a appliction from
+
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <tr>
+        <h1><center>Application from</center> </h1>
+    </tr>
+
+    <from>
+        Candidate Name : <input type = "textbox" placeholder = "user name" maxlength="10" size = "30"
+    </from>
+
+
+</body>
+
+</html>
+
+//10
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <tr>
+        <h1><center>Application from</center> </h1>
+    </tr>
+
+    <from>
+       Subjects :  
+        <input type = "checkbox">MCA
+        <input type = "checkbox" checked>  MBA
+        <input type = "checkbox" >MA
+       
+    </from>
+
+
+</body>
+
+</html>
+
+//11. 
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <tr>
+        <h1><center>Application from</center> </h1>
+    </tr>
+
+    <from>
+       
+        Genter : <input type = "radio" name = x> Male <input type="radio" name=x> female
+       
+    </from>
+
+
+</body>
+
+</html>
+//12.
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <tr>
+        <h1><center>Application from</center> </h1>
+    </tr>
+
+    <from>
+       
+        <input type = textbox value = "hello india" disabled>
+        <input type = textbox required>
+        <input type = textbox hidden>
+        <input type = textbox autofocus>
+       
+    </from>
+
+
+</body>
+
+</html>
+//13.
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <tr>
+        <h1><center>Application from</center> </h1>
+    </tr>
+
+    <from>
+       <textarea cols = 20 rows= 10></textarea>
+    </from>
+
+
+</body>
+
+</html>
+//14.
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <tr>
+        <h1><center>Application from</center> </h1>
+    </tr>
+
+    <from>
+       <input type ="submit">
+       <input type ="reset">
+
+       <input type = button value = Cancel>
+
+       <button> Save</button>
+    </from>
+
+
+</body>
+
+</html>
+//15.
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+    <tr>
+        <h1><center>Application from</center> </h1>
+    </tr>
+
+    <from>
+        <input type ="submit">
+        <input type ="reset">
+        <input type = button value = Cancel>
+        <button> Save</button>
+
+        city:
+        <select size = 1>
+        <option>Select a city</option> 
+        <option>kanpur</option>   
+        <option selected> Bhopal</option>
+        <option>Lucknow</option>
+  
+        </select>
+
+
+        <input type ="month">
+        <input type ="date">
+        <input type ="time">
+        <input type ="color">
+        <input type ="file">
+        <input type ="number">
+    </from>
+
+
+</body>
+
+</html>
+
+//Application from  task Compelete
+<html>
+
+<head>
+    <title>First page</title>
+</head>
+
+<body>
+
+    <from>
+        &nbsp;
+        Candidate Serial &nbsp;:&nbsp;&nbsp;&nbsp;<input type="number" size="30"> <br><br>&nbsp;
+        Candidate Name: &nbsp;<input type="textbox" size="1"><input type="textbox" size="1"><input type="textbox"
+            size="1"><input type="textbox" size="1"><input type="textbox" size="1"><input type="textbox" size="1"><input
+            type="textbox" size="1"><input type="textbox" size="1"><input type="textbox" size="1"><input type="textbox"
+            size="1"><input type="textbox" size="1">
+        <br><br>&nbsp;
+
+        Father' s &nbsp;Name: &nbsp;&nbsp;&nbsp;<input type="textbox" placeholder="Enter your father Name" size="66"> <br><br>&nbsp;
+        Mother' s Name: &nbsp;&nbsp;<input type="textbox" placeholder="Enter your father name" size="66"> <br><br>&nbsp;
+        Permanent Address &nbsp;:<textarea cols=66 rows=4> </textarea> <br><br>&nbsp;
+
+        city :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <select size=2>
+            <option selected>Dehradhun</option>
+            <option selected>kanpur</option>
+
+        </select><br><br>&nbsp;
+
+
+        Email: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="textbox" placeholder="Enter your Email" size="20">
+        <br><br>&nbsp;
+        password: <input type="textbox" placeholder="Enter your password" size="20"> <br><br>&nbsp;
+        Genter: &nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name=x> Male <input type="radio" checked> female<br><br>&nbsp;
+
+        DOB: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="date"> <br><br>&nbsp;
+        DOJ: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="month"> <br><br>&nbsp;
+
+        Qulification &nbsp;:
+        <input type="checkbox">MCA <br>&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input
+            type="checkbox" checked> MBA <br>&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input
+            type="checkbox">MA <br><br>&nbsp;
+
+        Documents &nbsp;:&nbsp; <input type="file">
+        <br><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+        <button> Send</button> &nbsp;&nbsp;&nbsp;&nbsp;
+        <button> Clear</button> &nbsp;&nbsp;&nbsp;&nbsp;
+        <input type=button value=Cancel> &nbsp;
+    </from>
+</body>
+
+</html>
+
+//Today 13/12/25
+//1. html tags example refresh the page per 5 second aur any more they can do that
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>first page</title>
+
+    <meta http-equiv="Refresh" content="5;">
+    
+</head>
+
+<body>
+
+    Detail Tag:
+    <h1>what is computer</h1>
+
+    <details>
+        <summary>Defintion</summary>
+        <p>computer ia an electronic device which is dreived from humana intellignesce.it accepts rew facts and figure
+        </p>
+    </details>
+
+    <h2>figure and figcaption</h2>
+    <figure>
+        <img src="my.jpg" alt="nature" style="width:200">
+        <figcaption> figure.1 : Beauty of nature</figcaption>
+    </figure>
+
+    <h2> progress bar> :</h2>
+    <label for :="file" progress Bar:></label>
+    <progress id="file" value="57" max="100"></progress>
+</body>
+
+</html>
+
+//2.one page to another page gonig with 5 second
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>first page</title>
+
+    <meta http-equiv="Refresh" content="5; URL=des.html">
+    
+</head>
+
+<body>
+
+    Detail Tag:
+    <h1>what is computer</h1>
+
+    <details>
+        <summary>Defintion</summary>
+        <p>computer ia an electronic device which is dreived from humana intellignesce.it accepts rew facts and figure
+        </p>
+    </details>
+
+    <h2>figure and figcaption</h2>
+    <figure>
+        <img src="my.jpg" alt="nature" style="width:200">
+        <figcaption> figure.1 : Beauty of nature</figcaption>
+    </figure>
+
+    <h2> progress bar> :</h2>
+    <label for :="file" progress Bar:></label>
+    <progress id="file" value="57" max="100"></progress>
+</body>
+
+</html>
+
+
+//16/12/25
+// 1.
+//CSS 
+<!-- soild border ke liye use karte hai -->
+<!DOCTYPE html>
+<html>
+<head>
+   
+   <title>Document</title>
+</head>
+<body>
+   <p style="color: red;font-size: 40px;background-color: yellow;border: 2px solid blue; ">Hello India</p>
+   <div style="height: 50px;width: 50px;border: 2px solid red;background-color: yellow;border-radius: 20px;padding: 100px;margin-left: 200px;">Hello India</div>
+</body>
+</html>
+
+
+//2.
+<!DOCTYPE html>
+<html>
+<head>
+   
+   <title>Document</title>
+</head>
+<body>
+   <div style="height: 150px;border: 2px solid black;width: 350px;padding: 50px;background-color: yellow>;"
+   <div style="height: 50px;border: 2px solid red;width: 50px;padding: 50px;color: red;font-size: 20px;float: left;background-color: white;border-radius: 10px;">Hello</div>
+   <div style="height: 50px;border: 2px solid red;width: 50px;padding: 50px;color: red;font-size: 20px;float: left;background-color: white;border-radius: 10px;">CSS</div>
+   </div>
+</body>
+</html>
+
+
+//3.
+<html>
+
+<head>
+    
+    <title>first page</title>
+
+        
+</head> 
+
+    <div style = "height : 275px;border : 3px solid green;width:950px;padding:50px">
+
+    <div style = "height:150px; border : 2px solid black; width : 350px; padding:50px;background-color:yellow ; border-radius:10px;float:left">
+    <div style = " height:50px;border:2px solid red; width : 50px;padding : 50px; color: red;font-size:20px; float :left;background-color:white;border-radius:10px">Hello </div>
+    <div style = " height:50px;border:2px solid red; width : 50px;padding : 50px; color: red;font-size:20px; float :left;margin-left:20px;background-color:white;border-radius:10px">world </div>
+    
+    </div>
+
+    <div style = "height:150px; border : 2px solid black; width : 350px; padding:50px;background-color:yellow ; border-radius:10px;float:left;margin-left:20px">
+    <div style = " height:50px;border:2px solid red; width : 50px;padding : 50px; color: red;font-size:20px; float :left;background-color:white;border-radius:10px">Hello </div>
+    <div style = " height:50px;border:2px solid red; width : 50px;padding : 50px; color: red;font-size:20px; float :left;margin-left:20px;background-color:white;border-radius:10px">world </div>
+    
+    </div>
+
+    </div>
+<body>
+
+</body>
+</html>
+
+
+<!-- 1.first assignment -->
+<html>
+
+<head>
+    
+    <title>first page</title>
+
+        
+</head> 
+
+    <div style = "height : 150px;border : 2px solid rgba(0, 0, 255, 0.335);width:600px;padding:50px">
+
+    <div style = "height:75px; border : 2px solid black; width : 200px; padding:40px;background-color:rgb(230, 218, 54);float:left;margin-bottom: 70px;">
+    <div style = " height:50px; width : 45px;padding : 20px; color: white;font-size:20px; float :left;background-color:Red;margin-bottom: 90px;">Hello </div>
+    <div style = " height:50px; width : 45px;padding : 20px; color: white;font-size:20px; float :left;margin-left:20px;background-color:Green;">Hi</div>
+    
+    </div>
+
+    <div style = "height:75px; border : 2px solid black; width : 200px; padding:40px;background-color:rgb(230, 218, 54);float:left;margin-left:20px">
+    <div style = " height:50px; width : 45px;padding : 20px; color: white;font-size:20px; float :left;background-color:Green">Tata </div>
+    <div style = " height:50px; width : 45px;padding : 20px; color: white;font-size:20px; float :left;margin-left:20px;background-color:Red;">Bye</div>
+    
+    </div>
+
+    </div>
+<body>
+
+
+</body>
+
+</html>
+
+
+<!-- second incompelete -->
+<!DOCTYPE html>
+<html>
+<head>
+   
+   <title>Document</title>
+</head>
+<body>
+   
+   <div style="height: 25px;width: 150px;background-color: rgba(255, 255, 0, 0.804);border-radius: 20px;padding: 100px;margin-left: 200px;">HTML Course for Beginners</div>
+</body>
+</html>
+
+
+
+
+//20/12/25
+<!-- 1. -->
+<!DOCTYPE html>
+<html lange = "en">
+   <head>
+
+      <style>
+         html,body{
+            height : 100%;
+
+         }
+         #parellax{
+            height : 100%;
+            background-image: url(wall.jpeg)
+        }
+      </style>
+   </head>
+
+   <body>
+      <div id = "parellax"></div>
+   </body>
+
+</html>
+
+
+<!-- 2. -->
+<!DOCTYPE html>
+<html lange = "en">
+   <head>
+
+      <style>
+         html,body{
+            height : 100%;
+
+         }
+         #parellax{
+            height : 100%;
+            background-image: url(wall.jpeg)
+            
+           
+        }
+         #para{
+            height : 100%;
+            background-image: url(FCEml4.jpg)
+        }
+
+      </style>
+   </head>
+
+   <body>
+      <div id = "parellax"></div>
+      <div style= "height: 400px;background-image:url(my.jpg);background-size: cover;"></div>
+      <div id = "para"></div>
+       <div style= "height: 400px;background-image:url(Everest-2015.webp);background-size: cover;"></div>
+      <div id = "para"></div>
+   </body>
+
+</html>
+
+<!-- 3. -->
+<!DOCTYPE html>
+<html lange = "en">
+   <head>
+
+      <style>
+         html,body{
+            height : 100%;
+
+         }
+         #parellax{
+            height : 100%;
+            background-image: url(Sanchi.jpg);
+            background-attachment:fixed;
+            
+           
+         }
+          #para{                                 
+            height : 100%;                                               //internal css
+            background-image: url(Bhopal-Temples-Cover-Image-840x425.jpg);
+            background-attachment:fixed;
+            
+            
+        }
+
+      </style>
+   </head>
+
+   <body>
+      <div id = "parellax"></div>
+      <div style= "height: 400px;background-image:url(best-places-in-indore.jpg);"></div> // inline css
+      <div id = "para"></div>
+      <div style= "height: 400px;background-image:url(Omkareswar-Temple-Mandhata-Madhya-Pradesh.webp);"></div>
+      
+   </body>
+
+</html>
+
+
+
+//homework   not be a perfect and incompelete
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhaya Pradesh Tourism</title>
+    <style>
+        
+        body{
+            height : 100%;
+            margin: 0;
+            padding: 0;
+
+        }
+        h1{
+            background-color: azure;
+        }
+        .Bhopal {
+            height : 150px;
+            width : 150px;
+            border-radius: 8px;
+
+        }
+        .Indore{
+            height : 250px;
+            width : 250px;
+            border-radius: 8px;
+
+        }
+        .Sanchi{
+            height : 150px;
+            width : 150px;
+            border-radius: 8px;
+
+        }
+        .Jabalpur{
+            height : 150px;
+            width : 150px;
+            border-radius: 8px;
+
+        }
+        .Ujjan{
+            height : 150px;
+            width : 150px;
+            border-radius: 8px;
+
+        }
+    </style>
+</head>
+<body>
+    <center><h1>Madhya Pradesh Tourism</h1><center>
+
+    <div class = "Bhopal" ></div>
+    <img src="Bhopal-Temples-Cover-Image-840x425.jpg">
+    <h5>Bhopal</h5> 
+
+    <div class = "Indore"></div>
+    <img src="best-places-in-indore.jpg">
+    <h5>Indore</h5> 
+
+    <div class = "Sanchi"></div>
+    <img src="Sanchi.jpg">
+    <h5>Sanchi</h5> 
+
+    <div class = "Jabalpur"></div>
+    <img src="8lof3ofvh2zg9hbuvp3tqv63q5gj_1531911006_Dhuandhar_Falls.avif">
+    <h5>Jabalpur</h5> 
+
+    <div class = "Ujjan"></div>
+    <img src="Omkareswar-Temple-Mandhata-Madhya-Pradesh.webp">
+    <h5>Ujjan</h5> 
+
+    
+
+    
+</body>
+</html>
+
+
+//Create A Table 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        table,th,td{
+            border:1px soild black;
+            border-collapse:collapse;
+            /* border-radius: 10px; */
+            text-align: center;
+            
+            
+        }
+        th{
+            background-color: yellow;
+        }
+        td{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+            <th>email</th>
+            <th>College</th>
+
+            
+        </tr>
+
+        <tr>
+            <td>Monika</td>
+            <td>Maths</td>
+            <td>90</td>
+            <td>monika@gmail.com</td>
+            <td>SIRT</td>
+
+
+        </tr>
+
+          <tr>
+            <td>khushi</td>
+            <td>Maths</td>
+            <td>91</td>
+            <td>khushi@gmail.com</td>
+            <td>SIRT</td>
+
+
+        </tr>
+
+          <tr>
+            <td>palak</td>
+            <td>Maths</td>
+            <td>96</td>
+            <td>palak@gmail.com</td>
+            <td>SIRT</td>
+
+
+        </tr>
+
+          <tr>
+            <td>Anjali</td>
+            <td>Maths</td>
+            <td>92</td>
+            <td>anjali@gmail.com</td>
+            <td>SIRT</td>
+
+
+        </tr>
+
+          <tr>
+            <td>Riya</td>
+            <td>Maths</td>
+            <td>90</td>
+            <td>Riya@gmail.com</td>
+            <td>SIRT</td>
+
+
+        </tr>
+    </table>
+</body>
+</html>
+
+
+
+//create a navbar and all other
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <link rel="StyleSheet" href="des.css">
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>My Web page</title>
+</head>
+
+<body>
+   <div class="Container">
+      <div class="header">
+         <h1>Madhaya Pradesh</h1>
+         <p>About the tech stack</p>
+      </div>
+
+      <div class="nav">
+         <div class="nav-item">Home</div>
+         <div class="nav-item">About</div>
+         <div class="nav-item">Contact no.</div>
+         <div class="nav-item">Services</div>
+      </div>
+
+      <div class="main">
+         <div class="card">
+            <h3>HTML</h3>
+            <p>structure of website</p>
+         </div>
+
+         <div class="card">
+            <h3>CSS</h3>
+            <p>beautify of website</p>
+         </div>
+
+         <div class="card">
+            <h3>Java srcipt</h3>
+            <p>Dynamic nature of website</p>
+         </div>
+
+         <div class="card">
+            <h3>Note js</h3>
+            <p>Runtime Enviroment</p>
+         </div>
+
+         <div class="card">
+            <h3>React</h3>
+            <p>Library of frontend</p>
+         </div>
+
+         <div class="card">
+            <h3>Express</h3>
+            <p>Server- side Framework</p>
+         </div>
+
+         <div class="card">
+            <h3>MongoDB</h3>
+            <p>NOSQL Db</p>
+         </div>
+
+         <div class="card">
+            <h3>React</h3>
+            <p>Library of frontend</p>
+         </div>
+
+           <div class="card">
+            <h3>Note js</h3>
+            <p>Runtime Enviroment</p>
+         </div>
+
+          <div class="card">
+            <h3>HTML</h3>
+            <p>structure of website</p>
+         </div>
+
+         <div class="card">
+            <h3>CSS</h3>
+            <p>beautify of website</p>
+         </div>
+
+         <div class="card">
+            <h3>Java srcipt</h3>
+            <p>Dynamic nature of website</p>
+         </div>
+
+      </div>
+         <div class="footer">
+            <p>copyright Monika's2025</p>
+
+         </div>
+
+      
+   </div>
+
+</body>
+
+</html> 
+<styling of this code>
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+.Container{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.header{
+    background-color: aqua;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.nav{
+    display: flex;
+    justify-content: space-around;
+    gap:20px;
+    padding: 20px;
+    background-color: aquamarine;
+}
+.nav-item{
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 20px;
+}
+.main{
+    background-color: rgb(128, 63, 85);
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    padding:20px;
+    gap: 20px;
+}
+.card{
+    background-color:#cd367f;
+    color: rgb(1, 17, 13);
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(0, 0, 0.1);
+
+}
+
+.footer{
+    background-color: yellow;
+    color: black;
+    text-align: center;
+    padding: 10px;
+} 
+
+//other codes
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+
+   <style>
+      table,
+      th,
+      td {
+         border: 1px soild black;
+         border-collapse: collapse;
+         /* border-radius: 10px; */
+         text-align: center;
+         padding: 10px;
+
+
+      }
+
+      th {
+         background-color: yellow;
+      }
+
+      td {
+         background-color: aqua;
+      }
+      #a1{
+         background-color: blue;
+      }
+      .Main{background-color: brown; text-align: center;}
+   </style>
+</head>
+
+<body>
+
+
+   <div class="Counter">
+      <div class="header">
+         <h1>Madhaya Pradesh</h1>
+         <p>Heart of the India</p>
+      </div>
+
+      <div style="background-color: aqua; ">About us</div>
+
+     <p id="a1"> Madhya Pradesh, often called the "Heart of India," is a centrally located state known for its rich cultural
+      heritage, historical landmarks, and natural beauty.Madhya Pradesh, formed on 1 November 1956, is the
+      second-largest state in India by area and is strategically positioned in the center of the country. Its capital is
+      Bhopal, while Indore is the largest city and a major commercial hub.
+      The state is famous for its UNESCO World Heritage Sites such as the Khajuraho Group of Monuments,
+      Sanchi Stupa, and Bhimbetka rock shelters, which reflect its deep historical and artistic legacy. Known as
+      “Hindustan Ka Dil”, it offers diverse attractions ranging from majestic forts like Gwalior Fort to natural wonders
+      like the Marble Rocks of Narmada River and wildlife-rich reserves such as Kanha and Bandhavgarh National Parks,
+      home to the Bengal tiger.Economically, Madhya Pradesh is driven by agriculture, textiles, mining, and tourism,
+      with its fertile plains making it one of India's leading producers of wheat and soybeans. Culturally, the state is
+      a mosaic of traditions, languages, and festivals, blending tribal vibrancy with classical art forms. Its central
+      location also makes it a vital logistical hub for trade and connectivity across India.
+      In short, Madhya Pradesh embodies a unique mix of history, spirituality, nature, and modern growth, making it a
+      state that truly represents the essence of India.
+      Sources:</p>
+
+      <div >
+         <a>Home</a>
+         <a>Places to Expolre</a>
+         <a>Contact us.</a>
+         <a>Site seting</a>
+      </div>
+
+      <div id="a1">
+         <h3>Bhopal</h3>
+         <h3>Indore</h3>
+         <h3>Jabalpur</h3>
+         <h3>Sanchi</h3>
+         <h3>Ujjan</h3>
+      </div>
+
+      <div class=>
+         <h2>Sight Seeing</h2>
+         <div>
+            <div>
+               <img src="Bhopal-Temples-Cover-Image-840x425.jpg" />
+            </div>
+            <div>
+               <img src="best-places-in-indore.jpg" />
+            </div>
+            <div>
+               <img src="8lof3ofvh2zg9hbuvp3tqv63q5gj_1531911006_Dhuandhar_Falls.avif" />
+            </div>
+            <div>
+               <img src="Sanchi.jpg" />
+            </div>
+            <div>
+               <img src="Omkareswar-Temple-Mandhata-Madhya-Pradesh.webp" />
+            </div>
+         </div>
+      </div>
+
+      <div>
+         <footer>
+            <form>
+               <h2>Feedback</h1>
+                  <lable>Email</lable>
+                  <input type="email" placeholder="type your email......." />
+                  <lable>Number</lable>
+                  <input type="number" placeholder="type your number" />
+                  <lable>Name</lable>
+                  <input type="number" placeholder="type your name" />
+                  <label>Rate your Experience</label>
+                  star rating
+
+
+
+
+
+                  <button>Submit</button>
+            </form>
+            <div>
+
+               <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d469402.70437816554!2d77.07623464395338!3d23.19906632038403!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c428f8fd68fbd%3A0x2155716d572d4f8!2sBhopal%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1766748591928!5m2!1sen!2sin"
+                  width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <h5> Best palce in Bhopal<h5>
+                  <iframe
+                     src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d18235.02848695555!2d77.37228616135498!3d23.24449714731912!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1slake%20view%20bhopal%20map!5e0!3m2!1sen!2sin!4v1766748731738!5m2!1sen!2sin"
+                     width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                     referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  <br>
+                  <iframe width="560" height="315" src="https://www.youtube.com/embed/--5t_kSYC-w?si=_lQRDd8LGdkkPLqG"
+                     title="YouTube video player" frameborder="0"
+                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+         </footer>
+      </div>
+   </div>
+
+   <table>
+      <tr>
+         <th colspan="2">Name</th>
+         <th>Subject</th>
+         <th>Marks</th>
+         <th>email</th>
+         <th>College</th>
+
+
+      </tr>
+
+      <tr>
+         <td rowspan="2">Monika</td>
+         <td>Maths</td>
+         <td>90</td>
+         <td>monika@gmail.com</td>
+         <td>SIRT</td>
+
+
+      </tr>
+
+      <tr>
+         <td>khushi</td>
+         <td>Maths</td>
+         <td>91</td>
+         <td>khushi@gmail.com</td>
+         <td>SIRT</td>
+
+
+      </tr>
+
+      <tr>
+         <td>palak</td>
+         <td>Maths</td>
+         <td>96</td>
+         <td>palak@gmail.com</td>
+         <td>SIRT</td>
+
+
+      </tr>
+
+      <tr>
+         <td>Anjali</td>
+         <td>Maths</td>
+         <td>92</td>
+         <td>anjali@gmail.com</td>
+         <td>SIRT</td>
+
+
+      </tr>
+
+      <tr>
+         <td>Riya</td>
+         <td>Maths</td>
+         <td>90</td>
+         <td>Riya@gmail.com</td>
+         <td>SIRT</td>
+
+
+      </tr>
+   </table>
+
+</body>
+
+</html>
+
+
+
+
+
+
+//wednesday
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+
+   <style>
+      #p1{
+         border-color: aqua;
+         border-style: ridge;
+         border-radius: 10px;
+         margin: 12px 9px 8px 10px;
+      }
+
+      #p2{
+         border-color: rgb(25, 29, 145);
+         border-style: groove;
+         border-radius: 10px;
+         margin: 12px 9px 8px 10px;
+
+      }
+
+      #p3{
+         border-color: palevioletred;
+         border-style: double;
+         border-radius: 10px;
+         margin: 12px 9px 8px 10px;
+      }
+
+      #p4{
+         border-color: rgb(180, 51, 141);
+         border-style: dotted;
+         border-radius: 10px;
+         margin: 12px 9px 8px 10px;
+      }
+
+      #p5{
+         border-color: peachpuff;
+         border-style: dashed;
+         border-radius: 10px;
+         margin: 12px 9px 8px 10px;
+      }
+
+      #p6{
+         /* border:purple 10px;            short hand means ek hi sab use karna       */
+      }
+      
+   </style>
+
+</head>
+   
+
+<body>
+
+     
+   <div></div>
+      <p id="p1"> 
+      Madhya Pradesh, often called the "Heart of India," is a centrally located state known for its rich cultural
+      heritage, historical landmarks, and natural beauty.Madhya Pradesh, formed on 1 November 1956, is the
+      second-largest state in India by area and is strategically positioned in the center of the country. Its capital is
+      Bhopal, while Indore is the largest city and a major commercial hub.
+      The state is famous for its UNESCO World Heritage Sites such as the Khajuraho Group of Monuments,
+      Sanchi Stupa, and Bhimbetka rock shelters, which reflect its deep historical and artistic legacy. Known as
+      “Hindustan Ka Dil”, it offers diverse attractions ranging from majestic forts like Gwalior Fort to natural wonders
+      like the Marble Rocks of Narmada River and wildlife-rich reserves such as Kanha and Bandhavgarh National Parks,
+      home to the Bengal tiger.Economically, Madhya Pradesh is driven by agriculture, textiles, mining, and tourism,
+      with its fertile plains making it one of India's leading producers of wheat and soybeans. Culturally, the state is
+      a mosaic of traditions, languages, and festivals, blending tribal vibrancy with classical art forms. Its central
+      location also makes it a vital logistical hub for trade and connectivity across India.
+      In short, Madhya Pradesh embodies a unique mix of history, spirituality, nature, and modern growth, making it a
+      state that truly represents the essence of India.
+      Sources:</p>
+
+      <p id="p2"> 
+      Madhya Pradesh, often called the "Heart of India," is a centrally located state known for its rich cultural
+      heritage, historical landmarks, and natural beauty.Madhya Pradesh, formed on 1 November 1956, is the
+      second-largest state in India by area and is strategically positioned in the center of the country. Its capital is
+      Bhopal, while Indore is the largest city and a major commercial hub.
+      The state is famous for its UNESCO World Heritage Sites such as the Khajuraho Group of Monuments,
+      Sanchi Stupa, and Bhimbetka rock shelters, which reflect its deep historical and artistic legacy. Known as
+      “Hindustan Ka Dil”, it offers diverse attractions ranging from majestic forts like Gwalior Fort to natural wonders
+      like the Marble Rocks of Narmada River and wildlife-rich reserves such as Kanha and Bandhavgarh National Parks,
+      home to the Bengal tiger.Economically, Madhya Pradesh is driven by agriculture, textiles, mining, and tourism,
+      with its fertile plains making it one of India's leading producers of wheat and soybeans. Culturally, the state is
+      a mosaic of traditions, languages, and festivals, blending tribal vibrancy with classical art forms. Its central
+      location also makes it a vital logistical hub for trade and connectivity across India.
+      In short, Madhya Pradesh embodies a unique mix of history, spirituality, nature, and modern growth, making it a
+      state that truly represents the essence of India.
+      Sources:</p>
+
+      <p id="p3"> 
+      Madhya Pradesh, often called the "Heart of India," is a centrally located state known for its rich cultural
+      heritage, historical landmarks, and natural beauty.Madhya Pradesh, formed on 1 November 1956, is the
+      second-largest state in India by area and is strategically positioned in the center of the country. Its capital is
+      Bhopal, while Indore is the largest city and a major commercial hub.
+      The state is famous for its UNESCO World Heritage Sites such as the Khajuraho Group of Monuments,
+      Sanchi Stupa, and Bhimbetka rock shelters, which reflect its deep historical and artistic legacy. Known as
+      “Hindustan Ka Dil”, it offers diverse attractions ranging from majestic forts like Gwalior Fort to natural wonders
+      like the Marble Rocks of Narmada River and wildlife-rich reserves such as Kanha and Bandhavgarh National Parks,
+      home to the Bengal tiger.Economically, Madhya Pradesh is driven by agriculture, textiles, mining, and tourism,
+      with its fertile plains making it one of India's leading producers of wheat and soybeans. Culturally, the state is
+      a mosaic of traditions, languages, and festivals, blending tribal vibrancy with classical art forms. Its central
+      location also makes it a vital logistical hub for trade and connectivity across India.
+      In short, Madhya Pradesh embodies a unique mix of history, spirituality, nature, and modern growth, making it a
+      state that truly represents the essence of India.
+      Sources:</p>
+
+      <p id="p4"> 
+      Madhya Pradesh, often called the "Heart of India," is a centrally located state known for its rich cultural
+      heritage, historical landmarks, and natural beauty.Madhya Pradesh, formed on 1 November 1956, is the
+      second-largest state in India by area and is strategically positioned in the center of the country. Its capital is
+      Bhopal, while Indore is the largest city and a major commercial hub.
+      The state is famous for its UNESCO World Heritage Sites such as the Khajuraho Group of Monuments,
+      Sanchi Stupa, and Bhimbetka rock shelters, which reflect its deep historical and artistic legacy. Known as
+      “Hindustan Ka Dil”, it offers diverse attractions ranging from majestic forts like Gwalior Fort to natural wonders
+      like the Marble Rocks of Narmada River and wildlife-rich reserves such as Kanha and Bandhavgarh National Parks,
+      home to the Bengal tiger.Economically, Madhya Pradesh is driven by agriculture, textiles, mining, and tourism,
+      with its fertile plains making it one of India's leading producers of wheat and soybeans. Culturally, the state is
+      a mosaic of traditions, languages, and festivals, blending tribal vibrancy with classical art forms. Its central
+      location also makes it a vital logistical hub for trade and connectivity across India.
+      In short, Madhya Pradesh embodies a unique mix of history, spirituality, nature, and modern growth, making it a
+      state that truly represents the essence of India.
+      Sources:</p>
+
+      <p id="p5"> 
+      Madhya Pradesh, often called the "Heart of India," is a centrally located state known for its rich cultural
+      heritage, historical landmarks, and natural beauty.Madhya Pradesh, formed on 1 November 1956, is the
+      second-largest state in India by area and is strategically positioned in the center of the country. Its capital is
+      Bhopal, while Indore is the largest city and a major commercial hub.
+      The state is famous for its UNESCO World Heritage Sites such as the Khajuraho Group of Monuments,
+      Sanchi Stupa, and Bhimbetka rock shelters, which reflect its deep historical and artistic legacy. Known as
+      “Hindustan Ka Dil”, it offers diverse attractions ranging from majestic forts like Gwalior Fort to natural wonders
+      like the Marble Rocks of Narmada River and wildlife-rich reserves such as Kanha and Bandhavgarh National Parks,
+      home to the Bengal tiger.Economically, Madhya Pradesh is driven by agriculture, textiles, mining, and tourism,
+      with its fertile plains making it one of India's leading producers of wheat and soybeans. Culturally, the state is
+      a mosaic of traditions, languages, and festivals, blending tribal vibrancy with classical art forms. Its central
+      location also makes it a vital logistical hub for trade and connectivity across India.
+      In short, Madhya Pradesh embodies a unique mix of history, spirituality, nature, and modern growth, making it a
+      state that truly represents the essence of India.
+      Sources:</p>
+
+      <p id="p6"> 
+      Madhya Pradesh, often called the "Heart of India," is a centrally located state known for its rich cultural
+      heritage, historical landmarks, and natural beauty.Madhya Pradesh, formed on 1 November 1956, is the
+      second-largest state in India by area and is strategically positioned in the center of the country. Its capital is
+      Bhopal, while Indore is the largest city and a major commercial hub.
+      The state is famous for its UNESCO World Heritage Sites such as the Khajuraho Group of Monuments,
+      Sanchi Stupa, and Bhimbetka rock shelters, which reflect its deep historical and artistic legacy. Known as
+      “Hindustan Ka Dil”, it offers diverse attractions ranging from majestic forts like Gwalior Fort to natural wonders
+      like the Marble Rocks of Narmada River and wildlife-rich reserves such as Kanha and Bandhavgarh National Parks,
+      home to the Bengal tiger.Economically, Madhya Pradesh is driven by agriculture, textiles, mining, and tourism,
+      with its fertile plains making it one of India's leading producers of wheat and soybeans. Culturally, the state is
+      a mosaic of traditions, languages, and festivals, blending tribal vibrancy with classical art forms. Its central
+      location also makes it a vital logistical hub for trade and connectivity across India.
+      In short, Madhya Pradesh embodies a unique mix of history, spirituality, nature, and modern growth, making it a
+      state that truly represents the essence of India.
+      Sources:</p>
+
+
+
+   </div>
+
+</body>
+
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        body {
+            background-image: url("best-places-in-indore.jpg");
+            background-repeat: repeat-y;
+            background-attachment: initial;
+            background-attachment: fixed;
+            color: aliceblue;
+
+            
+
+
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <div>
+        <p>
+            The Account class encapsulates the account balance and provides methods to update it.Encapsulation refers to
+            the
+            bundling of data and methods that operate on the data within a single unit, often a class, while restricting
+            access
+           </p>
+    </div>
+    <a href="URL_TO_YOUR_FACEBOOK_PAGE" class="fa fa-facebook"></a>
+
+</body>
+
+</html>
+
+
+
+/////
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <style>
+      *{
+         margin: 0;
+         padding: 0;
+
+
+      }
+      .Container{
+
+         min-height: 100vh;
+         display: flex;
+         flex-direction: column;
+         
+         
+      }
+
+      .Main{  
+         
+         color: black;
+         background-color: aquamarine;
+         text-align: center;   
+         font-family: Arial, Helvetica, sans-serif;
+      
+      }
+
+      .navbar{ 
+
+         background-color: blanchedalmond;
+         
+
+      }
+
+      .nav-item{
+         box-sizing: content-box;
+         
+         
+      
+
+
+
+
+      }   
+         
+         
+         
+
+         
+      
+      .Courses{
+               background-color: rgb(132, 245, 245);
+               flex: 1;
+               display: grid;
+               cursor: pointer;
+
+
+      }
+      .Footer{
+         background-color: rgb(195, 147, 241);
+         text-align: center;
+         padding-top: 20px;
+
+
+      
+
+      }
+      
+   </style>
+
+
+</head>
+
+<body>
+
+   <div class="Container">
+      <div class="Main">
+         <h1>Coding Thinker Institute</h1>
+      </div>
+
+      <div class="navbar">
+         <div class="nav-item">Home</div>
+         <div class="nav-item">Courses</div>
+         <div class="nav-item">About us</div>
+         <div class="nav-item">Contact</div>
+
+
+      </div>
+
+      <div class="Courses">
+         <div class="Courses"></div>
+         <h3>Python</h3>
+         <p>python is procedure language</p>
+
+         <div class="Courses"></div>
+         <h3>Web Dev</h3>
+         <p>Web Dev has include a html css</p>
+
+         <div class="Courses"></div>
+         <h3>Data Science</h3>
+         <p>Data Science has to be learne a data</p>
+
+         <div class="Courses"></div>
+         <h3>AI</h3>
+         <p>AI ia Artificial Intelligence</p>
+
+
+
+      </div>
+
+      <div class="Footer">
+         <h3>CopyRight Monika's Website</h3>
+      </div>
+
+   </div>
+
+</body>
+
+</html>
+
+//today
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Desigining & Understanding</title>
+
+    <style>
+        *{
+            box-sizing: border-box;
+            outline: 2px solid black;
+            font-size: medium;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+
+            
+        }
+        body{
+            margin:0;
+        }
+
+        .container{
+            height: 100vh;
+            display: flex;
+            justify-content:center;
+            align-items: center;
+            background-color:aqua
+        }
+    
+        .Box{
+            height:200px;
+            width:200px;
+            margin:20px;
+            padding:20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            background-color: beige;
+            background-size: cover;
+    
+            
+        }
+     
+
+
+
+
+    </style>
+</head>
+<body>
+
+
+    
+    <div class = "container">
+        
+    <div class="Box">Box 1</div>
+    <div class="Box">Box 2</div>
+    <div class="Box">Box 3</div>
+    <div class="Box">Box 4</div>
+    <div class="Box">Box 5</div>
+    <div class="Box">Box 6</div>
+    
+
+    </div>
+
+    
+
+    
+</body>
+</html>
+
+
+///<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Desigining & Understanding</title>
+
+    <style>
+        *{
+            box-sizing: border-box;
+            outline: 2px solid black;
+            font-size: medium;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+
+            
+        }
+        body{
+            margin:0;
+        }
+
+        .container{
+            height: 100vh;
+            display: flex;
+            justify-content:center;
+            align-items: center;
+            background-image: url("8lof3ofvh2zg9hbuvp3tqv63q5gj_1531911006_Dhuandhar_Falls.avif");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    
+        .Box{
+            height:200px;
+            width:200px;
+            margin:20px;
+            padding:20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            background-image: url("my.jpg");
+            background-size: cover;
+    
+            
+        }
+        .Boxs{
+            height:200px;
+            width:200px;
+            margin:20px;
+            padding:20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            background-image: url("Omkareswar-Temple-Mandhata-Madhya-Pradesh.webp");
+            background-size: cover;
+    
+            
+        }
+     
+    </style>
+</head>
+<body>
+    <!-- <header>
+        <div>My logo page</div>
+        <nav>
+            <img src = >
+        </nav>
+    </header> -->
+
+
+
+    <div class = "container">
+        
+    <div class="Box">Box 1</div>
+    <div class="Boxs">Box 2</div>
+    <div class="Box">Box 3</div>
+    <div class="Boxs">Box 4</div>
+    <!-- <div class="Box">Box 5</div>
+    <div class="Box">Box 6</div> -->
+    
+
+    </div>
+
+    
+
+    
+</body>
+</html>

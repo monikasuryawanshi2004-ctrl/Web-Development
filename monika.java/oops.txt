@@ -1,0 +1,1349 @@
+//Quokka - javasript use
+
+//int = 0 ;
+// boolean : false;
+// Integer = NuLL; 
+// String : Null;
+// Boolean : Null;
+
+//type casting is done both primmittive and non premittive type cating
+//reference means by value;
+// passing  by reference
+//for loop two for loop recursion nested for loop
+
+//LLD (low level design)
+//HLD (Highe level design)
+
+
+//initialaization through reference
+public class student {
+
+    int roll;
+    Integer marks;       
+    String name;            
+    boolean pass;           
+                            
+    public static void main(String[] args) {
+        student obj=new student();//Object creation
+        System.out.println("roll number is:"+obj.roll);
+        System.out.println("name is:"+obj.name);    
+        System.out.println("Name is:"+obj.marks);
+        System.out.println("passend ? :"+obj.pass);
+        System.out.println(Integer.max(56, 78));
+
+    }
+}
+
+good 
+// 1. initialization through reference;
+public class Student {
+
+    public int roll;    //only take  a data member
+    public String name;
+
+    public static void main(String[] args) {
+        Student s1=new Student();
+        s1.roll = 1;
+        s1.name = "Monika";
+        System.out.println("roll is" +s1.roll+ " name is"+ s1.name);
+        
+    }
+}
+//not a good trick
+// 2. initialization through reference;
+public class Student {
+
+    public int roll;
+    public String name;
+
+    public static void main(String[] args) {
+        Student s1=new Student();
+        s1.roll = 1;
+        s1.name = "Monika";
+        System.out.println("roll is" +s1.roll+ " name is "+ s1.name);
+
+        Student s2=new Student();
+        s2.roll = 2;
+        s2.name = "palak";
+        System.out.println("roll is" +s2.roll+ " name is "+ s2.name);
+
+        Student s3=new Student();
+        s3.roll = 3;
+        s3.name = "khushi";
+        System.out.println("roll is " +s3.roll+ " name is "+ s3.name);
+
+        Student s4=new Student();
+        s4.roll = 4;
+        s4.name = "riya";
+        System.out.println("roll is " +s4.roll+ " name is "+ s4.name);
+        
+    }
+}
+//not a good trick 
+// 3. initialization through method
+public class Student {
+
+    String name;
+    int age;
+
+    public void intilize(){
+        name = "Monika";
+        age = 20;
+    }
+
+    public void display(){
+        System.out.println(" Name : "+name);
+        System.out.println(" Age : " +age);
+    }
+    
+    public static void main(String[] args) {
+        Student s1 = new Student();
+        s1.intilize();
+        s1.display();
+    }
+
+}
+// 4. initialization through method - kharab tarika hai kuki me to confuse
+public class Student {
+
+    String name;
+    int age;
+
+    public void intilize(String str, int x){
+        name = str;
+        age = x;
+    }
+
+    public void display(){
+        System.out.println(" Name : "+name);
+        System.out.println(" Age : " +age);
+    }
+    
+    public static void main(String[] args) {
+        Student s1 = new Student();
+        s1.intilize("Monika",20);
+        s1.display();
+    }
+
+}
+
+// 5. initialization through method - acha tarika
+public class Student {
+
+    public String name;  //instancr variable //data member
+    public int age;
+
+    public void intilize(String name, int x){
+        this.name = name; //member function
+        this.age = x;
+    }
+
+    public void display(){
+        System.out.println(" Name : "+name);
+        System.out.println(" Age : " +age);
+    }
+    
+    public static void main(String[] args) {
+        Student s1 = new Student();
+        s1.intilize("Monika",20);
+        s1.display();
+    }
+
+}
+
+//Costurctor Types
+// 1.Default Constructor
+public class Student {
+    int rollno;
+    public static void main(String[] args) {
+        Student st=new Student();
+        System.out.println("Default Value is " +st.rollno);
+    }
+}
+//2.no arguments Constructor
+public class Student {
+
+    int rollno;
+    Student(){
+        rollno = 1;
+        System.out.println("the roll number is Called");
+    }
+    public static void main(String[] args) {
+        Student st=new Student();
+        System.out.println("Default Value is " +st.rollno);
+    }
+}
+//3.parameterize construtor
+public class Main1 {
+
+    int length; //data member
+    int width;
+
+    Main1(int length, int width) {  //constructor
+        this.length = length;
+        this.width = width;
+
+    }
+
+    public void area() {
+        int area = length * width;       //member function
+        System.out.println("the area is" + area);
+    }
+
+    public static void main(String[] args) {
+        Main1 m1 = new Main1(5, 6); 
+        m1.area();
+    }
+
+}
+
+//construtor overloating 
+public class Main1 {
+
+    int a;
+    String b;
+
+    //no argument construtor
+    Main1() {
+        a = 0;
+        b = "unknown";
+    }
+
+    // parameterize construtor
+    Main1(int a) {
+        this.a = a;
+        b = "unknown";
+    }
+
+    // parameterize construtor
+    Main1(String b) {
+        a = 0;
+        this.b = b;
+    }
+
+    // parameterize construtor
+    Main1(int a, String b) {
+        this.a = a;
+        this.b = b;
+    }
+
+    // parameterize construtor
+    Main1(String b, int a) {
+        this.a = a;
+        this.b = b;
+    }
+
+    public void display() {
+        System.out.println("  a is : "+a+ " b is :" +b);
+    }
+
+    public static void main(String[] args) {
+        Main1 m1 = new Main1();
+        m1.display();
+
+        Main1 m2 = new Main1(6);
+        m2.display();
+
+        Main1 m3 = new Main1("Monika");
+        m3.display();
+
+        Main1 m4 = new Main1(73 ," Apply");
+        m4.display();
+
+        Main1 m5 = new Main1("valid" , 67);
+        m5.display();
+    }
+}
+//Copy Constructor Code
+public class Main1 {
+
+    int id;
+    String name;
+
+    Main1(int id ,String name){
+        this.id=id;
+        this.name=name;
+    }
+
+    //copy construtor
+    Main1(Main1 original){
+        this.id=original.id;
+        this.name = original.name;
+    }
+    public void display(){
+        System.out.println("id is " +id+ " name is "+name);
+    }
+
+    public static void main(String[] args) {
+        Main1 obj1=new Main1(7865, "Monika");
+        Main1 obj2=new Main1(obj1);
+
+        obj1.display();
+        obj2.display();
+    }
+}
+//Static block vs construtor
+public class Main1 {
+
+    static{
+        System.out.println("Static is executed first and only once");
+    }
+
+    Main1(){
+        System.out.println(" Construtor is called");
+    }
+
+    public static void main(String[] args) {
+        Main1 obj1 = new Main1();
+        Main1 obj2 = new Main1();
+        Main1 obj3 = new Main1();
+    }
+}
+//Construtor Chaininhg
+public class Person {
+    String name;
+    int age;
+    String city;
+
+    Person() {
+        this("unknown", 0);
+        System.out.println("No srgs constructor get called");
+
+    }
+
+    Person(String name, int age) {
+        this("unknown", 0, "unknown");
+        System.out.println("2nd parameterized constructor get called");
+    }
+
+    Person(String name, int age, String city) {
+        this.name = name;
+        this.age = age;
+        this.city = city;
+
+        System.out.println("3rd parameterized constructor get called");
+    }
+
+    public void display() {
+        System.out.println("Name is : " + name);
+        System.out.println("Age is : " + age);
+        System.out.println("City is : " + city);
+    }
+
+    public static void main(String[] args) {
+        Person p1 = new Person();
+        p1.display();
+
+        Person p2 = new Person("Monika", 20);
+        p2.display();
+
+        Person p3 = new Person("Khushi", 19, " Bhopal");
+        p3.display();
+    }
+}
+//public access modifier
+public class PublicExample {
+    public String message;
+
+    public PublicExample(){
+        message = "This ia a message";
+    }
+    public void display(){
+        System.out.println("Message is : " +message);
+    }
+
+    public static void main(String[] args) {
+        PublicExample obj = new PublicExample();
+        obj.display();
+    }
+}
+//public access modifier  message change karene pe
+public class PublicExample {
+    public String message;
+
+    public PublicExample(){
+        message = "This ia a message";
+    }
+    public void display(){
+        System.out.println("Message is : " +message);
+    }
+
+    public static void main(String[] args) {
+        PublicExample obj = new PublicExample();
+        obj.message="Hey I am";
+        obj.display();
+    }
+}
+//public Construtor //same file,class and package and diff. package access
+public class PublicConstrutorExample {
+    public int number;
+
+    public PublicConstrutorExample(int number){
+        this.number = number;
+
+    }
+
+    public void display(){
+        System.out.println("This is a number :"+number);
+    }
+
+    public static void main(String[] args) {
+        PublicConstrutorExample obj = new PublicConstrutorExample(23);
+        obj.display();
+    }
+}
+//Private access 
+ class PublicConstrutorExample {
+    private int number;
+
+    public PublicConstrutorExample(int number){
+        this.number = number;
+
+    }
+
+    public void display(){
+        System.out.println("This is a number :"+number);
+    }
+
+   
+    
+}
+public class InnerPublicConstrutorExample {
+     public static void main(String[] args) {
+        PublicConstrutorExample obj = new PublicConstrutorExample(23);
+        obj.display();
+    }
+    
+}
+//object Main class se hi bnanta hai
+//jaha Main method hai vo hi complie karte hai 
+public class Person {
+    String name;
+    int age;
+    public Person(String name , int age){
+        this.name=name;
+        this.age=age;
+    }
+    public void display(){
+        System.out.println("Name : "+name );
+        System.out.println("Age: "+age);
+    }
+}
+public class Person1{
+    public static void main(String[] args){
+        Person obj=new Person("Monika",20);
+        obj.display();
+    }
+}
+//Question ek hi mathod me karan
+public class laptop {
+    public int prize;
+    public String brand;
+    
+
+    public laptop(int prize, String brand){
+        this.prize = prize;
+        this.brand = brand;
+    }
+    public void display(){
+        System.out.println("Prize is"+prize);
+        System.out.println("Brand is "+ brand);
+        
+    }
+    public static void main(String[] args) {
+        laptop obj=new laptop(80000, "HP");
+    obj.display();
+    }
+}
+//Question 2 method bana ke karna 
+class laptop {
+    public int prize;
+    public String brand;
+    
+
+    public laptop(int prize, String brand){
+        this.prize = prize;
+        this.brand = brand;
+    }
+    public void display(){
+        System.out.println("Prize is"+prize);
+        System.out.println("Brand is "+ brand);
+        
+    }
+}
+public class Person1 {
+    public static void main(String[] args) {
+        laptop obj=new laptop(80000, "HP");
+    obj.display();
+    }
+}
+//public < protected < default<private
+//private access modifier  - only acess same class 
+
+
+//private access modifier
+ class Person {
+    private String name;
+    private int age;
+
+    public Person(String name, int age){
+        this.age = age;
+        this.name = name;
+    }
+
+    public void display(){
+        System.out.println("the age is" + age);
+        System.out.println("the name is" + name);
+    }
+    private void scecretmethod(){
+        System.out.println("This is a seccret method");
+    }
+
+    public void callscereat(){
+        scecretmethod();
+    } 
+}
+public class InnerPerson {
+    public static void main(String[] args) {
+        Person p1 = new Person("Monika",20);
+        p1.display();
+        p1.callscereat();
+    }
+
+    
+}
+//Getter Setter method
+class BankAccount {
+    private double balance;
+
+    public BankAccount(double balance){
+        this.balance = balance;
+    }
+
+    //getter method
+    public double getbalance(){
+        return balance;
+    }
+
+    //setter method
+    public void deposite(double amount){
+        if(amount > 0){
+            balance += amount;
+            
+        }else{
+            System.out.println("Invaild deposite enter more than zero");
+        }
+    }
+
+    public void withdraw(double amount){
+        if(amount > 0 && balance >= amount){
+            balance-=amount;
+        }else{
+            System.out.println("Naukari karne ki jarurat hai");
+        }
+    }
+}
+
+public class InnerBankAccount {
+    public static void main(String[] args) {
+        BankAccount account = new BankAccount(1000);
+
+        System.out.println("Current Balance is : "+ account .getbalance());
+        account.deposite(5000);
+        System.out.println("After deposite Current Balance is : "+ account .getbalance());
+        account.withdraw(500);
+        System.out.println("After withdraw Current Balance is : "+ account .getbalance());
+
+        account.withdraw(50000);
+        System.out.println("After withdraw Current Balance is : "+ account .getbalance());
+
+    }
+    
+}
+
+//private Construtor - singletone  or restrictted Instantiation
+
+
+class Utility {
+    private Utility() {
+        System.out.println("this ia an utility Construtor");
+    }
+
+    public static int Square(int x) {
+        return x * x;
+    }
+
+    public static void display() {
+        System.out.println("Hello from Utiliy Class");
+    }
+}
+
+public class InnerUtility {
+    public static void main(String[] args) {
+        // Utility u = new Utility();
+        System.out.println("Square of 4:" + Utility.Square(4));
+        Utility.display();
+
+    }
+
+}
+class Car {
+    public String engineStatus = "off";
+
+    public void startcar(){
+        turnOnEngine();
+        System.out.println("Car started");
+        
+    }
+
+    public void turnOnEngine(){
+        engineStatus = "on";
+        System.out.println("Engine Started");
+    }
+
+}
+public class InnerCar {
+    public static void main(String[] args) {
+        Car c = new Car();
+        c.startcar();
+
+        //c.turnOnEngine();
+    }
+
+}
+//create a class employe with private fields name and salry and use getter and setter method for each name and string
+//Constructor belongs to boject
+//Static belongs to class
+class Employe {
+    private double salary;
+    private String name;
+
+    public Employe(double salary, String name) {
+        this.salary = salary;
+        this.name = name;
+    }
+
+    public String getname() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public double getsalary() {
+        return salary;
+    }
+
+    public void setSalary(double salary) {
+        if (salary >= 0) {
+            System.out.println();
+        } else {
+            System.out.println("Salary should greater than be zero");
+        }
+    }
+    public void display(){
+        System.out.println("Name is "+name);
+        System.out.println("Salary is"+ salary);
+    }
+
+    public static void main(String[] args) {
+        Employe E1 = new Employe(50000, "Monika");
+        System.out.println("Name using getName"+E1.getname());
+        System.out.println("Salary using getSalary"+E1.getsalary());
+
+        E1.setName("Palak");
+        E1.setSalary(60000);
+
+        E1.display();
+    }
+}
+//Single inheritence
+//Parent class
+class Animal {
+    protected String name = "Animal";
+
+    public void makeSound() {
+        System.out.println("Animal Sound...");
+    }
+
+}
+    // child class
+    public class Dog extends Animal{
+
+    public void display() {
+        System.out.println("Dog" + name);
+        makeSound();
+
+    }
+
+    public static void main(String[] args) {
+        Dog d = new Dog();
+        d.display();
+    }
+}
+//Multilevel inheritence
+class GrandParent {
+    protected String name = "Suryawanshi family";
+
+    public void showFamily(){
+        System.out.println("Grandparent family");
+    }
+    
+}
+
+class Parent extends GrandParent{
+    public void showParent(){
+        System.out.println("This is a parent family");
+    }
+}
+
+public class Child extends Parent {
+    public void showChild(){
+        System.out.println("Child Family");
+    }
+
+    public static void main(String[] args) {
+        Child c = new Child();
+        c.showChild();
+        c.showParent();
+        c.showFamily();
+        System.out.println("family name is" +c.name);
+        
+    }
+}
+
+//hirechical inheritence
+class Vehicle {
+    protected void start(){
+        System.out.println("Vehicle Started");
+    }
+}
+
+class Car extends Vehicle {
+    protected void CarStart(){
+        System.out.println("Car Started");
+    }
+}
+
+class Bike extends Vehicle {
+    protected void BikeStart(){
+        System.out.println("Bike Started");
+    }
+}
+
+public class hirechicalInheritenceTest{
+    public static void main(String[] args) {
+        Car c = new Car();
+        c.CarStart();
+        c.start();
+
+        Bike b = new Bike();
+        b.BikeStart();
+        b.start();
+    }
+}
+//Super keyboard: use in Construtor  calling  
+class Animal{
+    Animal(String type){
+        System.out.println("Animal Construtor get called"+type);
+    }
+}
+ public class Cat extends Animal{
+    Cat(){
+        super("Dog");
+        System.out.println("Cat construtor get called");
+    }
+
+    public static void main(String[] args) {
+        Cat c = new Cat();
+        
+    }
+ }
+ // 1.Super keyboard: use in Method overrridig - runtime
+class Animal {
+    public void makesound() {
+        System.out.println("Animal Sound");
+    }
+}
+
+public class Cat extends Animal {
+    public void makesound() {
+        super.makesound();
+        System.out.println("Cat sound");
+    }
+
+    public static void main(String[] args) {
+        Cat c = new Cat();
+        c.makesound();
+    }
+
+}
+
+//2 Super keyboard: use in Method overrridig // alag method banakr
+class Animal {
+    public void makesound() {
+        System.out.println("Animal Sound");
+    }
+}
+
+public class Cat extends Animal {
+    public void makesound() {
+        //super.makesound();
+        System.out.println("Cat sound");
+    }
+    public void Call(){
+        super.makesound();
+    }
+
+    public static void main(String[] args) {
+        Cat c = new Cat();
+        c.makesound();
+    }
+
+}
+//Super keyboard:use in data member or fields //runtime polymorphim 
+class Animal{
+    String name = "Animla Name";
+
+    public void makesound(){
+        System.out.println("Animal Sound");
+    }
+}
+
+public class Cat extends Animal{
+    String name = "Shimba";
+
+    public void makesound(){
+        System.out.println("Cat sound:Meoww");
+        System.out.println("Cat name is :"+ name);
+        System.out.println("Animal name is :" + super.name);
+    }
+
+    public static void main(String[] args) {
+        Cat c = new Cat();
+        c.makesound();
+    }
+}
+//13/10/25
+1.//Protected access modifier
+class Animal {
+    protected String name = "Tiger";
+
+    protected void sound() {
+        System.out.println("Tiger bhow bhow");
+    }
+}
+
+public class testProtected {
+    public static void main(String[] args) {
+        Animal a = new Animal();
+        System.out.println("Animal name is"+a.name);
+        a.sound();
+        
+    }
+}
+2.//Protected access modifier - jab oject nhi to np ansmer
+class Animal {
+    protected String name = "Tiger";
+
+    protected void sound() {
+        System.out.println("Tiger bhow bhow");
+    }
+}
+class Cat extends Animal{
+    void makeSound(){
+        System.out.println("Meowww");
+        sound();
+    }
+}
+public class testProtected {
+    public static void main(String[] args) {
+        Animal a = new Animal();
+        System.out.println("Animal name is"+a.name);
+        a.sound();
+
+        Cat c = new Cat();
+        c.makeSound();
+        
+    }
+}
+3.//Protected access modifier - jab oject nhi to np ansmer overrridig concept
+//construtor ko private,public ,default,proteted
+//construtor ke static nhi likh sakte
+class Animal {
+    protected String name = "Tiger";
+    protected Animal(){
+        System.out.println("Animal Construtor get called");
+    }
+    protected void sound() {
+        System.out.println("Tiger bhow bhow");
+    }
+}
+class Cat extends Animal{
+    public Cat(){
+        super();
+            System.out.println("Cat Construtor called");
+        
+    }
+    void makeSound(){
+        System.out.println("Meowww");
+        sound();
+    }
+}
+public class testProtected {
+    public static void main(String[] args) {
+        Animal a = new Animal();
+        System.out.println("Animal name is:"+a.name);
+        a.sound();
+
+        Cat c = new Cat();
+        c.makeSound();
+        
+    }
+}
+//polymorphism - 1.compile time(static) method overloading 2.run time(dynamic)method overrriding
+//-Complie time polymorphism (method overloading - Calculator
+class Calculator {
+    int add(int a, int b){
+        return a+b;
+    }
+
+    int add(int a, int b,int c){
+        return a+b+c;
+    }
+
+    double add(double a, double b){
+        return a+b;
+    }
+    public static void main(String[] args) {
+        Calculator c = new Calculator();
+        System.out.println("The add is :"+c.add(23,45));
+        System.out.println("The add is :"+c.add(24,45,78));
+        System.out.println("The add is:"+c.add(34.5, 78.7));
+
+    }
+    
+}
+//Runtime polymorphism - Method Overriding //super keyboard is use for memory management // jab object nhi banana ho to super keyboard ka use
+//referencing concept- ager hum parent me change kar de to child me change ho jata hai
+class Animal{
+    void makesound(){
+        System.out.println("Animal sound");
+        
+    }
+}
+
+class Dog extends Animal{
+    @Override
+    void makesound(){
+        System.out.println("bhow bhow");
+        super.makesound();
+    }
+}
+class Cat extends Animal{
+    @Override
+    void makesound(){
+        System.out.println("Meowwwws");
+        super.makesound();
+    }
+}
+public class TestPolymorphism {
+    public static void main(String[] args) {
+        Animal a;
+        a = new Dog();
+        a.makesound();
+
+        a = new Cat();
+        a.makesound();
+    }
+}
+//polymorphism with array and loops
+class Shape{
+    void draw(){
+        System.out.println("Drawing in shape");
+    }
+}
+
+class Circle extends Shape{
+    int x = 10;
+    String str = "Cricle";
+    @Override
+    void draw(){
+        System.out.println("Drawing a circle");
+    }
+}
+class Square extends Shape{
+    @Override
+    void draw(){
+        System.out.println("Drawing a square");
+    }
+}
+public class TestPolymorphism {
+
+    public static void main(String[] args) {
+        Shape[] shapes = new Shape[2];
+        shapes[1] = new Circle();
+        shapes[0] = new Square();
+
+        for(Shape s: shapes){
+            s.draw();
+        }
+    }
+}
+//Final Keyword : in variable
+class Circle {
+    final double PI = 3.14;
+    double radius;
+
+Circle(double radius){
+    this.radius=radius;
+    //PI=6.7;
+}
+double area(){
+    return PI*radius*radius;
+}
+public static void main(String[] args) {
+    Circle c = new Circle(4);
+    System.out.println("Area is :" +c.area());
+    }
+
+}
+//final Keyword :in method(final method can not be overridden)
+class Circle {
+   final double PI = 3.14;
+    double radius;
+
+    final public double area() {
+        return PI * radius * radius;
+    }
+
+}
+class chotaCircle extends Circle{
+    // public double area() {
+    //     return PI * radius * radius;
+    // }
+
+    
+}
+
+public class InnerCircle {
+    public static void main(String[] args) {
+        Circle c = new Circle();
+        System.out.println("Area is : " + c.area());
+
+    }
+
+}
+
+
+//final Keyword :in class(final class can not be extended)
+final class Circle {
+   final double PI = 3.14;
+    double radius;
+
+    final public double area() {
+        return PI * radius * radius;
+    }
+
+}
+class chotaCircle extends Circle{
+    // public double area() {
+    //     return PI * radius * radius;
+    // }
+    void area1(){
+        System.out.println("Area1");
+    }
+    
+}
+
+public class InnerCircle {
+    public static void main(String[] args) {
+        Circle c = new Circle();
+        System.out.println("Area is : " + c.area());
+
+    }
+
+}
+
+
+//final Keyword :in Object Reference(final class can not be reinatilized)
+ class Circle {
+   final double PI = 3.14;
+    double radius;
+
+    final public double area() {
+        return PI * radius * radius;
+    }
+
+}
+class chotaCircle extends Circle{
+    // public double area() {
+    //     return PI * radius * radius;
+    // 
+    }
+    void area1(){
+        System.out.println("Area1");
+    }
+    
+}
+
+public class InnerCircle {
+    public static void main(String[] args) {
+        final  Circle c = new Circle();
+        System.out.println("Area is : " + c.area());
+
+        //c=new Circle();//you can not reassign object
+
+    }
+
+}
+
+//static variable name change - class ke naam se access static hai
+//static Keyword in variable
+
+public class Main {
+    int x = 10;
+    static String str = "Monika";
+
+
+    public static void main(String[] args) {
+        Main obj=new Main();
+        int y=78;
+        System.out.println(y);
+        System.out.println(obj.x);
+        System.out.println(str);
+        
+    }
+
+}
+//static keyword in variable
+public class Student {
+    int roll_no;
+    String name;
+    static String college="Army institute of technology";
+
+    Student(int roll_no,String name){
+        this.roll_no = roll_no;
+        this.name = name;
+    }
+
+    void display(){
+        System.out.println("The roll number is :"+roll_no);
+        System.out.println("The name is :"+name);
+        System.out.println("The college is :"+college);
+    }
+
+    public static void main(String[] args) {
+        Student obj = new Student(1,"Monika");
+        Student obj1 = new Student(2,"Khushi");
+        Student.college="ITI";
+        obj.display();
+        obj1.display();
+    }
+    
+}
+//1.static Keyword
+public class Main1 {
+    int count = 0;
+
+    Main1(){
+        count++;
+        System.out.println(count);
+
+    }
+
+    public static void main(String[] args) {
+        Main1 m1 = new Main1();
+        Main1 m2 = new Main1();
+        Main1 m3 = new Main1();
+        Main1 m4 = new Main1();
+        Main1 m5 = new Main1();
+    }
+}
+//2.static Keyword
+public class Main1 {
+    static int count = 0;
+
+    Main1(){
+        count++;
+        System.out.println(count);
+
+    }
+
+    public static void main(String[] args) {
+        Main1 m1 = new Main1();
+        Main1 m2 = new Main1();
+        Main1 m3 = new Main1();
+        Main1 m4 = new Main1();
+        Main1 m5 = new Main1();
+    }
+}
+//Encapsulation
+class Employee {
+    //private variables - cannot be accessed directly from outside the class
+    private String name;
+    private int age;
+
+    // Public getter method for name
+    public String getName() {
+        return name;
+    }
+
+    // Public setter method for name
+    public void setName(String newName) {
+        name = newName;
+    }
+
+    // Public getter method for age
+    public int getAge() {
+        return age;
+    }
+
+    // Public setter method for age
+    public void setAge(int newAge) {
+        if (newAge > 0) {
+            age = newAge;
+        } else {
+            System.out.println("Age must be positive.");
+        }
+    }
+}
+// Main.java
+public class Main {
+    public static void main(String[] args) {
+        Employee emp = new Employee();
+
+        // Setting values using setters
+        emp.setName("Alice");
+        emp.setAge(30);
+
+        // Getting values using getters
+        System.out.println("Employee Name: " + emp.getName());
+        System.out.println("Employee Age: " + emp.getAge());
+    }
+}
+//Abstraction 
+//Abstration- data hiding // is similer to interface- not create an object //this is a  non instansiation
+//interface-multiple class ko handle karna //interface - never create a object
+//Interface - variable= public,static nad final
+
+//1.Abstraction class with Abstract method and concrete method
+abstract class Animal {
+    abstract void sound(); // Abstraction method
+
+    void breathe() {
+        System.out.println("Breathing");
+    }
+}
+
+class Dog extends Animal {
+    void sound() {
+        System.out.println("Bhow Bhow");
+    }
+
+    void eatFunction() {
+        System.out.println("Eating");
+
+    }
+
+}
+
+public class InnerAnimal {
+
+    public static void main(String[] args) {
+        Dog d = new Dog();
+        d.sound();
+        d.breathe();
+        d.eatFunction();
+    }
+}
+
+//Interface - default likhkar override kar sakte hai
+
+//Interface - 1.
+interface Main1 {
+    int MAX_SPEED = 100;
+    void fly();
+}
+
+class Drone implements Main1{
+    public void fly(){
+        System.out.println("Flying");
+    }
+}
+
+public class InnerMain1 {
+
+     public static void main(String[] args) {
+        Drone d = new Drone();
+        d.fly();
+    }
+}
+//Interface - 2.
+interface Main1 {
+    public final static int MAX_SPEED = 100;
+    //MAX_SPEED = 89;//it is final you can not change the value
+    void fly();
+}
+
+class Drone implements Main1{
+    public void fly(){
+        System.out.println("Flying");
+    }
+}
+
+public class InnerMain1 {
+
+     public static void main(String[] args) {
+        Drone d = new Drone();
+        d.fly();
+    }
+}
+interface Main1 {
+    public final static int MAX_SPEED = 100;
+    //MAX_SPEED = 89;//it is final you can not change the value
+    void fly();
+}
+
+class Drone implements Main1{
+    public void fly(){
+        System.out.println("Flying");
+    }
+}
+interface Vehicle{
+    //default method(it can be Overridden)
+    default void start(){
+        System.out.println("Car Starting");
+    }
+    //static method(belongs to the interface)
+    static void stop(){
+        System.out.println("Vehicle Stopping");
+    }
+
+    //Private Mehod: can be accessad within the interface
+    private void interior(){
+        System.out.println("Interior is White Color");
+    }
+}
+class Car implements Vehicle{
+    @Override
+    public void start(){
+        System.out.println("Car Starting");
+    }
+}
+public class InnerMain1 {
+    public static void main(String[] args) {
+        Drone d = new Drone();
+        d.fiy();
+
+        Car c = new Car();
+        c.start();
+
+        Vehicle.stop();
+    }
+
+}
+
+
+    

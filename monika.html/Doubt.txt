@@ -1,0 +1,65 @@
+<!-- 1. -->
+<!DOCTYPE html>
+<html lange = "en">
+   <head>
+
+      <style>
+        html,body{
+            height : 100%;
+            background-size: cover;
+
+        }
+        #parellax{
+            height : 100%;
+            background-image: url(Sanchi.jpg)
+            
+        
+        }
+      </style>
+   </head>
+
+   <body>
+      <div id = "parellax"></div>
+   </body>
+
+</html>
+
+
+<!-- 4. -->
+<!DOCTYPE html>
+<html lange = "en">
+   <head>
+      <title>documents</title>
+
+      <style>
+         
+      <link  rei"styliesheat" herf = des.css";
+      </style>   
+   </head>
+
+   <body>
+      <h1> class = "a1"; Hello world </h1>
+      <h1> class = "a2"; Hello world </h1>
+      <h1> class = "a2"; Hello world </h1>
+      
+   </body>
+
+</html>
+
+//5.
+<!DOCTYPE html>
+<html>
+<head>
+   
+   <title>Document</title>
+</head>
+<body>
+   <div id = "des"></div>
+   <div id = "des"></div>
+
+   <link rel = "stylesheet" href= "des.css">
+
+
+   
+</body>
+</html>

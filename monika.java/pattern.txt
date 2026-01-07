@@ -1,0 +1,1311 @@
+//Pattern Printing:
+//1.Pattern Printing : square pattern  simple
+ 
+    *  *  *
+    *  *  *
+    *  *  * 
+            
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("Enter the number of rows and colums");
+
+        int numOfRows=scanner.nextInt();
+        int numOfColums=scanner.nextInt();
+    
+        for( int i = 1;i<=numOfRows; i++){
+            for(int j = 1;j <=numOfColums; j++){
+                System.out.print(" * ");
+            }
+            System.out.println();
+        }
+    }
+}
+//Pattern Printing :square pattern using recursion
+public class Main1 {
+    public static void printColumns(int col, int maxCol) {
+        if (col > maxCol) {
+            return;
+        }
+        System.out.println(" * ");
+        printColumns(col + 1, maxCol);
+    }
+
+    public static void printRows(int row, int maxRow, int maxCol) {
+        if (row > maxRow) {
+            return;
+        }
+
+        printColumns(1, maxCol);
+        System.out.println();
+        printRows(row + 1, maxRow, maxCol);
+
+    }
+
+    public static void main(String[] args) {
+        int rows = 3;
+        int cols = 3;
+        printRows(1, rows, cols);
+    }
+}
+//2.Pattern Printing : triangle pattern simple 
+
+    * 
+    *  * 
+    *  *  * 
+    *  *  *  * 
+    *  *  *  *  *
+                   
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("Enter the number of rows and colums");
+
+        int numOfRows=scanner.nextInt();
+        for( int rows = 1 ;rows<=numOfRows; rows++){
+            for(int cols = 1;cols<=rows; cols++){
+                System.out.print(" * ");
+            }
+            System.out.println();
+        }
+    }
+}
+//Pattern Printing : triangle pattern using recusion
+public class Main1 {
+    public static void printColumns(int col, int maxcol) {
+        if (col > maxcol) {
+            return;
+        }
+        System.out.print(" * ");
+        printColumns(col + 1, maxcol);
+    }
+
+    public static void printRows(int row, int maxRow) {
+        if (row > maxRow) {
+            return;
+        }
+        printColumns(1, row);
+        System.out.println();
+        printRows(row + 1, maxRow);
+
+    }
+
+    public static void main(String[] args) {
+        int rows = 5;
+        printRows(1, rows);
+    }
+}
+//3. pattern printing : ulta triangle pattern 
+
+    * * * * *
+    * * * *
+    * * *
+    * *
+    *
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int numOfRows = 5;
+        for(int row = 1; row<=numOfRows; row++){
+            for(int col=numOfRows; col>=row; col--){
+                System.out.print(" *");
+
+            }
+            System.out.println();
+        }
+    }
+}
+// pattern printing : ulta triangle pattern using recursion 
+public class Main1 {
+
+    public static void printColoumns(int stars) {
+        if (stars==0) {
+            return;
+        }
+        System.out.print(" * ");
+        printColoumns(stars - 1);
+    }
+
+    public static void printRows(int currentrow, int totalrows) {
+        if (currentrow > totalrows) {
+            return;
+        }
+        printColoumns(totalrows-currentrow+1);
+        System.out.println();
+        printRows(currentrow + 1, totalrows);
+    }
+
+    public static void main(String[] args) {
+        int totalrows = 5;
+        printRows(1, totalrows);
+
+    }
+}
+//4. Pattern Printing : Number Triangle pattern 
+
+    1                      
+    1 2                             
+    1 2 3          
+    1 2 3 4 
+    1 2 3 4 5   
+
+public class Main1 {
+    public static void main(String[] args) {
+
+        int numOfRows = 5;
+    
+        for (int row = 1; row <= numOfRows; row++) {
+            for(int col = 1;col<=row; col++){
+                System.out.print(col+" ");
+            }
+            System.out.println();
+        }
+        
+    }
+}
+//Pattern Printing : Number Triangle pattern  using recursion
+public class Main1 {
+
+    public static void printColoumns(int col, int maxcol) {
+        if (col > maxcol) {
+            return;
+
+        }
+        System.out.print(col + " ");
+        printColoumns(col + 1, maxcol);
+    }
+
+    public static void printRows(int row, int maxRow) {
+        if (row > maxRow) {
+            return;
+        }
+        printColoumns(1, row);
+        System.out.println();
+        printRows(row + 1, maxRow);
+    }
+
+    public static void main(String[] args) {
+        int rows = 5;
+        printRows(1, rows);
+    }
+}
+//5.Pattern Printing : ulta triangle number pattern printing
+
+    5 4 3 2 1 
+    5 4 3 2 
+    5 4 3 
+    5 4 
+    5 
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int numOfRows =  5;
+        for(int row = 1; row<=numOfRows; row++){
+            for(int col = numOfRows; col>=row; col--){
+                System.out.print(col+" ");
+            }
+            System.out.println();
+        }
+    }
+}
+// pattern printing :ulta triangle number pattern using recursion
+public class Main1 {
+
+    public static void printColoumns(int i) {
+        if (i == 0) {
+            return;
+        }
+        printColoumns(i - 1);
+        System.out.print(i + " ");
+    }
+
+    public static void printRows(int currentrows, int totalrows) {
+        if (currentrows > totalrows) {
+            return;
+        }
+        printColoumns(totalrows- currentrows + 1);
+        System.out.println();
+        printRows(currentrows + 1, totalrows);
+
+    }
+
+    public static void main(String[] args) {
+        int totalrows = 5;
+        printRows(1, totalrows);
+    }
+}
+//6.pattern printing : play button pattern use method and use ternary operator
+
+    * 
+    *  * 
+    *  *  * 
+    *  * 
+    * 
+
+public class Main1 {
+    public static void pattern (int n ){
+        for(int row = 0; row < 2*n; row++){
+            int totalColsInRow=row>2 ? 2*n-row : row;
+            for(int col = 0; col<totalColsInRow;col++){
+                System.out.print(" * ");
+            }
+            System.out.println();
+        }
+    }
+
+    public static void main(String[] args) {
+        int n = 3;
+        pattern(n);
+
+    }
+}
+//pattern printing : play button pattern use method and if else
+public class Main1 {
+    public static void pattern (int n ){
+        for(int row = 0; row < 2*n; row++){
+            int totalColsInRow;
+            if(row>n){
+                totalColsInRow=2*n-row;
+            }else{
+                totalColsInRow= row;
+            }
+            for(int col = 0; col<totalColsInRow;col++){
+                System.out.print(" * ");
+            }
+            System.out.println();
+        }
+    }
+    
+    public static void main(String[] args) {
+        int n = 3;
+        pattern(n);
+
+    }
+}
+//pattern printing : Play button Pattern by recursion
+
+public class Main1 {
+
+    public static void printColumn(int count) {
+        if (count == 0) {
+            return;
+
+        }
+        System.out.print(" * ");
+        printColumn(count - 1);
+
+    }
+
+    public static void printRow(int row, int n) {
+        if (row == 2 * n) {
+            return;
+
+        }
+        int totalColsInRow = row > n ? 2 * n - row : row;
+        printColumn(totalColsInRow);
+        System.out.println();
+        printRow(row + 1, n);
+    }
+
+    public static void main(String[] args) {
+        int n = 3;
+        printRow(0, n);
+
+    }
+}
+//7.Play button Pattern by number use method and ternery operator 
+
+    1 
+    1 2 
+    1 2 3 
+    1 2 
+    1 
+
+public class Main1 {
+
+    public static void pattern(int n) {
+        for (int row = 0; row < 2 * n; row++) {
+            //ternary operator
+            int totalColsInRow=row>n ? 2*n-row : row;
+            for (int col = 1; col <= totalColsInRow; col++) {
+                System.out.print(col + " ");
+                
+            }
+            System.out.println();
+
+        }
+    }
+
+    public static void main(String[] args) {
+        int n=3;
+        pattern(n);
+
+    }
+} 
+//Play button Pattern by number  use method and if else
+public class Main1 {
+
+    public static void pattern(int n) {
+        for (int row = 0; row < 2 * n; row++) {
+            int totalColsInRow;
+            if (row>n) {
+                totalColsInRow=2*n-row;
+            }else{
+                totalColsInRow=row;
+            }
+            for (int col = 1; col <= totalColsInRow; col++) {
+                System.out.print(col + " ");
+                
+            }
+            System.out.println();
+
+        }
+    }
+
+    public static void main(String[] args) {
+        int n=3;
+        pattern(n);
+
+    }
+}
+//Play button Pattern by number using recursion
+
+public class Main1 {
+
+    public static void printColumn(int start,int end) {
+        if (start>end) {
+            return;
+
+        }
+        System.out.print(start+ " ");
+        printColumn(start + 1,end);
+
+    }
+
+    public static void printRow(int row, int n) {
+        if (row == 2 * n) {
+            return;
+
+        }
+        int totalColsInRow = row > n ? 2 * n - row : row;
+        printColumn(1,totalColsInRow);
+        System.out.println();
+        printRow(row + 1, n);
+    }
+
+    public static void main(String[] args) {
+        int n = 3;
+        printRow(0, n);
+
+    }
+}
+//8.Play button Pattern by number drecresing cols
+    
+    1 
+    2 1 
+    3 2 1 
+    2 1 
+    1 
+
+public class Main1 {
+
+    public static void pattern(int n) {
+        for (int row = 0; row < 2 * n; row++) {
+            int totalColsInRow;
+            //int totalColsInRow=row>n ? 2*n-row : row;
+            if (row>n) {
+                totalColsInRow=2*n-row;
+            }else{
+                totalColsInRow=row;
+            }
+            for (int col = totalColsInRow; col >= 1; col--) {
+                System.out.print(col + " ");
+                
+            }
+            System.out.println();
+
+        }
+    }
+
+    public static void main(String[] args) {
+        int n=3;
+        pattern(n);
+
+    }
+}
+//Play button Pattern by number using recursion
+
+public class Main1 {
+
+    public static void printColumn(int count) {
+        if (count == 0) {
+            return;
+
+        }
+        System.out.print(count+ " ");
+        printColumn(count - 1);
+
+    }
+
+    public static void printRow(int row, int n) {
+        if (row == 2 * n) {
+            return;
+
+        }
+        int totalColsInRow = row > n ? 2 * n - row : row;
+        printColumn(totalColsInRow);
+        System.out.println();
+        printRow(row + 1, n);
+    }
+
+    public static void main(String[] args) {
+        int n = 3;
+        printRow(0, n);
+
+    }
+}
+//9. pattern printing : flipped right angled triangle
+ 
+        *
+       **
+      ***
+     ****
+    *****
+
+public class Main1 {
+
+    public static void printPattern(int n){
+        for (int row = 1; row <=n; row++) {
+            for (int spaces = 0; spaces <=n-row; spaces++) {
+                System.out.print(" ");
+                
+            }
+            for (int col = 1; col <=row; col++) {
+                System.out.print("*");
+                
+            }
+            System.out.println();
+            
+        }
+    }
+
+    public static void main(String[] args) {
+        int n=5;
+        printPattern(n);
+
+        
+    }
+}
+//pattern printing :flipped right angled triangle using recursion
+public class Main1 {
+
+    public static void printColoumns(int count) {
+        if(count == 0){
+            return;
+        }
+        System.out.print("*");
+        printColoumns( count - 1);
+        
+    }
+
+    public static void printSpace(int start,int end) {
+        if(start>end){
+            return;
+        }
+        System.out.print(" ");
+        printSpace(start + 1, end);
+        
+    }
+
+    public static void printRows(int row , int n){
+        if(row > n){
+            return;
+        }
+        printSpace(0,n-row);
+        printColoumns(row);
+        System.out.println();
+        printRows(row+1, n);
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        printRows(1,n);
+    }
+}
+//10.pattern printing : ulta flipped right angled triangle
+
+    *****
+     ****
+      ***
+       **
+        *
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for (int row = 1; row <= n; row++) {
+            for (int space = 0; space <row-1 ; space++) {
+                System.out.print(" ");
+            }
+            for (int col = 1; col <=n-row+1; col++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+
+    }
+}
+// ulta flipped right angled triangle using recursion
+public class Main1 {
+
+    public static void printColoumns(int count) {
+        if(count == 0){
+            return;
+        }
+        System.out.print("*");
+        printColoumns( count - 1);
+        
+    }
+
+    public static void printSpace(int start,int end) {
+        if(start>end){
+            return;
+        }
+        System.out.print(" ");
+        printSpace(start + 1, end);
+        
+    }
+
+    public static void printRows(int row , int n){
+        if(row > n){
+            return;
+        }
+        printSpace(0,row-1);
+        printColoumns(n-row+1);
+        System.out.println();
+        printRows(row+1, n);
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        printRows(1,n);
+    }
+}
+//11.pattern printing : piramid pattern 
+
+       *
+      ***
+     *****
+    *******
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 4;
+        for(int row = 1; row <=n; row++){
+            for(int space = 0; space<=n-row; space++){
+                System.out.print(" ");
+            }
+            for(int col = 1; col<=2*row-1; col++){
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+
+    }
+}
+// pattern printing : piramid pattern using recursion
+public class Main1 {
+
+    public static void printColoumns(int count) {
+        if(count == 0){
+            return;
+        }
+        System.out.print("*");
+        printColoumns( count - 1);
+        
+    }
+
+    public static void printSpace(int start,int end) {
+        if(start>end){
+            return;
+        }
+        System.out.print(" ");
+        printSpace(start + 1, end);
+        
+    }
+
+    public static void printRows(int row , int n){
+        if(row > n){
+            return;
+        }
+        printSpace(0,n-row);
+        printColoumns(2*row-1);
+        System.out.println();
+        printRows(row+1, n);
+    }
+
+    public static void main(String[] args) {
+        int n = 4;
+        printRows(1,n);
+    }
+}
+
+//12. pattern printing : ulta piramid pattern 
+
+    *******
+     *****
+      ***
+       *
+
+public class Main1 {
+
+    public static void pattern(int n){
+        int odd = 1;
+        for(int row = 1; row<=n; row++){
+            for(int space=0; space<=row-1; space++){
+                System.out.print(" ");
+            }
+            for(int col = 1;col<=2*n-odd; col++){
+                System.out.print("*");
+            }
+            odd+=2;
+            System.out.println();
+        }
+    }
+
+    public static void main(String[] args) {
+        int n = 4;
+        pattern(n);
+    }
+}
+//pattern printing : ulta piramid pattern using recursion 
+
+public class Main1 {
+
+    public static void printColoumn(int count){
+        if(count==0){
+            return;
+        }
+        System.out.print("*");
+        printColoumn(count-1);
+
+    }
+    public static void printSpace(int space){
+        if(space==0){
+            return;
+        }
+        System.out.print(" ");
+        printSpace(space-1);
+    }
+
+    public static void printRows(int row, int n ,int odd){
+        if(row>n){
+            return;
+        }
+        printSpace(row-1);
+        printColoumn(2*n-odd);
+        System.out.println();
+        printRows(row+1 ,n,odd+2);
+    }
+    public static void main(String[] args) {
+        int n = 4;
+        printRows(1,n,1);
+    }
+}
+//13 pattern printing : piramid pattern 
+
+/*
+ 
+     * 
+    * *
+   * * *
+  * * * *
+ * * * * *
+ 
+ */
+
+public class Main {
+
+    public static void printPattern(int n){
+        for (int row = 1; row <=n; row++) {
+            for (int spaces = 0; spaces <=n-row; spaces++) {
+                System.out.print(" ");
+                
+            }
+            for (int col = 1; col <=row; col++) {
+                System.out.print("* ");
+                
+            }
+            System.out.println();
+            
+        }
+    }
+
+    public static void main(String[] args) {
+        int n=5;
+        printPattern(n);
+
+        
+    }
+}
+//pattern printing : piramid pattern using recursion
+
+public class Main1 {
+
+
+    public static void printColoumn(int col){
+        if(col==0){
+            return ;
+        }
+        System.out.print("* ");
+        printColoumn(col - 1);
+
+    }
+    public static void printSpace(int space){
+        if(space==0){
+            return ;
+        }
+        System.out.print(" ");
+        printSpace(space-1);
+    }
+
+
+    public static void printRows(int row, int n){
+        if(row>n){
+            return ;
+        }
+        printSpace(n-row);
+        printColoumn(row);
+        System.out.println();
+        printRows(row+1,n);
+    }
+    public static void main(String[] args) {
+        int n = 5;
+        printRows(1,n);
+    }
+}
+//14 pattern printing : ulta piramid pattern using recursion
+
+     * * * * * 
+      * * * * 
+       * * * 
+        * * 
+         * 
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for(int row = 1; row<=n; row++){
+            for(int space = 0; space<=row-1; space++){
+                System.out.print(" ");
+            }
+            for(int col = 1; col<=n-row+1; col++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+
+    }
+}         
+
+//pattern printing : ulta piramid pattern using recursion
+public class Main1 {
+
+
+    public static void printColoumn(int col){
+        if(col==0){
+            return ;
+        }
+        System.out.print("* ");
+        printColoumn(col - 1);
+
+    }
+    public static void printSpace(int space ){
+        if(space==0){
+            return ;
+        }
+        System.out.print(" ");
+        printSpace(space-1);
+    }
+
+
+    public static void printRows(int row, int n){
+        if(row>n){
+            return ;
+        }
+        printSpace(row-1);
+        printColoumn(n-row+1);
+        System.out.println();
+        printRows(row+1,n);
+    }
+    public static void main(String[] args) {
+        int n = 5;
+        printRows(1,n);
+    }
+}
+
+//pattern printing
+
+* * * * * 
+ * * * * 
+  * * * 
+   * * 
+    * 
+    * 
+   * * 
+  * * * 
+ * * * * 
+* * * * * 
+
+public class Main1 {
+    public static void main(String[] args) {
+        int n = 5;
+        for (int row = 1; row <= 2 * n; row++) {
+            int spacecount;
+            if (row > n) {
+                 spacecount = 2 * n - row;
+            } else {
+                 spacecount = row-1;
+            }
+
+            for (int space = 1; space <= spacecount; space++) {
+                System.out.print(" ");
+            }
+
+            int totalCols;
+            if (row > n) {
+                totalCols = row -n;
+            } else {
+                totalCols = n-row + 1;
+            }
+            for (int col = 1; col <=totalCols; col++) {
+                System.out.print("* ");
+
+            }
+
+            System.out.println();
+
+        }
+    }
+
+}
+//pattern printing : using recursion
+public class Main1 {
+
+    public static void printColoumn(int col) {
+        if (col == 0) {
+            return;
+        }
+        System.out.print("* ");
+        printColoumn(col - 1);
+    }
+
+    public static void printspace(int space) {
+        if (space == 0) {
+            return;
+        }
+        System.out.print(" ");
+        printspace(space - 1);
+    }
+
+    public static void printrows(int row, int n) {
+        if (row > 2 * n) {
+            return;
+        }
+
+        int spacecount = row > n ? 2 * n - row : row - 1;
+        int totalcount = row > n ? row - n : n - row + 1;
+        printspace(spacecount);
+        printColoumn(totalcount);
+        System.out.println();
+        printrows(row + 1, n);
+
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        printrows(1, n);
+    }
+}
+// Diamand pattern simple
+
+     * 
+    * * 
+   * * * 
+  * * * * 
+ * * * * * 
+  * * * * 
+   * * * 
+    * * 
+     * 
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for (int row = 1; row <= 2 * n - 1; row++) {
+            int spacecount;
+            if (row > n) {
+                spacecount = row-n;
+            } else {
+                spacecount =  n-row;
+            }
+            for (int space = 0; space <= spacecount; space++) {
+                System.out.print(" ");
+            }
+
+            int colscount;
+            if (row >n) {
+                colscount = 2*n-row;
+            } else {
+                colscount = row;
+            }
+            for (int col = 1; col <= colscount; col++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+//Diamand pattern : using recursion
+public class Main1 {
+
+    public static void printColoumn(int col) {
+        if (col == 0) {
+            return;
+        }
+        System.out.print("* ");
+        printColoumn(col - 1);
+    }
+
+    public static void printSpace(int space) {
+        if (space == 0) {
+            return;
+        }
+        System.out.print(" ");
+        printSpace(space - 1);
+    }
+
+    public static void printRows(int row, int n) {
+        if (row > 2*n-1) {
+            return;
+        }
+        int spacecount = row > n ? row - n : n - row;
+        int colscount = row > n ? 2 * n - row : row;
+        printSpace(spacecount);
+        printColoumn(colscount);
+        System.out.println();
+        printRows(row + 1, n);
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        printRows(1, n);
+
+    }
+}
+
+incomplete
+    *
+   ***
+  *****
+ *******
+  *****
+   ***
+    *
+    incomplete
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 4; 
+        for(int row = 1; row<=2*n-1; row++){
+            int spacecount;
+            if(row>n){
+                spacecount = row-n;
+            }else{
+                spacecount = n-row;
+            }
+            for(int space = 0; space<=spacecount; space++){
+                System.out.print(" ");
+            }
+            int colcount;
+            if(row>n){
+                colcount =;
+            }else{
+                colcount =2*row-1;
+            }
+            
+            for(int col = 1; col<=colcount; col++){
+                System.out.print("*");
+            }
+    
+            System.out.println();
+        }
+
+    }
+}
+
+
+// pattern printing : holo triangle
+
+    * 
+   * * 
+  *   * 
+ *     * 
+*********
+
+// pattern printing : holo triangle
+public class Main1 {
+
+    public static void pattern(int n) {
+        for (int row = 1; row <= n; row++) {
+            for (int space = 1; space <= n - row; space++) {
+                System.out.print(" ");
+            }
+            if (row == 1) {
+                System.out.print("* ");
+            } else if (row ==  n) {
+                for (int col = 1; col <=  2*n-1 ; col++) {
+                    System.out.print("*");
+                }
+
+            } else {
+                System.out.print("* ");
+
+                for (int i = 2; i <= 2 * row - 3; i++) {
+                    System.out.print(" ");
+                }
+                System.out.print("* ");
+            }
+
+            System.out.println();
+
+        }
+
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        pattern(n);
+    }
+}
+
+//pattern printing : holo triangle using recursion 
+public class Main1 {
+
+    public static void printColoumn(int cols) {
+        if (cols == 0) {
+            return;
+        }
+        System.out.print("*");
+        printColoumn(cols - 1);
+    }
+
+    public static void printspace(int space) {
+        if (space == 0) {
+            return;
+        }
+        System.out.print(" ");
+        printspace(space - 1);
+
+    }
+
+    public static void printRows(int n, int row) {
+        if (row > n) {
+            return;
+        }
+
+        printspace(n - row);
+        if (row == 1) {
+            System.out.print("*");
+        } else if (row == n) {
+            printColoumn(2*n-1);
+            
+        } else {
+            System.out.print("*");
+            printspace(2*row-3);
+            System.out.print("*");
+        }
+        
+        System.out.println();
+        printRows(n, row + 1);
+
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        printRows(n, 1);
+    }
+
+}
+// pattern printing : ulta holo triangle simple 
+
+*********
+ *     *
+  *   *
+   * *
+    *
+
+public class Main1 {
+
+    public static void pattern(int n) {
+        int innerspace = 2 * n - 3;
+        for (int row = 1; row <= n; row++) {
+            for (int space = 1; space <= row - 1; space++) {
+                System.out.print(" ");
+            }
+            if (row == 1) {
+                for (int col = 1; col <= 2 * n - 1; col++) {
+                    System.out.print("*");
+                }
+            } else if (row == n) {
+                System.out.print("*");
+            } else {
+                System.out.print("*");
+                for (int i = 1; i <= innerspace; i++) {
+                    System.out.print(" ");
+                }
+                System.out.print("*");
+            }
+            innerspace-=2;
+            System.out.println();
+        }
+
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        pattern(n);
+    }
+}
+// pattern printing : ulta holo triangle using recursion
+
+public class Main1 {
+
+    public static void printColoumn(int cols) {
+        if (cols == 0) {
+            return;
+        }
+        System.out.print("*");
+        printColoumn(cols-1);
+    }
+
+    public static void printspace(int space) {
+        if (space == 0) {
+            return;
+        }
+        System.out.print(" ");
+        printspace(space-1);
+
+    }
+
+    public static void printrows(int n, int row, int innerspace) {
+        
+        if (row > n) {
+            return;
+        }
+        
+        printspace(row - 1);
+        
+        if (row == 1) {
+            printColoumn(2*n-1);
+
+        } else if (row == n) {
+            System.out.print("*");
+        } else {
+            System.out.print("*");
+            printspace(innerspace);
+            System.out.print("*");
+            
+        
+        }
+        
+        innerspace-=2;
+        System.out.println();
+        printrows(n, row + 1 ,innerspace);
+
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        int innerspace = 2*n-3;
+        printrows(n, 1 ,innerspace);
+    }
+}
+incomplete
+/*// pattern printing : holo triangle
+public class Main1 {
+
+    public static void pattern(int n) {
+
+        for (int row = 1; row <= 2 * n - 1; row++) {
+            int innerspace = 2 * row - 3;
+            int spacecount;
+
+            if (row > n) {
+                spacecount = row - n;
+            } else {
+                spacecount = n - row;
+            }
+            for (int space = 0; space <= spacecount; space++) {
+                System.out.print(" ");
+            }
+
+            if (row == 1||row==2*n-1) {
+                System.out.print("*");
+
+            } else if (row == n) {
+                for (int col = 1; col <= 2 * n - 1; col++){
+                    System.out.print("*");
+                }
+            }else {
+                System.out.print("*");
+                for (int i = 1; i <= 2 * row - 3; i++) {
+                    System.out.print(" ");
+                }
+                System.out.print("*");
+                
+            }if(row>n) {
+                for (int j = 2; j <= innerspace; j++) {
+                    System.out.print(" ");
+                }
+                System.out.print("*");
+            
+            }
+            innerspace-= 2;
+            System.out.println();
+
+        }
+
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        pattern(n);
+    }
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+

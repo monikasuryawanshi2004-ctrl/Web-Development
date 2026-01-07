@@ -1,0 +1,352 @@
+//pratice question
+//39.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int age = 65;
+        if(age<12){
+            System.out.println("Child ticket");
+        }else if(age<=12-60){
+            System.out.println("Adult ticket");
+        }else if(age>60){
+            System.out.println("Senior ticket");
+        }else{
+            System.out.println("NO avilable");
+        }
+    }
+}
+//19.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int number = 6;
+        if(number%2==0){
+            System.out.println(number+ " is even number");
+            if(number%3==0){
+                System.out.println(number+ "is divisible by 3");
+            }
+        }
+    }
+}
+//11.
+public class Main1 {
+
+    public static void main(String[] args) {
+        
+        for(int i = 10; i<20; i++){
+            if (i%15==0) {
+                System.out.println(i+" is range in 10 to 20");
+                
+            }
+        }
+    }
+}
+
+public class Main {
+
+    //static variable
+    static String schoolName="APS DK";
+
+    //Instance variable: Variable of a class
+    int age=27;
+    char grade='A';
+
+
+    public static void main(String[] args) {
+        //local variable 
+        int rollNo=101;
+        double percentage=92.7;
+        boolean  passed=true;
+
+        System.out.println("Roll No. :" + rollNo);
+        System.out.println("Percentage: " + percentage);
+        System.out.println("Passed : " + passed);
+
+        Main obj=new Main();
+
+       // System.out.println("Age is : "+ obj.age);
+        System.out.println("Grade is : "+ obj.grade);
+        System.out.println("School name is  : "+ schoolName);
+    }
+}
+
+//variable
+ import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+
+        int age=27;
+        double pi=3.14;
+        boolean isJavaFun=true;
+        char grade='A';
+        String name="Amit";
+
+        System.out.println("Name: "+ name);
+        System.out.println("Age: "+ age);
+        System.out.println("Grade: "+ grade);
+        System.out.println("PI value: "+ pi);
+        System.out.println("Is Java Fun: "+ isJavaFun);
+
+        int a=10,b=20;
+        int sum=a+b;
+        boolean isEqual=(a==b);
+
+        System.out.println("Sum of a and b is: "+ sum);
+        System.out.println("Are a and b equal ? "+ isEqual);
+
+        var city="Mumbai";
+        System.out.println("City is : "+ city);
+    }
+}
+
+
+
+
+
+prctice pattern printing 
+/*public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 3;
+        for(int row = 1; row<=n; row++){
+            for(int cols = 1; cols<=n; cols++){
+                System.out.print(" * ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+/*   * 
+     *  * 
+     *  *  * 
+     *  *  *  * 
+     *  *  *  *  * 
+                    */
+/*public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for(int row = 1; row<=n; row++){
+            for(int cols = 1; cols<=row; cols++){
+                System.out.print(" * ");
+            }
+            System.out.println();
+        }
+    }
+}*/
+/* 
+     *  *  *  *  * 
+     *  *  *  * 
+     *  *  * 
+     *  * 
+     * 
+                 */
+/*public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for(int row = 1; row<=n; row++){
+            for(int cols = n; cols>=row; cols--){
+                System.out.print(" * ");
+            }
+            System.out.println();
+        }
+    }
+}
+/* 
+1 
+1 2 
+1 2 3 
+1 2 3 4 
+1 2 3 4 5
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for(int row = 1; row<=n; row++){
+            for(int cols = 1; cols<=row; cols++){
+                System.out.print(cols+" ");
+            }
+            System.out.println();
+        }
+    }
+}
+/*  5 4 3 2 1 
+    5 4 3 2 
+    5 4 3 
+    5 4 
+    5 
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for(int row = 1; row<=n; row++){
+            for(int cols = n; cols>=row; cols--){
+                System.out.print(cols+" ");
+            }
+            System.out.println();
+        }
+    }
+}*/
+/*        *
+         **
+        ***
+       ****
+      *****
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for(int row = 1; row <=n; row++){
+            for(int spaces = 0; spaces<=n-row; spaces++){
+                System.out.print(" ");
+            }
+            for(int cols = 1; cols<=row; cols++){
+                System.out.print(" *");
+            }
+            System.out.println();
+        }
+    }
+}
+/*
+      *****
+       ****
+        ***
+         **
+          *
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for(int row = 1; row<=n; row++){
+            for(int space = 0; space<=row; space++){
+                System.out.print(" ");
+            }
+            for(int cols = n; cols>=row; cols--){
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+}*/
+
+
+ * 
+ *  *
+ *  *  *
+ *  *
+ *
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 3;
+        for(int row = 0; row<=2*n-1; row++){
+            int totalColsInrow = row > n ? 2*n-row : row ;
+            for(int cols = 1; cols<=totalColsInrow; cols++){
+                System.out.print(" * ");
+            }
+            System.out.println();
+
+        }
+    }
+}
+
+
+ * 
+ *  *
+ *  *  *
+ *  *
+ *
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 3;
+           for(int row = 0; row<=2*n-1; row++){
+            int  totalColsInrow;
+            if(row>n){
+                totalColsInrow = 2*n-row;
+            }else{
+                totalColsInrow = row;
+            }
+
+            for(int cols = 1; cols<=totalColsInrow; cols++){
+                System.out.print(" * ");
+            }
+            System.out.println();
+
+        }
+    }
+}
+public class Main1 {
+    public static void main(String[] args) {
+        int n = 5;
+        for(int row = 1; row<=n; row++){
+            for(int space = 0; space<n-row; space++){
+                System.out.print(" ");
+            }
+            for(int cols = 1; cols<=row; cols++){
+                System.out.print("* ");
+            }
+            System.out.println();
+
+        }
+        
+    }
+
+    
+}
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for(int row = 1; row<=n; row++){
+            for(int space = 1; space<=row-1; space++){
+                System.out.print(" ");
+            }
+            for(int cols = 1;cols<=n-row+1; cols++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+public class Main1 {
+
+    public static void printcoloumn(int cols){
+        if(cols==0){
+            return;
+        }
+        System.out.print("* ");
+        printcoloumn(cols-1);
+    }
+
+    public static void printspace(int space){
+        if(space==0){
+            return ;
+        }
+        System.out.print(" ");
+        printspace(space-1);
+    }
+
+    public static void printrows(int n, int row){
+        if(row>n){
+            return;
+        }
+        printspace(row-1);
+        printcoloumn(n-row+1);{
+        System.out.println();
+        printrows(n, row+1);    
+        }
+    } 
+
+    public static void main(String[] args) {
+        int n = 5;
+        printrows(n,1);
+    }
+}

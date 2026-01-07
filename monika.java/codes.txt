@@ -1,0 +1,3232 @@
+//Simple Java code 
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+        System.out.println(7);
+        System.out.println(9.876);
+        System.out.println('A');
+        System.out.println(true);
+        System.out.println(false);
+        System.out.println(78975346);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+        System.out.println("This is a integer:"+7);
+        System.out.println("This is a string :"+7);
+        System.out.println("This is a string :"+"A");
+        System.out.println("This  is a charater :"+'A');
+        System.out.println("This is a  boolean :"+true);
+        System.out.println("This is a boolean :"+false);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int x=10;
+        System.out.println("This is a Number printing it: "+x);
+            x=20;
+        System.out.println("This is a Number printing it: "+x);
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        int x=90;
+        System.out.println("The value of X is : "+ x);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println(7);
+    }
+}
+public class Main{
+public static void main(String[] args) {
+    System.out.println("Hello World ");
+    // (You can not directly write the value and print it )
+    System.out.println(9);
+    System.out.println(9.67);
+    System.out.println(7.3456789);
+    }
+}
+public class Main{
+public static void main(String[] args) {
+    int x=10;
+    System.out.println(x);
+     x=59;
+    System.out.println(x);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println("Byte Range is : "+ Byte.MIN_VALUE + " to "+ Byte.MAX_VALUE);
+        System.out.println("Short Range is : "+ Short.MIN_VALUE + " to "+ Short.MAX_VALUE);
+        System.out.println("Integer Range is : "+ Integer.MIN_VALUE + " to "+ Integer.MAX_VALUE);
+        System.out.println("Long Range is : "+ Long.MIN_VALUE + " to "+ Long.MAX_VALUE);
+        System.out.println("Float Range is : "+ Float.MIN_VALUE + " to "+ Float.MAX_VALUE);
+        System.out.println("Double Range is : "+ Double.MIN_VALUE + " to "+ Double.MAX_VALUE);
+        System.out.println("Character Range is : "+ (int)Character.MIN_VALUE + " to "+ (int)Character.MAX_VALUE);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+       // byte x=127;
+       byte x=128;// Range of byte is -128 to 127 so this will give error
+        System.out.println(x);
+    }
+}
+public class Main {
+
+    //static variable
+    static String schoolName="APS DK";
+
+    //Instance variable: Variable of a class
+    int age=27;
+    char grade='A';
+
+
+    public static void main(String[] args) {
+        //local variable 
+        int rollNo=101;
+        double percentage=92.7;
+        boolean  passed=true;
+
+        System.out.println("Roll No. :" + rollNo);
+        System.out.println("Percentage: " + percentage);
+        System.out.println("Passed : " + passed);
+
+        Main obj=new Main();
+
+       // System.out.println("Age is : "+ obj.age);
+        System.out.println("Grade is : "+ obj.grade);
+        System.out.println("School name is  : "+ schoolName);
+    }
+}
+public class Main {
+ 
+    public static void main(String[] args) {
+        int a=10;
+        int b=20;
+        int sum=a+b;
+        System.out.println("Sum: "+ sum);
+    }
+ }
+ //variable
+ import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+
+        int age=27;
+        double pi=3.14;
+        boolean isJavaFun=true;
+        char grade='A';
+        String name="Amit";
+
+        System.out.println("Name: "+ name);
+        System.out.println("Age: "+ age);
+        System.out.println("Grade: "+ grade);
+        System.out.println("PI value: "+ pi);
+        System.out.println("Is Java Fun: "+ isJavaFun);
+
+        int a=10,b=20;
+        int sum=a+b;
+        boolean isEqual=(a==b);
+
+        System.out.println("Sum of a and b is: "+ sum);
+        System.out.println("Are a and b equal ? "+ isEqual);
+
+        var city="Mumbai";
+        System.out.println("City is : "+ city);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int x=10;
+        x=90;
+        x=x+10;
+        System.out.println("This is a Number printing it: "+x);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int x=75;
+        x=55;
+        x=x+10;
+        System.out.println("This is a Number printing it: "+x);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int number=7;
+        System.out.println(number);
+         number=8;
+        System.out.println(number);
+        number=number+100;
+        System.out.println(number);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        byte b = 127;
+        System.out.println(b);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        byte b = 128;
+        System.out.println(b);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int a = 10, b = 3;
+    // 1.Arithematic Operator
+        System.out.println("Arithimatic Operaters :");
+
+        System.out.println("a + b = "+(a+b));
+        System.out.println("a - b = "+(a-b));
+        System.out.println("a * b = "+(a*b));
+        System.out.println("a / b = "+(a/b));
+        System.out.println("a % b = "+(a%b));
+        System.out.println();
+
+    // 2.Relaional Operator
+
+        System.out.println("Relational Operator:");
+        // a = 10, b = 3;
+        System.out.println("a == b"+ (a == b));
+        System.out.println("a != b"+ (a != b));
+        System.out.println("a > b"+  (a > b));
+        System.out.println("a < b"+  (a < b));
+        System.out.println("a >= b"+ (a >= b));
+        System.out.println("a <= b"+ (a <= b));
+        System.out.println();
+        
+
+    // 3.Logical Operator
+        boolean x = true, y = false;
+        System.out.println("Logical Operator");
+
+        System.out.println("x && y :"+(x && y));
+        System.out.println("x || y :"+(x || y));
+        System.out.println(" !x : "+ (!x));
+        System.out.println();
+
+    // 4.Bitwise Operator
+        int c = 5;
+        int d = 3;
+        System.out.println("Bitwise Operator :");
+        System.out.println("c & d = "+ (c & d));
+        System.out.println("c | d = "+ (c | d));
+        System.out.println("c ^ d = "+ (c ^ d));
+        System.out.println("~c = "+ (~c));
+        System.out.println();
+
+    // 5.Assignmaent Operator 
+        int e = 10;
+        System.out.println("Assignment Operator :");
+
+        System.out.println("Initial value of e:"+e);
+        e+=5;// e = e + 10
+        System.out.println("After e += 5: "+e);
+        e*=2;// e = e * 2// e = 15 * 2
+        System.out.println("After e *= 2:"+e);
+        System.out.println();
+
+    // 6.Increment nad Decrement Operators
+        int f = 5;
+
+        System.out.println("Increment/Decrement Operator :");
+        System.out.println("Initial value of f: "+f);
+        System.out.println("pre Increment ++f :"+ ++f);
+        System.out.println("After Pre Increment Value of f:"+f);
+        System.out.println("Post Increment f++ :"+f++);
+        System.out.println("After Post Indrement Value of f:"+f);
+        System.out.println("Pre dcrement --f:"+ --f);
+        System.out.println("After Pre Drement Value of f:"+f);
+        System.out.println("Post Dcrement --f :"+ f--);
+        System.out.println("After Post Dcreement Value of f:"+f);
+        System.out.println();   
+        
+    // 7. Ternary Operator
+        int g=20;
+        String result=(g>10) ? "Greater than 10" : "10 or less";
+        System.out.println("Ternary operator : ");
+        System.out.println("g= "+g+ ", Result: "+ result);
+        System.out.println();
+    }
+}
+//Implicit type casting
+public class Main {
+
+    public static void main(String[] args) {
+        int num = 10;
+        double result=num;
+        System.out.println(result);
+    }
+}
+//Explicit type casting
+public class Main {
+    
+    public static void main(String[] args) {
+        double num=10.6999;
+        int result=(int)num;
+        System.out.println(result);
+    }
+}
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+
+        //Implicit type Casting(widening Conversion)
+        System.out.println("implicit type casting: ");
+
+        byte b = 10;
+        short s = b;
+        int i = s;
+        long l = i;
+        float f = l;
+        double d = f;
+
+        
+        System.out.println("byte b = "+b);
+        System.out.println("short s = b = "+s);
+        System.out.println("int i = s "+i);
+        System.out.println("long l =  = "+l);
+        System.out.println("float f = l = "+f);
+        System.out.println("double d = f "+d);
+
+        System.out.println("Explicit Type Casting :");
+
+        double d2=99.99;
+        float f2=(float)d2;
+        long l2=(long)f2;
+        int i2=(int)l2;
+        short s2=(short)i2;
+        byte b2=(byte)s2;
+
+        System.out.println("double d2="+d2);
+        System.out.println("float f2= (float)d2 :"+f2);
+        System.out.println("long  l2= (long)f2 :"+l2);
+        System.out.println("int i2= (int)l2 :"+i2);
+        System.out.println("short s2= (short)i2 :"+s2);
+        System.out.println("byte b2= (byte)s2 :"+b2);
+
+
+        int big=130;
+        byte overFlow=(byte)big;
+        System.out.println("Overflow value is : "+ overFlow);
+    }
+}
+ 
+//Type casting: Implicit and Explicit Type Casting 
+public class Main {
+
+    public static void main(String[] args) {
+         
+        byte b1=127;
+        System.out.println(b1++);
+    }
+}
+//Type casting: Implicit and Explicit Type Casting 
+public class Main {
+
+    public static void main(String[] args) {
+         
+
+        byte b1=127;
+        int result=b1=(byte)(b1+1);
+        System.out.println(result);
+        System.out.println(b1); 
+    }
+}
+//Type casting: Implicit and Explicit Type Casting 
+public class Main {
+
+    public static void main(String[] args) {
+         
+
+        byte b1=127;
+        //int result=b1++;
+        //System.out.println(b1++);
+        int result=b1=(byte)(b1+1);
+        System.out.println(result);
+        System.out.println(b1); 
+    }
+}
+//Type casting: Implicit and Explicit Type Casting 
+ 
+public class Main {
+
+    public static void main(String[] args) {
+         byte b=65;
+         char ch=(char)b;
+         System.out.println(ch);
+
+         char ch1='A';
+         char ch2='B';
+         System.out.println(ch1%ch2);
+    }
+}    
+//Type casting: Implicit and Explicit Type Casting 
+ 
+public class Main {
+
+    public static void main(String[] args) {
+        float x=10.1f;
+        float y=3;
+        float result=x/y;
+        System.out.println(result);
+    }
+}
+
+//Quiz Test 
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int score = 0;  // To keep track of correct answers
+
+        System.out.println("Welcome to the Typecasting & Overflow Quiz!");
+        System.out.println("Answer the following questions:\n");
+
+    // Question 1
+        System.out.println("1) What is the result of (byte)(130)?");
+        System.out.println("a) 130");
+        System.out.println("b) -126");
+        System.out.println("c) 0");
+        System.out.print("Your answer: ");
+        char ans = sc.next().toLowerCase().charAt(0);
+        if (ans == 'b') {
+            System.out.println("Correct! (byte)(130) wraps around to -126 due to overflow.");
+            score++;
+        } else {
+            System.out.println("Wrong! The answer is b) -126.");
+        }
+        System.out.println();
+
+    //Question 2
+        System.out.println("2) What happens when you add 1 to byte value 127?");
+        System.out.println("a) 128");
+        System.out.println("b) -128");
+        System.out.println("c) Error");
+        System.out.print("Your answer: ");
+        ans = sc.next().toLowerCase().charAt(0);
+        if (ans == 'b') {
+            System.out.println("Correct! Adding 1 to 127 overflows and becomes -128.");
+            score++;
+        } else {
+            System.out.println("Wrong! The answer is b) -128.");
+        }
+        System.out.println();
+
+    // Question 3
+        System.out.println("3) What is the range of short data type?");
+        System.out.println("a) -32768 to 32767");
+        System.out.println("b) -128 to 127");
+        System.out.println("c) -2147483648 to 2147483647");
+        System.out.print("Your answer: ");
+        ans = sc.next().toLowerCase().charAt(0);
+        if (ans == 'a') {
+            System.out.println("Correct! short ranges from -32768 to 32767.");
+            score++;
+        } else {
+            System.out.println("Wrong! The answer is a) -32768 to 32767.");
+        }
+        System.out.println();
+
+    // Question 4
+        System.out.println("4) What is the result of (int)2147483647 + 1?");
+        System.out.println("a) 2147483648");
+        System.out.println("b) -2147483648");
+        System.out.println("c) Compilation error");
+        System.out.print("Your answer: ");
+        ans = sc.next().toLowerCase().charAt(0);
+        if (ans == 'b') {
+            System.out.println("Correct! Integer overflow results in -2147483648.");
+            score++;
+        } else {
+            System.out.println("Wrong! The answer is b) -2147483648.");
+        }
+        System.out.println();
+
+    // Question 5
+        System.out.println("5) What happens when you subtract 1 from byte value -128?");
+        System.out.println("a) -129");
+        System.out.println("b) 127");
+        System.out.println("c) Error");
+        System.out.print("Your answer: ");
+        ans = sc.next().toLowerCase().charAt(0);
+        if (ans == 'b') {
+            System.out.println("Correct! Subtracting 1 from -128 underflows to 127.");
+            score++;
+        } else {
+            System.out.println("Wrong! The answer is b) 127.");
+        }
+        System.out.println();
+
+        // New Questions start here
+
+    // Question 6
+        System.out.println("6) What is the output of this code?\nbyte b = 127;\nb = (byte)(b + 1);");
+        System.out.println("a) 128");
+        System.out.println("b) -128");
+        System.out.println("c) Compilation error");
+        System.out.print("Your answer: ");
+        ans = sc.next().toLowerCase().charAt(0);
+        if (ans == 'b') {
+            System.out.println("Correct! (byte)(b + 1) causes overflow to -128.");
+            score++;
+        } else {
+            System.out.println("Wrong! The answer is b) -128.");
+        }
+        System.out.println();
+
+    // Question 7
+        System.out.println("7) Which typecasting is done automatically by Java?");
+        System.out.println("a) Explicit (narrowing)");
+        System.out.println("b) Implicit (widening)");
+        System.out.println("c) Neither");
+        System.out.print("Your answer: ");
+        ans = sc.next().toLowerCase().charAt(0);
+        if (ans == 'b') {
+            System.out.println("Correct! Java performs implicit widening conversions automatically.");
+            score++;
+        } else {
+            System.out.println("Wrong! The answer is b) Implicit (widening).");
+        }
+        System.out.println();
+
+    // Question 8
+        System.out.println("8) What is the binary representation of -1 in 8-bit two's complement?");
+        System.out.println("a) 00000001");
+        System.out.println("b) 11111111");
+        System.out.println("c) 10000000");
+        System.out.print("Your answer: ");
+        ans = sc.next().toLowerCase().charAt(0);
+        if (ans == 'b') {
+            System.out.println("Correct! -1 is represented as all 1s in two's complement.");
+            score++;
+        } else {
+            System.out.println("Wrong! The answer is (b) 11111111.");
+        }
+        System.out.println();
+
+    // Question 9
+        System.out.println("9 What happens if you cast a larger type to smaller without explicit cast?");
+        System.out.println("(a) Automatic narrowing");
+        System.out.println("(b) Compile-time error");
+        System.out.println("(c) Runtime exception");
+        System.out.print("Your answer: ");
+        ans = sc.next().toLowerCase().charAt(0);
+        if (ans == 'b') {
+            System.out.println("Correct! You must explicitly cast to narrow types, else compile error occurs.");
+            score++;
+        } else {
+            System.out.println("Wrong! The answer is (b) Compile-time error.");
+        }
+        System.out.println();
+
+    // Question 10
+        System.out.println("10 What will be the value of int i after this code?\nint i = (int)2147483648L;");
+        System.out.println("(a) 2147483648");
+        System.out.println("(b) -2147483648");
+        System.out.println("(c) Compile error");
+        System.out.print("Your answer: ");
+        ans = sc.next().toLowerCase().charAt(0);
+        if (ans == 'b') {
+            System.out.println("Correct! Casting long 2147483648 to int overflows to -2147483648.");
+            score++;
+        } else {
+            System.out.println("Wrong! The answer is (b) -2147483648.");
+        }
+        System.out.println();
+
+        // Final Score
+        System.out.println("Quiz completed! Your score: " + score + "/10");
+        if(score == 10) {
+            System.out.println("Excellent! You nailed it.");
+        } else if(score >= 7) {
+            System.out.println("Good job! You understand most concepts.");
+        } else {
+            System.out.println("Keep practicing to improve your understanding.");
+        }
+
+        sc.close();
+    }
+}
+//if and else condition 
+public class Main {
+
+    public static void main(String[] args) {
+        int x=10;
+        if (x>7) {
+            System.out.println(x);
+        }
+        
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int x = 10;
+        if (x > 6) {
+            System.out.println("The value of x is :"+x);
+        }else{
+           System.out.println("The value of x is smaller than 6");
+       }
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int x = 4;
+        if (x > 6) {
+            System.out.println("The value of x is :"+x);
+        }else{
+           System.out.println("The value of x is smaller than 6");
+       }
+    }
+}
+// 
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        
+    Scanner input=new Scanner(System.in);
+
+    System.out.println("\n Input from User ");
+
+        System.out.print("Enter an integer: ");
+        int userInt = input.nextInt(); // Read integer input
+        System.out.println("You entered integer: " + userInt);
+
+        System.out.print("Enter a float: ");
+        float userFloat = input.nextFloat(); // Read float input
+        System.out.println("You entered float: " + userFloat);
+
+        System.out.print("Enter a double: ");
+        double userDouble = input.nextDouble(); // Read double input
+        System.out.println("You entered double: " + userDouble);
+
+        // Implicit casting of int to double
+        double castDouble = userInt; // int → double
+        System.out.println("Implicit cast of int to double: " + castDouble);
+
+        // Explicit casting of double to int
+        int castInt = (int) userDouble; // double → int
+        System.out.println("Explicit cast of double to int: " + castInt);
+
+        input.close(); // Close scanner 
+    }
+}
+//Adult or not
+public class Main {
+
+    public static void main(String[] args) {
+        int age= 20;{
+        if (age>=18);
+        System.out.println("You are an adult");
+        }
+    }
+} 
+//check whether a number Positive or not
+public class Main {
+
+    public static void main(String[] args) {
+        int number=34;
+        if(number>0) {
+            System.out.println(number+" is Positive number");
+        }
+    }
+}
+//check  whether a number Positive and negative
+public class Main {
+
+    public static void main(String[] args) {
+        int number=-34;
+        if(number>0) {
+            System.out.println(number+" is Positive number");
+        }else{
+            System.out.println(number+" is Negative number");
+        }
+    }
+}
+
+
+
+
+
+//check whether a number is even or odd
+public class Main {
+
+    public static void main(String[] args) {
+        int num = 9;
+        if(num%2==0){
+            System.out.println(num +" is an even number:");
+        }else{
+            System.out.println(num +" is an odd number:");
+        }
+    }
+}
+// Check whether a number is even or odd(user input )
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        int num=scanner.nextInt();
+        if(num%2==0){
+            System.out.println("Even Number");
+        }else{
+            System.out.println("Odd Number");
+        }
+    }
+}
+//find even or odd and check whether a number is positive or not
+public class Main {
+
+    public static void main(String[] args) {
+        int num = 9;
+        if(num%2==0){
+            System.out.println(num +" is an even number:");
+        }else{
+            System.out.println(num +" is an odd number:");
+        }if(num>0){
+            System.out.println(num +"is a positive number" );
+        }
+    }
+}
+//find even or odd
+public class Main {
+
+    public static void main(String[] args) {
+        int num = 9;
+        if(num%2==0){
+            System.out.println(num +" is an even number:");
+        }else if (num >0){
+            System.out.println(num +" num is a positive number:");
+        }else{
+            System.out.println(num + "is a odd number" );
+        }
+    }
+}
+//find even or odd
+public class Main {
+
+    public static void main(String[] args) {
+        int num=9;
+        if (num%2==0) {
+            System.out.println(num+ " is an even number");
+            
+        }else{
+            System.out.println(num+ " is an odd number");
+        }
+
+        if(num>0){
+            System.out.println(num+ " is a positive  number");
+
+        }else if(num%2!=0){
+            System.out.println(num+ " is an odd number");
+        }
+    }
+}
+//check whether a tempreature is hot or cold
+public class Main {
+
+    public static void main(String[] args) {
+        int temp=10;
+        if(temp>=30){
+            System.out.println("Hot");
+
+        }else if (temp>=15) {
+            System.out.println("Warm");
+            
+        }else{
+            System.out.println("Cold");
+        }
+    }
+}
+//grade marking Class
+public class Main {
+    public static void main(String[] args) {
+        int marks = 94;
+        if(marks>90){
+            System.out.println("Grade A");
+        }else if(marks>80){
+            System.out.println("Grade B");
+        }else if(marks>70){
+            System.out.println("Grade C");
+        }else{
+            System.out.println("maa baap ka naam rohsan kra h");
+        }
+    }
+}nested if
+//grade marking Class
+public class Main {
+    public static void main(String[] args) {
+        int marks = 40;
+        if(marks>90){
+            System.out.println("Grade A");
+        }else if(marks>80){
+            System.out.println("Grade B");
+        }else if(marks>70){
+            System.out.println("Grade C");
+        }else{
+            System.out.println("maa baap ka naam rohsan karaya hai");
+        }
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int num = 87;
+        if(num%3==0 && num%7==0){
+            System.out.println(num +" is divisible by 3 and 7");
+        }else{
+            System.out.println(num + "is  not divisible by 3 and 7");
+        }
+    }
+}
+//Nested  if
+public class Main {
+
+    public static void main(String[] args) {
+        int marks = 95;
+        if(marks>=90){
+            System.out.println("you are eligible for star Batch By Amit Sir");
+            if(marks>=94){                       
+                System.out.println("Chalo Project banate hai");
+            }else{
+                System.out.println("Thoda aur padhlo phir entery melegi");
+            }
+        }else{
+            System.out.println("Tum Netflix  dekho ,Life m padke pake kuch nhi h");
+        }
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int marks=95;
+
+        if (marks>=90) {
+            System.out.println("You are eligible for Star Batch By Amit sir");
+            if (marks>=94) {
+                System.out.println("Chalo Project Banate h");
+                
+            }else{
+                System.out.println("Thoda aur ppadlo phir entry milegi");
+            }
+            
+        }else{
+            System.out.println("Tum netflix dheko , life m padd k kuch nhi hota");
+            if (marks>=50) {
+                System.out.println("Galat sangat chodo , aur padlo pad sakte ho");
+                
+            }else{
+                System.out.println("Ek kaam kar , kheti bari shuru kar de");
+
+            }
+        }
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int marks=43;
+
+        if (marks>=90) {
+            System.out.println("You are eligible for Star Batch By Amit sir");
+            if (marks>=94) {
+                System.out.println("Chalo Project Banate h");
+                
+            }else{
+                System.out.println("Thoda aur ppadlo phir entry milegi");
+            }
+            
+        }else{
+            System.out.println("Tum netflix dheko , life m padd k kuch nhi hota");
+            if (marks>=50) {
+                System.out.println("Galat sangat chodo , aur padlo pad sakte ho");
+                
+            }else{
+                System.out.println("Ek kaam kar , kheti bari shuru kar de");
+
+            }
+        }
+    }
+}
+//switch case
+// find Day 
+public class Main {
+
+    public static void main(String[] args) {
+        int day = 3;
+        switch (day) {
+            case 1:
+                System.out.println("Monday");
+                break;
+            case 2:
+                System.out.println("Tuesday");
+                break;
+            case 3:
+                System.out.println("Wednesday");
+                break;
+            case 4:
+                System.out.println("Thursday");
+                break;
+            case 5:
+                System.out.println("Friday");
+                break;
+            case 6:
+                System.out.println("Saturday");
+                break; 
+            case 7:
+                System.out.println("Sunday");
+                break;                       
+            default:
+                System.out.println("Bhaiya ek week m 7 din hote h");
+        }
+    }
+}switch 
+public class Main {
+
+    public static void main(String[] args) {
+        int day = 3;
+        switch (day) {
+            case 1:
+                System.out.println("Monday");
+                break;
+            case 2:
+                System.out.println("Tuesday");
+                break;
+            case 3:
+                System.out.println("Wednesday");
+                
+            case 4:
+                System.out.println("Thursday");
+                break;
+            case 5:
+                System.out.println("Friday");
+                break;
+            case 6:
+                System.out.println("Saturday");
+                break; 
+            case 7:
+                System.out.println("Sunday");
+                break;                       
+            default:
+                System.out.println("Bhaiya ek week m 7 din hote h");
+        }
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        String role = "admin";
+        switch (role) {
+            case "admin":
+                System.out.println("Welcome admin");
+                break;
+            case "user":
+                System.out.println("Welcome user");
+                break;
+            case "vip":
+                System.out.println("Welcome vip");
+                break;    
+        
+            default:
+                System.out.println("You are not allowed here");
+        }
+    }
+}deafalt chalana
+public class Main {
+
+    public static void main(String[] args) {
+        String role = "admit";
+        switch (role) {
+            case "admin":
+                System.out.println("Welcome admin");
+                break;
+            case "user":
+                System.out.println("Welcome user");
+                break;
+            case "vip":
+                System.out.println("Welcome vip");
+                break;    
+        
+            default:
+                System.out.println("You are not allowed here");
+        }
+    }
+}
+//swich case find month
+public class Main {
+
+    public static void main(String[] args) {
+        int month = 5;
+        switch (month) {
+            case 1:
+                System.out.println("January");
+                break;
+            case 2:
+                System.out.println("fabruary");
+                break;
+            case 3:
+                System.out.println("March");
+                break;
+            case 4:
+                System.out.println("April");
+                break;
+            case 5:
+                System.out.println("May");
+                break;
+            case 6:
+                System.out.println("June");
+                break;
+            case 7:
+                System.out.println("July");
+                break;
+            case 8:
+                System.out.println("August");
+                break;
+            case 9:
+                System.out.println("September");
+                break; 
+            case 10:
+                System.out.println("October");
+                break;
+            case 11:
+                System.out.println("november");
+                break;
+            case 12:
+                System.out.println("December");
+                break;                                           
+        
+            default:
+                System.out.println("Only 12 month are there");
+        }
+    }
+}
+//nested switch 
+public class Main {
+
+    public static void main(String[] args) {
+        int department = 2;
+        int year = 3;
+
+        switch (department) {
+            case 1:
+                switch (year) {
+                    case 1:
+                        System.out.println("CSE - Frist year");
+                        break;
+                    case 2:
+                        System.out.println("CSE - Second year");
+                        break;
+                    case 3:
+                        System.out.println("CSE - Third year");
+                        break;
+                    case 4:
+                        System.out.println("CSE - fourth year");
+                        break;        
+                
+                    default:
+                        System.err.println("please enter Number between 1 to 4");
+                        break;
+                }
+                break;
+            case 2:  
+                switch (year) {
+                    case 1:
+                        System.out.println("Mechnical - first year");
+                        break;
+                    case 2:
+                        System.out.println("Mechnical - second year");
+                        break;
+                    case 3:
+                        System.out.println("Mechnical - third year");
+                        break;
+                    case 4:
+                        System.out.println("Mechnical - fourth year");
+                        break;
+                
+                    default:
+                        System.out.println("Please enter Number between 1 to 4");
+                        break;
+                }
+                break;
+            case 3:
+                switch (year) {
+                    case  1:
+                        System.out.println("Electrical - first year");
+                        break;
+                    case  2:
+                        System.out.println("Electrical - second year");
+                        break;
+                    case  3:
+                        System.out.println("Electrical - third year");
+                        break;
+                    case  4:
+                        System.out.println("Electrical - fourth year");
+                        break;
+
+                    default:
+                        System.out.println("Please enter Number between 1 to 4");
+                        break;
+                }
+                break;
+            case 4:
+                switch (year) {    
+                    case 1:                
+                        System.out.println("CSIT - first year");
+                        break;
+                    case 2:
+                        System.out.println("CSIT - second year");
+                        break;
+                    case 3:
+                        System.out.println("CSIT - third year");
+                        break;
+                    case 4:
+                        System.out.println("CSIT - fourth year");
+                        break;
+                    
+                    default:
+                        System.out.println("Please enter Number between 1 to 4");
+            
+                }    
+                break;         
+            default:
+                System.out.println("There are no more departments in our COLLEGE enter between 1-4");
+        }
+    
+    }
+
+}
+public class Main {
+    public static void main(String[] args) {
+        int day = 5;
+        String dayName;
+
+        switch (day) {
+            case 1:
+            case 2:
+            case 3:
+            case 4:
+            case 5:
+                dayName = "Weekday";
+                break;
+            case 6:
+            case 7:
+                dayName = "Weekend";
+                break;
+            default:
+                dayName = "Invalid day";
+        }
+
+        System.out.println(dayName);
+    }
+}
+//if else code
+public class Main1 {
+
+    public static void main(String[] args) {
+        int age=18;
+        if(age>=18){
+            System.out.println("You are Eligible to vote");
+        }else{
+            System.out.println("You are not Eligible to vote");
+        }
+        
+    }
+}
+//if else user input
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new  Scanner(System.in);
+        System.out.println("Enter a number:");
+        int age=scanner.nextInt();
+        if(age>=18){
+            System.out.println("You are Eligible to vote");
+        }else{
+            System.out.println("You are  not Eligible to vote");
+        }
+        
+    }
+}
+//if else user input
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("Enter a number: ");
+        int number=scanner.nextInt();
+        if (number%5==0) {
+            System.out.println(number+ " is divisible by 5");
+            
+        }else{
+            System.out.println(number+ " is not divisible by 5");
+
+        }
+    }
+}
+if else user input
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("Enter a number:");
+        int number=scanner.nextInt();
+        if (number%5==0 && number%8==0) {
+            System.out.println(number+ " is divisible by 5 and 8 both");
+            
+        }else{
+            System.out.println(number+ " is  divisible by 5 or 8 or not divisble by both");
+
+        }
+    }
+}
+if else character 
+public class Main1 {
+
+    public static void main(String[] args) {
+        char ch='y';
+        if (ch>='A' && ch<='Z') {
+            System.out.println(ch + " is UpperCase");
+            
+        }else{
+            System.out.println(ch + " is not UpperCase");
+        }
+    }
+}
+public class Main1 {
+
+    public static void main(String[] args) {
+        char ch=65;
+        if (ch>='A' && ch<='Z') {
+            System.out.println(ch + " is UpperCase");
+            
+        }else{
+            System.out.println(ch + " is not UpperCase");
+        }
+    }
+}
+//if else leap year condition
+public class Main1 {
+
+    public static void main(String[] args) {
+        // the year 100 is not a leap year
+        int year=100;
+        if ((year%4==0 && year%100!=0) || (year%400==0)) {
+            System.out.println("The year is Leap Year");
+            
+        }else{
+            System.out.println("The year is not a Leap Year");
+            
+        }
+    }
+}
+//For loop statemnt
+public class Main{
+  public static void main(String[] args) {
+    for(int i = 1;i<=100;i++){
+        if (i%2==0) {
+           System.out.print(i+" Even number"); 
+        } else  {
+            System.out.print( i+" Odd number");
+        } 
+    }
+  }
+}
+public class Main{
+  public static void main(String[] args) {
+    for(int i = 4;i<=100;i++){
+        if (i%2==0) {
+           System.out.print(i+" Even number"); 
+        }  if(i%2!=0) {
+            System.out.print( i+" Odd number");
+        } else {
+           System.out.print("It is a prime number"); 
+        } 
+    }
+  }
+}
+//Program for finding even number in a range
+// 1.Sulotion
+public class Main {
+
+    public static void main(String[] args) {
+        for(int i= 200; i <= 900; i++){
+        if(i%2==0){
+            System.out.println(i+ " ");
+            }
+        }
+    }
+} 
+//Program for finding even number in a range
+//2.solution
+public class Main {
+
+    public static void main(String[] args) {
+        for (int i = 200; i <=900; i+=2) {
+            System.out.print(i+ " ");
+        }
+    }
+}
+//Program for finding even number in a range
+//3.solution
+public class Main {
+
+    public static void main(String[] args) {
+        for (int i = 200; i <=900; i++) {
+            System.out.print(i++ + " ");
+        }
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        for(int i= 1; i <= 1000; i++){
+        if(i%5==0 && i%7==0){
+            System.out.print(i+ " ");
+            }
+        }
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        for(int i= 1; i <= 1000; i++){
+        if(i%5==0 && i%7==0){
+            System.out.print("is divisible by 5 and 7");
+            }
+        }
+    }
+}
+//while loop Statement 
+public class Main {
+
+    public static void main(String[] args) {
+        int i = 1;
+        while(i<=100){
+            System.out.print(i+" ");
+            i++;
+        }
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int i = 1;
+        while(i <= 1000){
+            if(i%5==0 && i%7==0){
+                System.out.print(i+ " ");
+            }
+        i++;    
+        }
+    }
+}
+//Do While Loop statement
+public class Main {
+
+    public static void main(String[] args) {
+        int i = 1;
+        do{
+            System.out.println(i+" ");
+            i++;
+        }while(i <= 100);
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        int i = 1;
+        do{
+            if(i%5==0 || i%7==0) {
+                System.out.print(i+" ");
+            }
+            i++;  
+
+        }while(i < 100);        
+            
+    }
+}
+//find the largest number
+import java.util.Scanner;
+
+public class Main {
+
+  public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+
+        int num1=scanner.nextInt();
+        int num2=scanner.nextInt();
+        int num3=scanner.nextInt();
+
+        int largest = num1;
+        if(num2>largest){
+            largest=num2;
+        }
+        if(num3>largest) {
+            largest=num3;
+
+        }
+        System.out.println("The Largest number is"+largest);
+
+    }
+}
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        
+
+        double num1=scanner.nextInt();
+        double num2=scanner.nextInt();
+        double num3=scanner.nextInt();
+
+        if(num1>num2 && num1>num3) {
+            System.out.println("the largset Number is :"+num1);
+        } else if(num2>num1 && num2>num3) {
+            System.out.println("The largest Number is:"+num2);
+        }else{
+            System.out.println("The largest Number is :"+num3);
+        }
+
+
+    }
+}
+//Sum of natural numbers 
+public class Main {
+
+    public static void main(String[] args) {
+        int sum = 0;
+        for(int i = 1; i<=100; i++) {
+            sum+=i; //sum=sum+i;
+    
+        }
+        System.out.println("The sum is :"+sum);
+    }
+}
+//Difference between evensum and oddsum
+public class Main {
+
+    public static void main(String[] args) {
+        int evenSum = 0;
+        int oddSum =0;
+        for(int i = 1; i<=100; i++) {
+            if(i%2==0){
+                evenSum+=i;
+            }else{
+                oddSum+=i;
+            }
+
+        }
+        System.out.println("The Difference is :"+(evenSum-oddSum));
+    }
+}
+//roots of quadratic equation
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+
+        System.out.println("Enter the value of a,b and c:");
+        double a=scanner.nextDouble();
+        double b=scanner.nextDouble();
+        double c=scanner.nextDouble();
+
+        double discriminant=b*b-4*a*c;
+
+        if (discriminant>0) {
+            double root1=(-b+Math.sqrt(discriminant))/(2*a);
+            double root2=(-b-Math.sqrt(discriminant))/(2*a);
+
+            System.out.println("The roots are real and different :");
+            System.out.println("Root 1 is :"+root1);
+            System.out.println("Root 2 is :"+root2);
+
+        } else if (discriminant==0) {
+            double root=-b/(2*a);
+
+            System.out.println("The are not Equal");
+            System.out.println("Root is "+root);
+        } else {
+            System.out.println("The equation has no real roots");
+        }
+    }
+        
+}
+// factorial of number using for loop
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("Enter a number:");
+        int num=scanner.nextInt();
+
+        int factorial=1;
+        for(int i = 1; i <=num; i++){
+            factorial=factorial*i;
+        
+        }
+        System.out.println("factorial of" +num+ " is "+factorial);
+     
+
+    }
+}
+//factorial with logging statement
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a number: ");
+        int num=sc.nextInt();
+
+        int factorial=1;
+        for (int i = 1; i <=num; i++) {
+            
+            factorial=factorial*i;
+            System.out.println(i + " ---> "+ factorial);
+            
+        }
+        System.out.println("Factorial of "+ num+ " is "+ factorial);
+        
+    }
+}
+// factorial using while loop
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("Enter a number:");
+        int num=scanner.nextInt();
+
+        int factorial=1;
+        int i = 1;
+        while(i <= num) {
+            factorial=factorial*i;
+            i++;
+        }
+        System.out.println("factorial of" +num+ " is "+factorial);
+
+    }
+}
+// factorial do while loop
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("Enter a number:");
+        int num
+
+        int factorial=1;
+        int i = 1;
+        do {
+            factorial=factorial*i;
+            i++;
+        }while (i <= num);
+         System.out.println("factorial of" +num+ " is "+factorial);
+    }
+}
+// find number of digits in an integer using for loop
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("enter a number");
+        int num=scanner.nextInt();
+        int count=0;
+
+        for(int i = num; i!=0; i/=10) {
+            count++;
+            System.out.println("Count is :"+count);
+        }
+        System.out.println("The number of digits in" +num+ "is" +count);
+
+    }
+}
+//find number of digits in an integer using while loop
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("enter a number");
+        int num=scanner.nextInt();
+        int count=0;
+
+        int i = num;
+        while(i!=0) {
+              count++;
+              System.out.println("Count is :"+count);
+              i/=10;
+        }
+        System.out.println("The number of digits in" +num+ "is" +count);
+    }
+}
+//revered the number
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("enter a number:");
+        int num=scanner.nextInt();
+        int reversed=0;
+
+        for(int i = num; i!=0; i/=10 ) {
+            int digits =i%10;
+            reversed=reversed*10+digits;
+        }
+        System.out.println("reverse of " + num + " is " + reversed);
+    }
+}
+//find pailindrome number
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("enter a number:");
+        int num=scanner.nextInt();
+        int reversed=0;
+
+        for(int i = num; i!=0; i/=10 ) {
+            int digits =i%10;
+            reversed=reversed*10+digits;//formula os reverse number 
+        }
+        if(num==reversed) {
+            System.out.println("pelidrome");
+        }else
+            System.out.println("is not pelindrome");
+    }
+}
+//Nested loop
+public class Main {
+
+    public static void main(String[] args) {
+        for(int i = 0; i<=3; i++){
+            for(int j = 0; j<=3;j++){
+                System.out.println(i+" "+j);
+            }
+        }
+    }
+}
+public class Main {
+
+    public static void main(String[] args) {
+        for(int i = 1; i <= 100; i++){
+            if(i%2==0){
+                for(int j= 1; i <=100; j++){
+                    System.out.println("");
+                }
+            }
+        }   
+    }
+}
+//Prime number or not
+public class Main {
+    public static void main(String[] args) {
+        int i = 7;
+
+        boolean isPrime = true;
+        for(int j = 2; j <= i/2;i++){
+            if(i%2==0){
+                isPrime =false;
+                break;
+            }
+        }
+        if(isPrime){
+            System.out.println(i+" is a prime number");
+        }
+    }
+}
+//prime number between two  Numbers
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the num1");
+        int num1 = sc.nextInt();
+        System.out.println("Enter the num2");
+        int num2 = sc.nextInt();
+
+        System.out.println("Prime numbers between : " + num1 + " and " + num2 + " are :");
+
+        for (int i = num1; i <= num2; i++) {
+            boolean isPrime = true;
+            if (i <= 1) {
+                isPrime = false;
+            } else {
+                for (int j = 2; j <= i / 2; j++) {
+                    if (i % j == 0) {
+                        isPrime = false;
+                        break;
+
+                    }
+                }
+            }
+            if (isPrime) {
+                System.out.print(i + " ");
+
+            }
+
+        }
+    }
+}
+//user input se character ka input lena aur character print karana 
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        char ch=scanner.next().charAt(0);
+        System.out.println(ch);
+    }
+}
+//user input se string ka input lena aur string print karana 
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter a string:");
+
+        String str = scanner.next();
+        System.out.println(str);
+    }
+}
+//Vowels And Consonat Count Code (user input)
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("enter a Sentence");
+
+        String sentence = scanner.nextLine();
+        sentence=sentence.toLowerCase();
+
+        int vowelCount =0;
+        int consonantCount = 0;
+
+        for(int i = 0; i <sentence.length();i++){
+            char c=sentence.charAt(i);
+            if(c>= 'a' && c<='z'){
+                if(c=='a'|| c=='e'|| c=='i'|| c=='o'|| c=='u'){
+                    vowelCount++;
+                }else{
+                    consonantCount++;
+                }
+
+
+            }
+        }
+        System.out.println("Sentences length :"+sentence.length());
+        System.out.println("Number of vowels are:"+vowelCount);
+        System.out.println("Number of consonant are:"+consonantCount);
+
+
+
+    }
+}
+//
+public class Main1 {
+
+    public static void main(String[] args) {
+        for(int i = 0; i <= 20; i++) {
+            if( i==11) {
+                break;
+            }
+            System.out.println(i+" ");
+            
+        }
+    }
+}
+// 
+public class Main1 {
+
+    public static void main(String[] args) {
+        for(int i = 1; i<=3;i++ ) {
+            for(int j = 1; j <= 3; j++) { 
+
+                System.out.println(i+" "+j);
+            }
+        }
+        
+    }
+}
+//break
+public class Main1 {
+
+    public static void main(String[] args) {
+        for(int i = 1; i <= 3; i++) {
+            for(int j = 1; j <=3; j++) {
+                if(i ==2 && j == 2) {
+                    break;
+                }
+                System.out.println(i+" "+j);
+            }
+            
+        }
+    }
+}
+// Continue 
+public class Main1 {
+
+    public static void main(String[] args) {
+        for(int i = 0; i <= 20; i++) {
+            if( i==8) {
+                continue;
+            }
+            System.out.println(i+" ");
+            
+        }
+    }
+}
+// 
+public class Main1 {
+
+    public static void main(String[] args) {
+        for(int i = 1; i <= 100; i++) {
+            if(i%3==0){
+                continue;
+            }
+            System.out.println(i+" ");
+        }
+    }
+}
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        for(int i = 1; i <=100; i++) {
+            if(i%3!=0){
+                continue;
+        
+            }
+            System.out.println(i+" ");
+        }
+    }
+}
+//find palindrome or not using while loop 
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a Number: ");
+
+        int num=sc.nextInt();
+
+        int originalNumber=num;
+        int reverNumber=0;
+
+        while (num!=0) {
+            int digit=num%10;
+            reverNumber=reverNumber*10+ digit;
+            num=num/10;
+            
+        }
+        //num=originalNumber; //reset value of num because we are doing operation on num
+
+        if (originalNumber==reverNumber) {
+            System.out.println(originalNumber + " is a palindrome");
+            
+        }else{
+            System.out.println(originalNumber+ " is not a palindrome");
+        }
+         
+    }
+}
+
+//Perfect Number or not 
+
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter the Number: ");
+        int number=sc.nextInt();
+        int sum=0;
+        for (int i = 1; i <=number/2; i++) {
+            if (number%i==0) {
+                sum+=i;  
+            }
+        }
+        if (sum==number) {
+            System.out.println(number+ " is a perfect Number");
+            
+        }else{
+            System.out.println(number+ " is not a perfect Number");
+
+        }
+    }
+}
+//Perfect Number between 1 to 1000
+
+public class Main1 {
+
+    public static void main(String[] args) {
+         
+
+        for (int number = 1; number <= 1000; number++) {
+            int sum = 0;
+
+            for (int i = 1; i <= number / 2; i++) {
+                if (number % i == 0) {
+                    sum += i;
+                }
+            }
+            if (sum == number) {
+                System.out.print(number + " ");
+
+            }
+
+        }
+
+    }
+}
+//Strong number or not
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter a number:");
+        int number=scanner.nextInt();
+        
+        int originalnumber = number;
+        int sum = 0;
+    
+        while(number!= 0) {
+            int digits=number%10;
+            int factorial=1;
+            for(int i = 1; i <= digits; i++){
+                factorial*=i;
+            }
+            sum += factorial;
+            number/=10;
+        }
+        if(sum == originalnumber){
+            System.out.println(originalnumber+  "is a strong number");
+        }else{
+            System.out.println(originalnumber+ "is not a strong number");
+        }
+    }
+}
+//find palindrome bretween 1 to 1000
+public class Main1 {
+
+    public static void main(String[] args) {
+
+        for (int num = 1; num <= 1000; num++) {
+            int originalNumber = num;
+            int reverNumber = 0;
+            int temp = num;
+
+            while (temp != 0) {
+                int digit = temp % 10;
+                reverNumber = reverNumber * 10 + digit;
+                temp = temp / 10;
+
+            }
+
+            if (originalNumber == reverNumber) {
+                System.out.print(originalNumber + " ");
+
+            }
+
+        }
+
+    }
+}
+//find palindrome with user input
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the Numbers : ");
+        int start = sc.nextInt();
+        int end = sc.nextInt();
+
+        for (int num = start; num <= end; num++) {
+            int originalNumber = num;
+            int reverNumber = 0;
+            int temp = num;
+
+            while (temp != 0) {
+                int digit = temp % 10;
+                reverNumber = reverNumber * 10 + digit;
+                temp = temp / 10;
+
+            }
+
+            if (originalNumber == reverNumber) {
+                System.out.print(originalNumber + " ");
+
+            }
+
+        }
+
+    }
+}
+//Armstrong number or not
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the Number :");
+        int number = sc.nextInt();
+
+        int originalNumber = number;
+        int result = 0;
+        int numOfDigits = 0;
+
+        int temp = number;
+        while (temp != 0) {
+            temp = temp / 10;
+            numOfDigits++;
+        }
+        temp = number;
+        while (temp != 0) {
+            int digit = temp % 10;
+            result = result + (int) Math.pow(digit, numOfDigits);
+            temp = temp / 10;
+
+        }
+        if (result == originalNum) {
+            System.out.println(originalNumber + " is a armstrong Number");
+
+        } else {
+            System.out.println(originalNumber + " is Not a armstrong Number");
+
+        }
+
+    }
+}
+//Strong num  between 1 to 100
+public class Main1 {
+
+    public static void main(String[] args) {
+        for(int num = 1;num <= 100;num++) {
+            int originalnum = num;
+            int sum = 0;
+            int temp = num;
+            while(temp!= 0){
+                int digit =num%10;
+                int factorial = 1;
+                for(int i = 1; i <=digit; i++){
+                 factorial*=i;//Factorial = i*factorial
+                }
+                sum+=factorial;
+                temp/=10;
+            }
+            if(sum==originalnum) {
+                System.out.println(num+"is a perfect number");
+            }
+
+
+        }
+    }
+}
+//Automorephic number (while loop)
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter 2 digit number");
+        int num = scanner.nextInt();
+
+        int square = num*num;
+        int temp = num;
+        int digits = 0;
+        while(temp!=0){
+            digits++;
+            temp/= 10;
+
+        }
+        int modulus=(int)Math.pow(10, digits);
+        int lastdigits=square%modulus;
+
+        if(lastdigits==num){
+            System.out.println("it is a automorphic number");
+
+        }else{
+            System.out.println("is not a automorphic number");
+        }
+        
+    }
+}
+//harshad number
+public class Main1 {
+    public static void main(String[] args) {
+        int num = 18;
+        int temp = num;
+        int digitsum = 0;
+        while(temp!=0){
+            int digit = temp%10;
+            digitsum+=digit; //digitsum = digitsum+digit
+        
+        temp/=10;
+        }
+        if(num%digitsum==0){
+            System.out.println("It is a harshad number:");
+        }else{
+            System.out.println("It ia not a harshad number:");
+        }
+    }
+}
+//Disarium number
+public class Main1 {
+
+    public static void main(String[] args) {
+        int number = 135;
+        int temp = number;
+        int digitCount=0;
+        int n = number;
+
+        while(n!= 0){
+            digitCount++;
+            n/=10;
+        }
+        int sum = 0;
+        temp = number;
+        int position = digitCount;
+
+        while(temp!=0){
+            int digit=temp%10;
+            sum+=Math.pow(digit, position);
+            temp/=10;
+        }
+        if(sum==number){
+            System.out.println(number+ "is a Diserium number");
+        }else{
+            System.out.println(number+"is not a diserium number");
+        }
+    }
+}
+//kerpeker number
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+
+        int num = 45;
+        int Square = num*num;
+        int digits = 0;
+        int temp = num;
+
+        while(temp!=0) {
+            digits++;
+            temp/=10;
+        }
+        int divisor=(int).Math.pow(10, digits);
+        int right = Square % divisor;
+        int left = Square /divisor;
+        if(left + right == num){
+            System.out.println("it is a kepreker number:");
+        }else{
+            System.out.println("it is not a kepreker number:");
+        }
+
+    }
+}
+//spy number
+public class Main1 {
+
+    public static void main(String[] args) {
+
+
+        int num = 123;
+        int temp = num;
+        int sum = 0;
+        int product = 1;
+
+        while(temp!=0) {
+            int digit = temp%10;
+            sum = digit;
+            product = digit;
+            temp/=10;
+
+        }
+        if(sum ==product){
+            System.out.println("it is a spy number:");
+        }else{
+            System.out.println("it is not spy number:");
+        }
+
+
+    }
+}
+//even or odd
+public class Main1 {
+
+    public static void main(String[] args) {
+        int number = 37;
+        int quoient=number/2;
+        int result=quoient*2;
+        if(result == number) {
+            System.out.println("it is even:");
+        }else{
+            System.err.println("it is odd:");
+        }    
+        
+        
+    }
+}
+ public class Main1 {
+
+    public static void main(String[] args) {
+        int number=37;
+        if ((number & 1)==0) {
+            System.out.println("It is Even Number");
+            
+        }else{
+            System.out.println("It is Odd Number");
+        }
+    }
+}
+
+//Binary Number or Not
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int number=1010101;
+        int temp=number;
+        boolean isBinary=true;
+
+        while (temp!=0) {
+            int digit=temp%10;
+            if (digit!=0 && digit!=1) {
+                isBinary=false;
+                break;
+                
+            }
+            temp=temp/10;
+            
+        }
+        if (isBinary) {
+            System.out.println("It is a Binary Number");
+            
+        }else{
+            System.out.println("It is not a binary ");
+        }
+    }
+}
+
+//Decimal to Binary
+public class Main1 {
+
+    public static void main(String[] args) {
+        int decimal=13;
+        int temp=decimal;
+        String binary="";
+        while (decimal>0) {
+            int remainder=decimal%2;
+            binary=remainder+binary;
+            decimal=decimal/2;
+
+            
+        }
+        System.out.println("Binary of : "+ temp+ " is " +binary);
+
+    }
+}
+
+
+//Decimal to Octal
+public class Main1 {
+
+    public static void main(String[] args) {
+        int decimal=12;
+        int temp=decimal;
+        String octal="";
+        while (decimal>0) {
+            int remainder=decimal%8;
+            octal=remainder+octal;
+            decimal=decimal/8;
+
+            
+        }
+        System.out.println("Binary of : "+ temp+ " is " +octal);
+
+    }
+}
+
+
+//Binary to Decimal
+
+public class Main1  {
+
+    public static void main(String[] args) {
+        int binary=1101;
+        int temp=binary;
+        int decimal=0;
+        int power=0;
+        while (binary>0) {
+            int digit=binary%10;
+            decimal+=digit*Math.pow(2, power);
+            binary=binary/10;
+            power++;
+            
+        }
+        System.out.println("Decimal of "+temp+ " is "+ decimal);
+        
+    }
+}
+//Octal to Decimal
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int octal=123;
+        int temp=octal;
+        int decimal=0;
+        int power=0;
+        while (octal>0) {
+            int digit=octal%10;
+            decimal+=digit*Math.pow(8, power);
+            octal=octal/10;
+            power++;
+            
+        }
+        System.out.println("Decimal of "+temp+ " is "+ decimal);
+        
+    }
+}
+
+
+
+
+
+
+
+
+
+//method use 
+//Hello world using method
+public class Main1 {
+    public static void display() {//Method declaration
+        System.out.println("Hello World");//method definition
+    }
+
+    public static void main(String[] args) {
+        display();//method calling
+        System.out.println("Hello  i am");
+    }
+}
+//Without user input
+//square of a number use void 
+public class Main1 {
+
+    public static void square(int number) {
+        int square = number*number;
+        System.out.println(square);
+        
+    }
+
+    public static void main(String[] args) {
+        int number = 5;
+        square(number);
+    }
+}
+//user input
+//square of a number use void 
+
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void square(int number) {
+        int square = number*number;
+        System.out.println("The square is: "+number+number);
+        
+    }
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a Number:");
+        int number=sc.nextInt();
+        square(number);
+    }
+}
+//Square of a number using user input and return type is integer
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static int square(int number) {
+        int square=number*number;
+        return square;
+        
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a number:");
+        int number = sc.nextInt();
+        int result = square(number);
+        System.out.println("The square is:"+ result);
+
+    }
+}
+//Square of a number using return type is integer
+public class Main {
+    public static int square(int number){
+        int result = number*number;
+        return result;
+    }
+
+    public static void main(String[] args) {
+        int number = 56;
+        int result = square(number);
+        System.out.println("result");
+
+    }
+}
+//find even or odd number using user input and return type is boolean
+//1.
+import java.util.Scanner;
+
+public class Main {
+
+    public static boolean isEven(int number){
+        if (number%2==0) {
+            return true;
+        }else{
+            return false;
+        }
+        //return number%2==0;
+         
+    }
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a Number: ");
+        int number=sc.nextInt(); 
+        if (isEven(number)) {
+            System.out.println("It is Even ");
+            
+        }else{
+            System.out.println("It is odd");
+        }
+        
+         
+    }
+}
+//find Even and odd number in boolean retrun type
+//2.
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static boolean isEven(int number) {
+        
+        return number%2==0;
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a nuumber");
+        int number=sc.nextInt();
+        if(isEven(number)){
+            System.out.println("It is even:");
+        }else{
+            System.out.println("it is odd");
+        }
+    
+    }
+}
+//multiplication use two parameters
+public class Main1 {
+    public static void multiplication(int x, int y){
+        int multiply = x*y;
+        System.out.println(multiply);
+
+    }
+
+    public static void main(String[] args) {
+        int x = 45;
+        int y = 43;
+        multiplication( x, y);
+    }
+}
+//prime number use void
+public class Main1 {
+
+    public static void Prime(int number) {
+        boolean isPrime = true;
+        for (int j = 2; j <= number / 2; j++) {
+            if(number%j==0){
+                isPrime = false;
+                break;
+            }
+        }
+        if (isPrime) {
+            System.out.println(number+"is a prime number");
+            
+        }
+
+    }
+
+    public static void main(String[] args) {
+        int number = 7;
+        Prime(number);
+
+
+    }
+}
+//prime number  using return type in boolean 
+public class Main1 {
+
+    public static boolean isPrime(int i) {
+        boolean isPrime = true;
+        for (int j = 2; j <= i / 2; j++) {
+            if (i % j == 0) {
+                isPrime = false;
+                break;
+            }
+        }
+        return isPrime;
+
+    }
+
+    public static void main(String[] args) {
+        int number = 7;
+        boolean isPrime = isPrime(number);
+        if (isPrime) {
+            System.out.println(number + " is  a prime number");
+        }
+
+    }
+}
+//perfect number  use void 
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void Perfect(int number) {
+        int sum=0;
+        for (int i = 1; i <=number/2; i++) {
+            if (number%i==0) {
+                sum+=i;  
+            }
+        }
+         if (sum==number) {
+            System.out.println(number+ " is a perfect Number");
+            
+        }else{
+            System.out.println(number+ " is not a perfect Number");
+
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the Number: ");
+        int number = sc.nextInt();
+        Perfect(number);
+
+
+    }
+
+}
+
+//perfect number using return type in integer
+
+import java.util.Scanner;
+
+public class Main1 {
+    public static int perfect(int number) {
+        int temp = number;
+        int sum = 0;
+        for (int i = 1; i <= temp/ 2; i++) {
+            if (temp% i == 0) {
+                sum += i;
+            }
+        }
+        return sum;
+    }
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter the Number: ");
+        int number = scanner.nextInt();
+        int sum = perfect(number);
+
+        if (sum == number) {
+            System.out.println(number + " is a perfect Number");
+
+        } else {
+            System.out.println(number + " is not a perfect Number");
+
+        }
+
+    }
+}
+
+//Vowel Consonant Count use void
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void vowelConsonantCount(String sentence) {
+        
+            int vowelCount = 0;
+            int consonantCount = 0;
+            for(int i = 0; i <sentence.length(); i++){
+                char c = sentence.charAt(i);
+                if(c>='a'&& c<='z'){
+                    if(c=='a'|| c=='e'|| c=='i'||c=='o'||c=='u'){
+                        vowelCount++;
+                    }else{
+                        consonantCount++;
+                    } 
+                        
+
+                }
+
+            }
+            
+            System.out.println(sentence.length()+"is the length of the sentence");
+            System.out.println("Number of Vowels are"+vowelCount);
+            System.out.println("Number of consonant are"+consonantCount);
+                
+
+        
+    }
+    public static void main(String[] args) {
+         Scanner scanner = new Scanner(System.in);
+            System.out.println("Enter a sentence:");
+            String sentence = scanner.nextLine();
+
+            sentence = sentence.toLowerCase();
+            vowelConsonantCount(sentence);
+    }
+}
+//Factorial of number use void
+public class Main1 {
+    
+    public static void Factorial(int number){
+        int factorial = 1;
+        for(int i = 1; i<=number; i++){
+            factorial = factorial *i;
+        }
+        System.out.println(" factorial of " +number+ " is " +factorial);
+
+    }
+
+    public static void main(String[] args) {
+        int number = 5;
+        Factorial(number);
+    }
+}
+//reversed number use void
+
+import java.util.Scanner;
+
+public class Main1 {
+    public static void reverse(int number) {
+        int reversed=0;
+        for (int i = number; i != 0; i /= 10) {
+            int digits = i % 10;
+            reversed = reversed * 10 + digits;
+        }
+        System.out.println("reverse of " + number + " is " + reversed);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter a number:");
+        int number = sc.nextInt();
+        reverse(number);
+
+    }
+}
+//find palindrome use void
+import java.util.Scanner;
+
+public class Main1 {
+    public static void palindrome(int num){
+        
+        int originalNumber=num;
+        int reverNumber=0;
+
+        while (num!=0) {
+            int digit=num%10;
+            reverNumber=reverNumber*10+ digit;
+            num=num/10;
+            
+        }
+        //num=originalNumber; //reset value of num because we are doing operation on num
+
+        if (originalNumber==reverNumber) {
+            System.out.println(originalNumber + " is a palindrome");
+            
+        }else{
+            System.out.println(originalNumber+ " is not a palindrome");
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a Number: ");
+
+        int num=sc.nextInt();
+        palindrome(num);
+
+    }
+}
+//strong number use void
+public class Main1 {
+
+    public static void Strong(int number){
+        int sum = 0;
+        int temp = number;
+        while(temp!=0){
+            int digit = temp%10;
+            int factorial = 1;
+            for(int i = 1; i<=digit;i++){
+                factorial= factorial*i;
+                
+            }
+            sum+=factorial;
+            temp/=10;
+        }
+        if(sum==number){
+            System.out.println("it is a strong number");
+        }else{
+            System.out.println("it is not a strong number");
+        }
+    }
+
+    public static void main(String[] args) {
+        int number = 145;
+        Strong(number);
+    }
+}
+//harshad number using method use void
+public class Main1 {
+    public static void Harshad(int num){
+        int temp = num;
+        int digitsum = 0;
+
+        while(temp!=0){
+            int digit = temp%10;
+            digitsum+=digit;
+            temp/=10;
+        }
+        if(num%digitsum==0){
+            System.out.println(num+ " is a harshad number ");
+        }else{
+            System.out.println(num+ " is not a harshad number");
+        }
+    }
+
+    public static void main(String[] args) {
+        int number = 18;
+        Harshad(number);
+
+    }
+}
+//spy number use void
+public class Main1 {
+    public static void spy(int num){
+        int temp = num;
+        int sum = 0;
+        int product = 0;
+
+        while(temp!=0) {
+            int digit = temp%10;
+            sum = digit;
+            product = digit;
+            temp/=10;
+
+        }
+        if(sum ==product){
+            System.out.println("it is a spy number:");
+        }else{
+            System.out.println("it is not spy number:");
+        }
+
+    }
+
+    public static void main(String[] args) {
+         int num = 123;
+         spy(num);
+
+    }
+}
+//Armstrong number using method use void
+public class Main1 {
+    public static void Armstrong(int num){
+
+        int temp = num;
+        int result = 0;
+        int numOfDigit = 0;
+
+        while (temp != 0) {
+            temp/=10;
+            numOfDigit++;
+            
+        }
+        temp = num;
+        while (temp != 0) {
+            int digit = temp % 10;
+            result = result + (int) Math.pow(digit, numOfDigit);
+            temp /= 10;
+
+        }
+        if (result == num) {
+            System.out.println(num+ "it is armstrong number");
+        } else {
+            System.out.println(num+ "it is not a armstrong number");
+        }
+    }
+
+    public static void main(String[] args) {
+        int number = 153;
+        Armstrong(number);
+
+    }
+}
+
+//Automorphic number use void
+public class Main1 {
+    public static void Automorphic(int num){
+        int square = num*num;
+        int temp = num;
+        int digits = 0;
+
+        while (temp!=0) {
+            digits++;
+            temp/=10;
+        }
+          int modulus =  (int)Math.pow(10, digits);
+          int lastdigit =  square%modulus;
+            
+        
+        if(lastdigit==num){
+            System.out.println(num+ " is automorphic number");
+        }else{
+            System.out.println(num+ " is not a automorphic number");
+        }
+
+    }
+
+    public static void main(String[] args) {
+        int number = 25;
+        Automorphic (number);
+        
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+//Recursion
+//factorial of a number using recursion
+public class Main1 {
+    public static int factorial(int number){
+        if(number==0){ //base case
+            return 1;
+        }
+        return number*factorial (number-1);
+            
+    }
+
+    public static void main(String[] args) {
+        int number = 5;
+        int result = factorial(number);
+        System.out.println("The factorial of "+number+ " is "+result);
+    }
+}
+//fibonaci series in recursion
+public class Main1 {
+    public static int fibonaci(int n){
+        if(n==0){
+            return 0;
+        }
+        if(n==1){
+            return 1;
+        }
+        return fibonaci(n-1)+fibonaci(n-2);
+        
+
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        System.out.println(fibonaci(n));
+    }
+}
+//fibonacci series 1 to 5 using Recursion
+
+public class Main {
+
+    public static int fibonacci(int n){
+        if (n==0) {
+            return 0;
+            
+        }
+        if (n==1) {
+            return 1;
+            
+        }
+        return fibonacci(n-1)+fibonacci(n-2);
+
+    }
+
+    public static void main(String[] args) {
+        int n=5;
+        System.out.println("Fibonacci Sequence is: ");
+        for (int i = 0; i <=n; i++) {
+            System.out.print(fibonacci(i)+" ");
+            
+        }
+        
+        
+    }
+}
+//Sum of digits of a number recursion 
+public class Main1 {
+    public static int sumofdigits(int n){
+        if(n==0){
+            return 0;
+        }
+        return(n%10)+sumofdigits(n/10);
+    }
+
+    public static void main(String[] args) {
+        int number = 234;
+        int result = sumofdigits(number);
+        System.out.println("Sum is:"+result);
+    }
+}
+//reversed number using recursion
+public class Main1 {
+    public static int reverse(int num,int rev){
+        if(num==0){        //base case
+            return rev;
+        }
+        int lastdigits=num%10;
+        rev=rev*10+lastdigits;
+        return reverse(num/10,rev);
+    }
+    
+
+    public static void main(String[] args) {
+        int number = 321;
+        int result = reverse(number, 0);
+        System.out.println(" reverse of " +number+ " is "+result );
+    }
+}
+//palindrome number using recusion 
+public class Main1 {
+    public static int reverse(int num,int rev){
+        if(num==0){        //base case
+            return rev;
+        }
+        int lastdigits=num%10;
+        rev=rev*10+lastdigits;
+        return reverse(num/10,rev);
+    }
+
+    public static boolean isPalindrome(int number) {
+        int reversed = reverse(number,0);
+        return number==reversed;
+
+
+    }
+    public static void main(String[] args) {
+        int number = 121;
+        System.out.println("original Number is :"+number);
+
+        if(isPalindrome(number)){
+            System.out.println(number+"is a palindrome ");
+        }else{
+            System.out.println(number+ " is not a palindrome");
+        }
+
+    }
+}
+//perfect number using recursion
+public class Main1 {
+    public static int sumOfDivisiors(int num, int i) {
+        if (i == num) {
+            return 0;
+        }
+        if (num % i == 0) {
+            return i+sumOfDivisiors(num, i+1);
+        } else {
+            return sumOfDivisiors(num, i+1);
+
+        }
+    }
+
+    public static void main(String[] args) {
+        int number = 28;
+        int sum =  sumOfDivisiors(number, 1);
+        if (sum == number) {
+            System.out.println("it is a perfect number");
+        } else {
+            System.out.println("it is not a  perfect number");
+        }
+
+    }
+}
+//Strong number using recursion
+public class Main1 {
+    public static int factorial (int n){
+        if(n==0||n==1){
+            return n;
+        }
+        return n*factorial(n - 1);
+    }
+    public static int sumOfDigitsFactorial(int num){
+        if(num==0){
+            return 0;
+        }
+        int digits = num%10;
+        return factorial(digits)+sumOfDigitsFactorial(num/10);
+    }
+
+    public static void main(String[] args) {
+        int number = 145;
+        int sum = sumOfDigitsFactorial(number);
+        if(sum==number){
+            System.out.println(number+ "is a strong number");
+        }else{
+            System.out.println(number+ "is not a strong number");
+        }
+
+    }
+}
+//Automorphic Number using Recursion
+
+public class Main {
+    public static boolean isAutomorphic(int number,int square){
+        if (number==0) {
+            return true;
+            
+        }
+        if (number%10 !=square%10) {
+            return false;
+            
+        }
+        return isAutomorphic(number/10, square/10);
+
+
+    }
+
+    public static void main(String[] args) {
+        int number=76;
+        int square=number*number;
+        boolean isAutomorphic=isAutomorphic(number,square);
+        if (isAutomorphic) {
+            System.out.println("It is an Automorphic Number");
+            
+        }else{
+            System.out.println("It is not an Automorphic Number");
+        }
+    }
+}
+//Harshad Number using Recursion
+
+public class Main {
+    public static int sumOfDigits(int num){
+        if (num==0) {
+            return 0;
+            
+        }
+        return (num%10) + sumOfDigits(num/10);
+    }
+
+    public static void main(String[] args) {
+        int number=18;
+        int sum=sumOfDigits(number);
+        if (number%sum==0) {
+            System.out.println("It is a harshad Number");
+            
+        }else{
+            System.out.println("It is not a harshad Number");
+        }
+    }
+}
+//Disarrium Number using recursion
+
+public class Main {
+
+    public static int countDigits(int num){
+        if (num==0) {
+            return 0;
+            
+        }
+        return 1+ countDigits(num/10);
+    }
+
+    public static int power(int base,int exp){
+        if (exp==0) {
+            return 1;
+            
+        }
+        return base*power(base, exp-1);
+
+    }
+
+    public static int disarriumNumber(int num,int pos){
+        if (num==0) {
+            return 0;
+            
+        }
+        int digit=num%10;
+        int sum=power(digit, pos);
+        return sum+ disarriumNumber(num/10, pos-1);
+    }
+
+
+    public static void main(String[] args) {
+        int num=89;
+        int length=countDigits(num);
+        int sum=disarriumNumber(num, length);
+        if (sum==num) {
+            System.out.println("It is a Disarrium Number");
+        }else{
+            System.out.println("It is not a Disarrium Number");
+        }
+        
+    }
+}
+
+//fibonacci series using for loop
+public class Main1 {
+
+    public static void main(String[] args) {
+        System.out.println("The squences is:");
+        int n = 10;
+
+        int first = 0,second = 1;
+        for(int i = 1; i<=n; i++){
+            System.out.print(first+" ");
+            int next = first+second;
+            first = second;
+            second = next;
+        }
+    }
+}
+//tribonaaci series using for loop
+public class Main1 {
+
+    public static void main(String[] args) {
+        System.out.println("The squences is:");
+        int n = 10;
+
+        int first = 0,second = 1, third = 1;
+        for(int i = 1; i<=n; i++){
+            System.out.print(first+" ");
+            int next = first+second+third;
+            first = second;
+            second = third;
+            third = next;
+        }
+    }
+}
+//swipping algorithm
+public class Main1 {
+
+    public static void main(String[] args) {
+        System.out.println("The squences is:");
+        int x = 5;
+        int y = 8;
+
+        System.out.println("The value of x before swipping "+x);
+        System.out.println("The value of y before swipping "+y);
+
+        int temp = x;
+        x = y;
+        y = temp;
+        System.out.println("The value of x After swipping "+x);
+        System.out.println("The value of y After swipping "+y);
+    }
+}

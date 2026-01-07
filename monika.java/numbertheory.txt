@@ -1,0 +1,1095 @@
+//1-20 done // 21-60 = 24 Done
+//59,55,53,51,                      doubt 52,41,           done but doubt 57,27,
+
+
+//1.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int a = 20;
+        int b = 28;
+        int gcd = 1;
+        for (int i = 1; i <= a / 2 && i <= b / 2; i++) {
+            if (a % i == 0 && b % i == 0) {
+                gcd = i;
+            }
+        }
+        System.out.println(" GCD OF " + a + " and " + b + " is " + gcd);
+    }
+}
+//2 . method use boolean
+public class Main1 {
+    
+    public  static boolean isPrime(int n){
+        boolean isPrime = true;
+        for(int i = 2; i<=n/2; i++){
+            if(n%i==0){
+                isPrime = false;
+            }
+        }
+        if(isPrime){
+            return true;
+        }else{
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+        int n = 17;
+        boolean result= isPrime(n);
+        System.out.println(result);
+
+    }
+}
+
+//3.
+public class Main1 {
+
+    public static int Count(int n){
+        int count = 0;
+
+        for(int i = 1; i<=n; i++){
+            if(n%i==0){
+                count++;
+            }
+        }
+        return count;
+    }
+
+    public static void main(String[] args) {
+        int n = 12;
+        int Count = Count(n);
+
+        
+        System.out.println(" Count is "+ Count);
+    }
+}
+
+//4.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 10;
+        for (int i = 2; i <= n; i++) {
+            boolean isPrime = true;
+            for (int j = 2; j <= i / 2; j++) {
+                if (i % j == 0) {
+                    isPrime = false;
+
+                    break;
+
+                }
+            }
+            if (isPrime) {
+                System.out.print(i + " ");
+
+            }
+
+        }
+    }
+}
+
+//5.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int a = 15;
+        int b = 20;
+        int multiply = a * b;
+        int gcd = 1;
+        int lcm;
+
+        for (int i = 1; i <= a / 2 && i <= b / 2; i++) {
+            if (a % i == 0 && b % i == 0) {
+                gcd = i;
+            }
+        }
+        lcm = (multiply/gcd);
+        System.out.println(lcm);
+    }
+}
+// 6. simple
+//Method use integer 
+public class Main1 {
+
+    public static int SumOfdigit(int n){
+        int sum = 0;
+        int temp = n;
+
+        while(temp!=0){
+            int digit = temp%10;
+            sum+=digit;
+
+            temp/=10;
+        }
+        return sum;
+
+    }
+
+    public static void main(String[] args) {
+        int n = 123;
+        int result = SumOfdigit(n);
+        System.out.println(result);
+       
+    }
+}
+//7.simple
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 123;
+        int temp = n;
+        int reverse = 0;
+
+        while(temp!=0){
+            int digit = temp%10;
+            reverse = reverse*10+digit;
+
+            temp/=10;
+        }
+        System.out.println(" reverse of " + n + " is " + reverse );
+    }
+}
+//method using return type in integer
+
+public class Main1 {
+
+    public static int reverse(int n){
+         int temp = n;
+        int reverse = 0;
+
+        while(temp!=0){
+            int digit = temp%10;
+            reverse = reverse*10+digit;
+
+            temp/=10;
+        }
+        return reverse;
+
+    }
+
+    public static void main(String[] args) {
+        int n = 123;
+        int reversed = reverse(n);
+
+        System.out.println(" reverse of " + n + " is " + reversed);
+
+    }
+}
+//using recursion
+public class Main1 {
+    public static int reverse(int num,int rev){
+        if(num==0){        //base case
+            return rev;
+        }
+        int lastdigits=num%10;
+        rev=rev*10+lastdigits;
+        return reverse(num/10,rev);
+    }
+    
+
+    public static void main(String[] args) {
+        int number = 321;
+        int result = reverse(number, 0);
+        System.out.println(" reverse of " +number+ " is "+result );
+    }
+}
+//8.usind boolean return type
+public class Main1 {
+
+    public static boolean isPalindrome(int n) {
+
+        boolean isPalindrome = false;
+        int temp = n;
+        int reverse = 0;
+        while (temp != 0) {
+            int digit = temp % 10;
+            reverse = reverse * 10 + digit;
+    
+            temp /= 10;
+
+            if (reverse == n) {
+               isPalindrome = true;
+                break;
+            }
+        }
+        return isPalindrome;
+    }
+
+    public static void main(String[] args) {
+        int n = 121;
+        boolean isPalindrome = isPalindrome(n);
+
+        System.out.println( " "+isPalindrome);
+    }
+}
+//9.
+public class Main1 {
+
+    public static int Count(int n){
+        int count = 0;
+        while(n!=0){
+            n/=10;
+            count++;
+
+        }
+    
+        return count;
+    }
+    public static void main(String[] args) {
+        int n = 12345;
+        int result = Count(n);
+        System.out.println(result);
+    }
+}
+//10.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int base = 2;
+        int exp = 5;
+        int result = 1;
+        for(int i = 1; i<=exp;i++){
+            result = result*base;
+        }
+        System.out.println("Power of number is "+result);
+    }
+}
+//11.
+public class Main1 {
+
+    public static int fibonacci(int n){
+        if(n==0){
+            return 0;
+        }
+        if(n==1){
+            return 1;
+        }
+        return fibonacci(n-1)+fibonacci(n-2);
+    }
+
+    public static void main(String[] args) {
+        int n = 7;
+        System.out.println("Fibonacci series");
+        for(int i = 0; i<n ;i++){
+            System.out.print(fibonacci(i)+" ");
+        }
+
+
+    }
+}
+//use if  else if
+public class Main1 {
+
+    public static int fibonacci(int n){
+        if(n==0){
+            return 0;
+        }
+        else if(n==1){
+            return 1;
+        }
+        return fibonacci(n-1)+fibonacci(n-2);
+    }
+
+    public static void main(String[] args) {
+        int n = 7;
+        System.out.println("Fibonacci series");
+        for(int i = 0; i<n ;i++){
+            System.out.print(fibonacci(i)+" ");
+        }
+
+
+    }
+}
+
+//12.use method using boolean return type
+public class Main1 {
+
+    public static boolean isPerfect(int n){
+        boolean isPerfect = false;
+    
+
+        for(int i = 1; i<=n/2; i++){
+            if(n%i==0){
+                isPerfect = true;
+                break;
+            }
+
+        }
+        return isPerfect;
+        
+    }
+    
+
+    public static void main(String[] args) {
+        int n = 6;
+        boolean isPerfect = isPerfect(n);
+
+        System.out.println(isPerfect(n));
+
+    }
+}
+//13.
+public class Main1 {
+    public static int Sumnumbers(int n){
+        
+        int sum = 0;
+        for(int i = 1; i<=n; i++){
+            sum+=i;
+        }
+        return sum;
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        int result = Sumnumbers(n);
+        System.out.println(result);
+    }
+}
+//14. Method using integer return type
+public class Main1 {
+
+    public static int factorial(int n){
+        int factorial = 1;
+        int sum = 0;
+        for(int i = 1; i<=n; i++){
+            factorial = factorial*i;
+            sum+=factorial;
+
+        }
+        return factorial;
+
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        int factorial = factorial(n);
+        System.out.println(factorial(n));
+        
+    }
+}
+
+//using recursion
+public class Main1 {
+
+    public static int factorial(int n){
+        if(n==0){
+            return 1;
+        }
+        
+        return n*factorial(n-1);
+
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        int factorial = factorial(n);
+        System.out.println(factorial(n));
+        
+    }
+}
+
+//15.
+public class Main1 {
+
+    public static boolean isCoprime(int a, int b) {
+
+        int gcd = 1;
+        for (int i = 1; i <= a / 2 && i <= b / 2; i++) {
+            if (a % i == 0 && b % i == 0) {
+                gcd = i;
+            }
+        }
+        return gcd ==1;
+        
+
+    }
+
+    public static void main(String[] args) {
+        int a = 9;
+        int b = 16;
+        boolean isCoprime = isCoprime(a, b);
+        System.out.println(isCoprime);
+    }
+}
+//16.using recursion
+public class Main1 {
+
+    public static int fibonacci(int n){
+        if(n==0){
+            return 0;
+        }
+        if(n==1){
+            return 1; 
+        }
+        return fibonacci(n-1)+fibonacci(n-2);
+    }
+
+    public static void main(String[] args) {
+        int n = 6;
+        System.out.println(fibonacci(n));
+    }
+}
+//17.
+public class Main1 {
+
+    public static int SumOfEven(int n){
+        int sum = 0;
+        
+        for(int j = 1; j<=n; j++){
+            if(j%2==0){
+                sum+=j;
+            }
+        }
+        return sum;
+    }
+    public static void main(String[] args) {
+        int n =10;
+        int result = SumOfEven(n);
+        System.out.println(result);
+    }
+}
+//18.
+public class Main1 {
+
+    public static int SumOfEven(int n){
+        int sum = 0;
+        
+        for(int j = 1; j<=n; j++){
+            if(j%2!=0){
+                sum+=j;
+            }
+        }
+        return sum;
+    }
+    public static void main(String[] args) {
+        int n =10;
+        int result = SumOfEven(n);
+        System.out.println(result);
+    }
+}
+//19.
+public class Main1 {
+
+    public static boolean isArmstrong(int n){
+        boolean isArmstrong = false;
+
+        int temp = n;
+        int numofdigit = 0;
+        int result = 0;
+
+        while (temp != 0) {
+            temp /= 10;
+            numofdigit++;
+        }
+
+        temp = n;
+        while (temp != 0) {
+            int digit = temp % 10;
+            result = result + (int) Math.pow(digit, numofdigit);
+            temp /= 10;
+            if(result==n){
+                isArmstrong = true;
+            
+            }
+        }
+
+        if(isArmstrong){
+            return true;
+        }else{
+            return false;
+        }
+
+    }
+
+    public static void main(String[] args) {
+        int n = 153;
+        boolean result= isArmstrong(n);
+        System.out.println(result);
+
+    }
+}
+//20.
+public class Main1 {
+
+    public static int Countprime(int n){
+        int count = 0;
+
+        for(int i = 2; i<=n; i++){
+            for(int j = 2; j<n/2; j++){
+                if(j%i==0){
+                    count++;
+                }
+            }
+        }
+        return count;
+    }
+    public static void main(String[] args) {
+        int n = 10;
+        int result = Countprime(n);
+        System.out.print(result);
+
+    }
+}
+//21.
+public class Main1 {
+
+    public static void divisorsNumber(int n){
+        for(int i = 1; i<=n; i++){
+            if(n%i==0){
+                System.out.print(i+" ");
+            }
+        }
+    }
+    public static void main(String[] args) {
+        int n = 12;
+        divisorsNumber(n);
+    }
+}
+//22.
+public class Main1 {
+
+    public static boolean isStrongNumber(int n) {
+        boolean isStrongNumber = false;
+        int temp = n;
+        int sum = 0;
+
+        while (temp != 0) {
+            int digit = temp % 10;
+            int factorial = 1;
+
+            for (int i = 1; i <= digit; i++) {
+                factorial *= i;
+            }
+            sum += factorial;
+            temp/= 10;
+
+            if (sum == n) {
+                isStrongNumber = true;
+            } else {
+                isStrongNumber = false;
+            }
+        }
+
+        return isStrongNumber;
+
+    }
+
+    public static void main(String[] args) {
+        int n = 145;
+        boolean isStrongNumber = isStrongNumber(n);
+        System.out.println(isStrongNumber);
+
+    }
+}
+//23.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 3;
+        int number = 0;
+        int square = 1;
+        int sum = 0;
+        for(int i = 1; i<=n; i++){
+            number = i;
+            square = number *number;
+            sum+=square;
+           
+        }
+        System.out.println(sum);
+    }
+}
+//24.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 3;
+        int number = 0;
+        int cube = 1;
+        int sum = 0;
+        for(int i = 1; i<=n; i++){
+            number = i;
+            cube = number*number*number;
+            sum+=cube;
+           
+        }
+        System.out.println(sum);
+    }
+}
+//25.
+public class Main1 {
+
+    public static boolean isHarshad(int n){
+        boolean isHarshad = false;
+        int temp = n;
+        int digits = 0;
+
+        while(temp!=0){
+            temp/=10;
+            digits++;
+        }
+        if(n%digits==0){
+            isHarshad = true;
+        }
+        return isHarshad;
+    }
+    public static void main(String[] args) {
+        int n = 12;
+        boolean isHarshad = isHarshad(n);
+        System.out.println(isHarshad);
+    }
+}
+//26.
+public class Main1 {
+
+    public static int GCD(int a, int b , int c){
+        int gcd = 1;
+
+        for(int i = 1; i<=a&&i<=b&&i<=c;i++){
+            if(a%i==0&&b%i==0&&c%i==0){
+                gcd = i;
+            }
+        }
+        return gcd;
+    }
+
+    public static void main(String[] args) {
+        int a = 12;
+        int b = 18;
+        int c = 24;
+        int Gcd = 1;
+        int gcd = GCD(a, b, c);
+        System.out.println(gcd);
+    }
+}
+//27.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int a = 4;
+        int b = 6;
+        int c = 8;
+        int GCD = 1;
+        int multiply = a * b;
+        int LCM;
+
+        for (int i = 1; i <= a / 2 && i <= b / 2; i++) {
+            if (a % i == 0 && b % i == 0) {
+                GCD = i;
+            }
+        }
+        LCM = (multiply) / GCD;
+        int multi = LCM * c;
+        int gcd = 1;
+        int lcm;
+        for (int j = 1; j <= LCM / 2 && j <= c; j++) {
+            if (LCM % j == 0 && c % j == 0) {
+                gcd = j;
+            }
+        }
+        lcm = (multi) / gcd;
+        System.out.println(lcm);
+    }
+}
+
+        
+
+//29.
+public class Main1 {
+
+    public static int divisorNumber(int n) {
+        int digit = 0;
+        for (int i = 1; i <= n; i++) {
+            if (n % i == 0) {
+                digit+= i;
+            }
+        }
+
+        return digit;
+
+    }
+
+    public static void main(String[] args) {
+        int n = 12;
+        int digit = divisorNumber(n);
+        System.out.println(digit+" ");
+    }
+}
+//30;
+public class Main1 {
+
+    public static boolean properDivisor (int n){
+        boolean properDivisor = false;
+
+        int digit = 0;
+        for(int i = 1; i<=n/2; i++){
+            if(n%i==0){
+                digit+=i;
+            }
+
+
+            if(digit>n){
+                properDivisor = true;
+
+            }else{
+                properDivisor = false;
+            }
+        }
+        return properDivisor;
+
+
+    }
+    public static void main(String[] args) {
+        int n = 12;
+        boolean properDivisor = properDivisor(n);
+        System.out.println(properDivisor);
+
+
+    }
+}
+//31.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1; i<=1; i++){
+            for(int j = 1; j <=n; j++){
+                System.out.print(j+" ");
+            }
+        }
+    }
+}
+//32.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1; i<=1; i++){
+            for(int j = n; j >=1; j--){
+                System.out.print(j+" ");
+            }
+        }
+    }
+}
+//33.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 3;
+        for(int i = 1; i<=n; i++){
+            for(int j = 1; j<=i; j++){
+                System.out.print(j+" ");
+            }
+            System.out.println();
+        }
+    }
+}
+//38.
+public class Main1 {
+
+    public static boolean numberIstrangular(int n) {
+        boolean numberIstrangular = false;
+        int i = 1;
+        int sumOfdigits = 0;
+        while (i <= n / 2 - 1) {
+            sumOfdigits+=i;
+            i++;
+
+            if (n == sumOfdigits) {
+                numberIstrangular = true;
+            } else {
+                numberIstrangular = false;
+            }
+        }
+        return numberIstrangular;
+
+    }
+
+    public static void main(String[] args) {
+        int n = 10;
+        boolean numberIstrangular = numberIstrangular(n);
+        System.out.println(numberIstrangular);
+
+    }
+}
+//39.
+public class Main1 {
+
+    public static boolean numberIsSquareNumber(int n) {
+        boolean numberIsSquareNumber = false;
+    
+        for (int i = 1; i*i<= n; i++) {
+            if(n==i*i){
+                numberIsSquareNumber=  true;
+            }else{
+                numberIsSquareNumber= false;
+            }
+        }
+        return numberIsSquareNumber;
+        
+      
+    }
+
+    public static void main(String[] args) {
+        int n = 16;
+        boolean numberIsSquareNumber =numberIsSquareNumber(n);
+        System.out.println(numberIsSquareNumber);
+
+    }
+}
+//40
+public class Main1 {
+    public static int Squareroot(int n){
+        int value = 0;
+         for (int i = 1; i<= n; i++) {
+            if(i*i==n){
+                value = i;
+            
+            }
+        }
+        return value;
+    }
+
+    public static void main(String[] args) {
+        int n = 25;
+        int result = Squareroot(n);
+        System.out.println(result);
+
+    }
+}
+//46.
+public class Main1 {
+    public static boolean isAmicable(int a, int b){
+
+        int sum = 0;
+        for(int i = 1; i<=a/2; i++){
+            if(a%i==0){
+                sum+=i;
+
+            }
+        }
+        int add = 0;
+        for(int j = 1; j<=b/2;j++){
+            if(b%j==0){
+                add+=j;
+            }
+        } 
+        if(sum==b && add==a){
+            return true;
+
+        } else{
+            return false;
+        }  
+
+    }
+
+    public static void main(String[] args) {
+        int a = 220;
+        int b = 284;
+        boolean  result = isAmicable(a, b);
+        System.out.println(result);
+
+    }
+}
+//49.
+public class Main1 {
+
+    public static int CountDigitFactorial(int n) {
+        int factorial = 1;
+        int sum = 0;
+        int count = 0;
+
+        for (int i = 1; i <= n; i++) {
+            factorial = factorial * i;
+        }
+        sum += factorial;
+        while(sum!=0) {
+            sum/=10;
+            count++;
+        }
+
+        return count;
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        int count = CountDigitFactorial(n);
+        System.out.println(count);
+
+    }
+}
+//50.
+public class Main1 {
+
+    public static int SumOfPrimeNumber(int n){
+        int sum=0;
+        for(int i=2;i<=n;i++){
+            boolean isPrime=true;
+            for(int j=2;j<=i/2;j++){
+                if (i%j==0) {
+                    isPrime=false;
+                    break;
+                }
+            }
+            if (isPrime) {
+                sum+=i;
+            }
+        }
+        return sum;
+
+    }
+
+    public static void main(String[] args) {
+        int n = 10;
+        int result = SumOfPrimeNumber(n);
+        System.out.println(result);
+    }
+}
+
+//54.
+public class Main1 {
+
+    public static boolean isPronic(int n) {
+        boolean isPronic = false;
+        
+    for (int i = 1; i<=n; i++) {
+            if(i*(i+1)==n){
+                isPronic =  true;
+                break;
+            }
+        }
+        return isPronic;
+    }
+
+    public static void main(String[] args) {
+        int n = 12;
+        boolean isPronic = isPronic(n);
+        System.out.println(isPronic);
+
+    }
+}
+//55.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 3;
+        double sum = 0.0;
+
+        for(int i = 1; i<=n; i++){
+            sum = sum +(1.0/i);
+        }
+        System.out.println("Sum of reciprocals up to"+ n + " = " +sum);
+    
+    }
+}
+//56.
+public class Main1 {
+
+    public static boolean isAutomorphic(int n) {
+        
+        int temp = n;
+        int digit = 0;
+        int square = n * n;
+
+        while (temp != 0) {
+            temp /= 10;
+            digit++;
+
+        }
+        int modulus = (int) Math.pow(10, digit);
+        int lastdigit = square % modulus;
+
+        if (lastdigit == n) {
+            return  true;
+        } else {
+            return  false;
+        }
+    }
+
+    public static void main(String[] args) {
+        int n = 25;
+        boolean isAutomorphic = isAutomorphic(n);
+        System.out.println(isAutomorphic);
+
+    }
+}
+//57.
+public class Main1 {
+
+    public static int digitalroot(int n) {
+        int sum = 0;
+    
+        for (int i = n; i!=0; i/=10) {
+            int digit = i%10;
+            sum+=digit;
+        }
+        int add = 0;
+        for(int j = sum; j!=0; j/=10){
+            int m = j%10;
+            add+=m;
+
+        }   
+        return add;
+    }
+
+    public static void main(String[] args) {
+        int n = 1236;
+        int result = digitalroot(n);
+        System.out.println(result);
+
+    }
+}
+//58.
+public class Main1 {
+
+    public static int CountDivisorOfFactorial(int n) {
+        int count = 0;
+        int factorial = 1;
+        for (int i = 1; i <= n; i++) {
+            factorial *= i;
+        }
+        for (int j = 1; j <= factorial; j++) {
+            if (factorial % j == 0) {
+                count++;
+            }
+
+        }
+
+        return count;
+    }
+
+    public static void main(String[] args) {
+        int n = 4;
+        int result = CountDivisorOfFactorial(n);
+        System.out.println(result);
+
+    }
+}
+//60.
+public class Main1 {
+
+    public static boolean isKapreker(int n){
+        int square = n*n;
+        int temp = n;
+        int digit = 0;
+
+        while(temp!=0){
+            temp/=10;
+            digit++;
+        }
+        int divisor = (int)Math.pow(10, digit);
+        int right = square%divisor;
+        int left = square/divisor;
+
+        if(left+right==n){
+            return  true;
+        }else{
+            return false;
+        }
+    }
+    public static void main(String[] args) {
+        int n = 45;
+        boolean result = isKapreker(n);
+        System.out.println(result);
+    }
+}

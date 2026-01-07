@@ -1,0 +1,501 @@
+//factorial of a number using for loop
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 5;
+        int factorial = 1;
+        for(int i = 1; i<=num; i++){
+            factorial = factorial*i;
+        }
+        System.out.println(" factorial of " +num+ " is " +factorial );
+        
+    }
+}
+// factorial of number using for loop with user input 
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("Enter a number:");
+        int num=scanner.nextInt();
+
+        int factorial=1;
+        for(int i = 1; i <=num; i++){
+            factorial=factorial*i;
+        
+        }
+        System.out.println("factorial of" +num+ " is "+factorial);
+    }
+}
+//revered the number with user input 
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("enter a number:");
+        int num=scanner.nextInt();
+        int reversed=0;
+
+        for(int i = num; i!=0; i/=10 ) {
+            int digits =i%10;
+            reversed=reversed*10+digits;
+        }
+        System.out.println("reverse of " + num + " is " + reversed);
+    }
+}
+//reversed the number using for loop
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 234;
+        int reversed = 0;
+        for(int i = num ; i!=0; i/=10){
+            int digits = i%10;
+            reversed = reversed*10+digits;
+        }
+        System.out.println(" reversed of " +num+ " is " +reversed);
+    }
+}
+//reversed the number using while loop
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 345;
+        int reversed = 0;
+        int i = num;
+        while (i != 0) {
+            int digits = i % 10;
+            reversed = reversed*10+digits;
+
+            i/= 10;
+        }
+        System.out.println(" reverse of " + num + " is " + reversed);
+
+    }
+}
+//find peilindrome number with user input using for loop
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("enter a number:");
+        int num=scanner.nextInt();
+        int reversed=0;
+
+        for(int i = num; i!=0; i/=10 ) {
+            int digits =i%10;
+            reversed=reversed*10+digits;//formula os reverse number 
+        }
+        if(num==reversed) {
+            System.out.println("palidrome");
+        }else
+            System.out.println("is not palindrome");
+    }
+}
+//palindrome number without user input
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 1221;
+        int reversed = 0;
+        for(int i = num; i!=0; i/=10){
+            int digits = i%10;
+            reversed = reversed*10+digits;
+        }
+        if(num==reversed){
+            System.out.println("is palindrome");
+        }else{
+            System.out.println("is not a palindrome");
+        }
+
+    }
+}
+//palindrome number using while loop
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 1441;
+        int reversed = 0;
+        int i = num;
+        while (i != 0) {
+            int digits = i % 10;
+            reversed = reversed*10+digits;
+
+            i/= 10;
+        }
+        if(num==reversed){
+            System.out.println(" it is a palindrome number ");
+        }else{
+            System.out.println(" it is not  a palindrome number ");
+        }
+    }
+}
+//perfect number 
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 28;
+        int sum = 0;
+        for (int i = 1; i <= num / 2; i++) {
+            if (num%i ==0) {
+                sum+=i;
+            }
+        }
+        if (sum == num) {
+            System.out.println("it is a perfect number:");
+        }else{
+            System.out.println("it is not a perfect number:");
+        }
+    }
+}
+//Perfect Number or not  user input
+
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter the Number: ");
+        int number=sc.nextInt();
+        int sum=0;
+        for (int i = 1; i<=number/2; i++) {
+            if (number%i==0) {
+                sum+=i;  //sum = sum+i
+            }
+        }
+        if (sum==number) {
+            System.out.println(number+ " is a perfect Number");
+            
+        }else{
+            System.out.println(number+ " is not a perfect Number");
+
+        }
+    }
+}
+//prime number using for loop 
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 12;
+        boolean isPrime = true;
+        for(int i = 2; i <=num/2; i++){
+            if(num%i==0){
+                isPrime = false;
+                break;
+            }
+        }
+        if(isPrime){
+            System.out.println(num+ "  is a prime number:");
+        }else{
+            System.out.println(num+ " is a not a prime number");
+        }
+    }
+}
+//prime number using while loop
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 12;
+        boolean isPrime =  true;
+        int i = 2;
+        while(i <= num/2){
+            if(num%i==0){
+                isPrime = false;
+                break;
+            }
+            i++;
+
+        }
+        if(isPrime){
+        System.out.println(num+ "  is a prime number:");
+        }else{
+            System.out.println(num+ " is a not a prime number");
+        }
+    }
+}
+// strong number
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 145;
+        int temp = num;
+        int sum = 0;
+
+        while (temp != 0) {
+            int digit = temp % 10;
+            int factorial = 1;
+
+            for (int i = 1; i <= digit; i++) {
+                factorial = factorial * i;
+            }
+            sum += factorial;
+            temp/= 10;
+
+        }
+        if (sum == num) {
+            System.out.println("it is a strong number:");
+        } else {
+            System.out.println("it is not a strong number:");
+        }
+    }
+}
+//Strong number or not
+import java.util.Scanner;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter a number:");
+        int number=scanner.nextInt();
+        
+        int originalnumber = number;
+        int sum = 0;
+    
+        while(number!= 0) {
+            int digits=number%10;
+            int factorial=1;
+            for(int i = 1; i <= digits; i++){
+                factorial*=i;   //factorial = factorial*i
+            }
+            sum += factorial; // sum = sum +factorial
+            number/=10;
+        }
+        if(sum == originalnumber){
+            System.out.println(originalnumber+  "is a strong number");
+        }else{
+            System.out.println(originalnumber+ "is not a strong number");
+        }
+    }
+}
+//harshad or niven number
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 18;
+        int temp = num;
+        int digitsum = 0;
+
+        while(temp!=0){
+            int digit = temp%10;
+            digitsum+=digit;
+            temp/=10;
+        }
+        if(num%digitsum==0){
+            System.out.println(num+ " is a harshad number");
+        }else{
+            System.out.println(num+ " is not a harshad number");
+        }
+
+    }
+}
+//Spy number
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 123;
+        int temp = num;
+        int sum = 0;
+        int product = 1;
+
+        while(temp!=0){
+            int digit = temp%10;
+            sum+=digit;
+            product*=digit;
+            temp/=10;
+
+        }
+        if(sum==product){
+            System.out.println(" it is a spy number");
+        }else{
+            System.out.println("it is a not a spy number");
+        }
+    }
+}
+//Armstrong number
+public class Main1 {
+    public static void main(String[] args) {
+        int num = 153;
+        int temp = num;
+        int result = 0;
+        int numOfDigit = 0;
+
+        while (temp != 0) {
+            temp/=10;
+            numOfDigit++;
+            
+        }
+        temp = num;
+        while (temp != 0) {
+            int digit = temp % 10;
+            result = result + (int) Math.pow(digit, numOfDigit);
+            temp /= 10;
+
+        }
+        if (result == num) {
+            System.out.println(num+ "it is armstrong number");
+        } else {
+            System.out.println(num+ "it is not a armstrong number");
+        }
+    }
+}
+//Disarium number
+public class Main1 {
+
+    public static void main(String[] args) {
+        int number = 45;
+        int temp = number;
+        int digitCount=0;
+        int n = number;
+
+        while(n!= 0){
+            digitCount++;
+            n/=10;
+        }
+        int sum = 0;
+        temp = number
+        int position = digitCount;
+
+        while(temp!=0){
+            int digit=temp%10;
+            sum+=Math.pow(digit, position);
+            temp/=10;
+        }
+        if(sum==number){
+            System.out.println(number+ "is a Diserium number");
+        }else{
+            System.out.println(number+"is not a diserium number");
+        }
+    }
+}
+//Automorphic number //squarering of number
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 25;
+        int square = num*num;
+        int temp = num;
+        int digits = 0;
+        while(temp !=0){
+            digits++;
+            temp/=10; // temp = temp/10;
+        }
+        int modulus = (int) Math.pow(10, digits);
+        int lastdigits = square%modulus;
+        
+        if(lastdigits==num){
+            System.out.println("It is a automorphic number");
+        }else{
+            System.out.println("It is not a automorphic number");
+        }
+    }
+}
+//kepreker number // squaring of number 
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        int num = 45;
+        int Square = num*num;
+        int digits = 0;
+        int temp = num;
+
+        while(temp!=0) {
+            digits++;
+            temp/=10;
+        }
+        int divisor=(int).Math.pow(10, digits);
+        int right = Square % divisor;
+        int left = Square /divisor;
+        if(left + right == num){
+            System.out.println("it is a kepreker number:");
+        }else{
+            System.out.println("it is not a kepreker number:");
+        }
+
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

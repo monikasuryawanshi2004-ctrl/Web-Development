@@ -1,0 +1,630 @@
+done - 33       64 tak
+//6,9,11,18,19,20,22,25,26,27,29,30,33,34,39,44,45,46,49,51,54,55,56,60,65,66 
+// array ka question - 37 string - 35 53-palindrome word ckeck - radar 58 arry,59,word map,61,62,traingle 
+//1.coding question
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 5;
+        if(num>=0){
+            System.out.println(num+"number is Positive");
+        }else{
+            System.out.println(num+"number is negative");
+        }
+    }
+    
+}
+//2.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 4;
+        if(num%2==0){
+            System.out.println(num+"This is a even number");
+        }else{
+            System.out.println(num+"This is a odd number" );
+        }
+    }
+}
+//3.
+public class Main1 {
+    public static void main(String[] args) {
+        int number = 15;
+        if(number%3==0 && number%5==0){
+            System.out.println(" 15 is divivisible by both 3 and 5");
+        }else{
+            System.out.println("  15 is not divivisible by both 3 and 5");
+        }
+    }
+}
+//4.
+public class Main1 {
+
+    public static void main(String[] args) {
+        char c = 'f';
+        if(c>='a'&& c<='z'){
+            if(c=='a'|| c=='e'|| c=='i'||c=='o'||c=='u'){
+                System.out.println(c+ " is a vowel");
+            }else{
+                System.out.println(c+" is  a consonant");
+                        
+            } 
+        }
+    }
+}
+//5.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num1 = 7;
+        int num2 = 9;
+
+        int greater = num1;
+        if(num2>greater){
+            greater = num2;
+        }
+        System.out.println(" The greater number of two number is " +greater);
+    }
+}
+
+//7.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 0;
+        if(num==0){
+            System.out.println(num+ " is a nuteral number");
+        }else if (num>=0){
+            System.out.println(num+ " is a positive number");
+        }else{
+            System.out.println(num+ " is a negative number");
+        }
+
+    }
+}
+//8.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int year = 2024;
+        if(year%4==0&&year!=0){
+            System.out.println(year+ " is a leap year ");
+        }else{
+            System.out.println(year+ " is not a leap year ");
+        }
+    }
+}
+
+//10.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int age = 18;
+        if(age>=18){
+            System.out.println("person is eligible to vote");
+        }else{
+            System.out.println("person is not eligible to vote");
+        }
+    }
+}
+
+//12.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int day = 2;
+        switch (day) {
+            case 1:
+                System.out.println("Monday");
+                break;
+            case 2:
+                System.out.println("Tuesday");
+                break;
+            case 3:
+                System.out.println("Wednesday");
+                break;
+            case 4:
+                System.out.println("Thursday");
+                break;
+            case 5:
+                System.out.println("Friday");
+                break;
+            case 6:
+                System.out.println("Saturday");
+                break;
+            case 7:
+                System.out.println("Sunday");
+                break;
+
+            default:
+                System.out.println("there are only 7 days  in a week ");
+        }
+
+    }
+}
+//13.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int month = 1;
+        switch (month) {
+            case 1:
+                System.out.println("January");
+                break;
+            case 2:
+                System.out.println("fabruary");
+                break;
+            case 3:
+                System.out.println("March");
+                break;
+            case 4:
+                System.out.println("April");
+                break;
+            case 5:
+                System.out.println("May");
+                break;
+            case 6:
+                System.out.println("June");
+                break;
+            case 7:
+                System.out.println("July");
+                break;
+            case 8:
+                System.out.println("August");
+                break;
+            case 9:
+                System.out.println("September");
+                break;
+            case 10:
+                System.out.println("october");
+                break;
+            case 11:
+                System.out.println("November");
+                break;
+            case 12:
+                System.out.println("December");
+                break;
+            default:
+                System.out.println("There are only 12 months in a year");
+
+        }
+    }
+}
+//14.
+public class Main1 {
+
+    public static void main(String[] args) {
+        char color = 'G';
+        switch(color){
+            case 'R':
+            System.out.println("Red");
+            break;
+            case 'G':
+            System.out.println("Green");
+            break;
+            case 'B':
+            System.out.println("Blue");
+            break;
+        }
+    }
+}
+//15.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 14;
+        if(num%7==0&&num%5!=0){
+            System.out.println("The number is divisible by 7 but not by 5");
+        }
+
+    }
+}
+//16.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num1 = 3;
+        int num2 = 9;
+        int num3 = 7;
+
+        if(num1>num2&&num1>num3){
+            System.out.println(num1+ " is a largest number:");
+        }else if(num2>num1&&num2>num3){
+            System.out.println(num2+ " is a largest number:");
+        }else{
+            System.out.println(num3+ " is a largest number:");
+        }
+    }
+}
+//17.
+public class Main1 {
+
+    public static void main(String[] args) {
+        char c  ='A';
+        if(c >='A' && c <='Z'){
+            System.out.println(c+ "is a Uppercase ");
+        }else{
+            System.out.println(c+ " is a Lowercase");
+        }
+    }
+}
+//21
+public class Main1 {
+
+    public static void main(String[] args) {
+        int marks = 45;
+        if(marks>=33){
+            System.out.println("passed");
+        }else{
+            System.out.println("Fail");
+        }
+
+    }
+}
+//23.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int temperature = 22;
+        if(temperature<15){
+            System.out.println("Cold");
+        }else if(temperature>=15-30){
+            System.out.println("Warm");
+        }else if(temperature>=30){
+            System.out.println("hot");
+        }else{
+            System.out.println("Normal");
+        }
+    }
+}
+//24.nested switch 
+public class Main1 {
+
+    public static void main(String[] args) {
+        int Day = 4;
+        int Timing = 2;
+
+        switch (Day) {
+            case 1:
+                switch (Timing) {
+                    case 1:
+                        System.out.println("Dinner");
+                        break;
+                    case 2:
+                        System.out.println("GYM");
+                        break;
+                }
+                break;
+            case 2:
+                switch (Timing) {
+                    case 1:
+                        System.out.println("breakfast");
+                        break;
+                    case 2:
+                        System.out.println("yoga");
+                        break;
+                }
+                break;
+            case 3:
+                switch (Timing) {
+                    case 1:
+                        System.out.println("lunch");
+                        break;
+                    case 2:
+                        System.out.println("holiday");
+                        break;
+                }
+                break;
+            default:
+                System.out.println(" there is not extra day ");
+        }
+
+    }
+}
+//28.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int number = 6;
+        if(number%2==0&&number%3==0){
+            System.out.println(number+"is divisible by both");
+        }else{
+            System.out.println(number+"is not divisible by both");
+        }
+    }
+}
+//31.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int Angle1 = 60;
+        int Angle2 = 60;
+        int Angle3 = 60;
+        int sumOfAngles = Angle1+Angle2+Angle3;
+        if(sumOfAngles==180){
+            System.out.println("valid triangle");
+        }else{
+            System.out.println("Not Valid triangle");
+        }
+    }
+}
+//32.
+public class Main1 {
+
+    public static void main(String[] args) {
+        char currency = '$';
+        switch (currency){
+            case  '$':
+            System.out.println("USA");
+            break;
+        }
+    }
+}
+//36.
+public class Main1 {
+    public static void main(String[] args) {
+        int time = 3;
+        String meal = "evening";
+        switch (time) {
+            case 1:
+                switch (meal) {
+                    case "morning":
+                        System.out.println("breakFast");
+                        break;
+                }
+                break;
+            case 2:
+                switch(meal){
+                    case "afternoon":
+                        System.out.println("Lunch");
+                        break;
+                }
+                break ;
+            case 3:
+                switch(meal){
+                    case "evening":
+                        System.out.println("Dinner");
+                        break;
+                } 
+                break;  
+        }
+    }
+
+}
+//38.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int n = 7;
+        boolean isPrime = true;
+        for(int i = n; i<=n/2; i++){
+            if(n%i==0){
+                isPrime = false;
+                break;
+            }
+        }
+        if(isPrime){
+            System.out.println(n+" is a prime number");
+        }else{
+            System.out.println(n+" is not a prime number");
+        }
+
+    }
+    
+}
+//40
+public class Main1 {
+
+    public static void main(String[] args) {
+        char grade = 'B';
+        switch(grade){
+            case 'A':
+            System.out.println("Excellent");
+            break;
+            case 'B':
+            System.out.println("Good");
+            break;
+        }
+
+
+    }
+}
+//41.
+public class Main1 {
+    public static void main(String[] args) {
+        int num = -5;
+        if(num>=0){
+            System.out.println(num+" is a positive number");
+        }else{
+            System.out.println(num+"is negative number");
+        }if(num%2==0){
+            System.out.println(num+"is a even number");
+        }else{
+            System.out.println(num+" is odd number");
+        }
+    }
+}
+//42.
+public class Main1 {
+
+    public static void main(String[] args) {
+        char c = 7;
+        if (c >= 'a' && c <= 'z') {
+            if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u') {
+                System.out.println(c + " is a vowel");
+            } else {
+                System.out.println(c + " is  a consonant");
+            }
+            
+        }else{
+            System.out.println(c+" is not a letter");
+        }
+    }
+}
+//43.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int Day  = 7;
+        switch (Day) {
+            case 1:
+                System.out.println("weekday");
+                break;
+            case 2:
+                System.out.println("weekday");
+                break;
+            case 3:
+                System.out.println("weekday");
+                break;
+            case 4:
+                System.out.println("weekday");
+                break;
+            case 5:
+                System.out.println("weekday");
+                break;
+            case 6:
+                System.out.println("weekday");
+                break;
+            case 7:
+                System.out.println("Weekend");
+                break;                    
+        }
+    }
+}
+//47.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int age = 18;
+        String str = "Indian";
+
+        if(age>=18&&str=="Indian"){
+            System.out.println("Eligible voter");
+        }else{
+            System.out.println("not Eligible voter");
+        }
+    }
+}
+//48.
+public class Main1 {
+
+    public static void main(String[] args) {
+        char ch = 'b';
+        char upperCh = Character.toUpperCase(ch);
+        System.out.println("Uppercase Letter" + upperCh);
+    }
+}
+//50.
+public class Main1 {
+
+    public static void main(String[] args) {
+        int num = 246;
+        if(num%2==0){
+            System.out.println(num+"valid");
+        }else{
+            System.out.println(num+"not valid");
+        }
+    }
+}
+//52.
+public class Main1 {
+    public static void main(String[] args) {
+        int marks = 82;
+        if(marks>=90){
+            System.out.println("Grade A");
+        }else if(marks>=75){
+            System.out.println("Grade B");
+        }else if(marks>=60){
+            System.out.println("Grade C");
+        }else{
+            System.out.println("fail");
+        }
+    }
+}
+//57.
+public class Main1 {
+
+    public static void main(String[] args) {
+        String month = "june";
+        switch(month){
+                case "January":
+                System.out.println("no,it's not your birth month");
+                break;
+            case "february":
+                System.out.println("no,it's not your birth month");
+                break;
+            case "March":
+                System.out.println("no,it's not your birth month");
+                break;
+            case "April":
+                System.out.println("no,it's not your birth month");
+                break;
+            case "May":
+                System.out.println("no,it's not your birth month");
+                break;
+            case "June":
+                System.out.println("Yes,it's your birth month! ");
+                break;
+            case "July":
+                System.out.println("no,it's not your birth month");
+                break;                    
+        }
+    }
+}
+//63.
+public class Main1 {
+
+  public static void main(String[] args) {
+        int num1 = 3;
+        int num2 = 4;
+        int num3 = 5;
+
+        int largest = num1;
+        if(num2>largest){
+            largest=num2;
+        }
+        if(num3>largest) {
+            largest=num3;
+
+        }
+        System.out.println("The Largest number is"+largest);
+
+    }
+}
+//64.
+public class Main1 {
+    public static void main(String[] args) {
+        int num = 153;
+        int temp = num;
+        int result = 0;
+        int numOfDigit = 0;
+
+        while (temp != 0) {
+            temp/=10;
+            numOfDigit++;
+            
+        }
+        temp = num;
+        while (temp != 0) {
+            int digit = temp % 10;
+            result = result + (int) Math.pow(digit, numOfDigit);
+            temp /= 10;
+
+        }
+        if (result == num) {
+            System.out.println(num+ "it is armstrong number");
+        } else {
+            System.out.println(num+ "it is not a armstrong number");
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
